@@ -1,0 +1,38 @@
+{
+ "gw": 13,
+ "written": "2026-11-30T20:07:07+00:00",
+ "teams": {
+  "4180925": {
+   "team": "SANTA CLAUDE (AI team)",
+   "transfer": {
+    "out": "Saka",
+    "in": "Gibbs-White"
+   },
+   "chip": null,
+   "captain": "B.Fernandes",
+   "vice": "Tavernier",
+   "bench": [
+    "Suzuki",
+    "Mbeumo",
+    "Gonzalo",
+    "Saka"
+   ]
+  },
+  "1169767": {
+   "team": "JON'S TEAM",
+   "transfer": {
+    "out": "Schade",
+    "in": "Tavernier"
+   },
+   "chip": "WC",
+   "captain": "Haaland",
+   "vice": "Wirtz",
+   "bench": [
+    "Verbruggen",
+    "Mbeumo",
+    "Schade",
+    "Vuskovic"
+   ]
+  }
+ }
+}
