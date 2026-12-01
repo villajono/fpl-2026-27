@@ -17,8 +17,8 @@ from pathlib import Path
 # Sections every complete report contains, once per team block.
 REQUIRED = ["DECISIONS", "MODEL UPDATES THIS WEEK", "CHIP EVALUATION", "TRANSFER DECISION",
             "CAPTAIN", "STARTING XI", "PROJECTED WEEKLY POINTS"]
-MIN_CHARS = 1500          # a real two-team report is ~6-8k; the crash stub was ~200
-EXPECTED_TEAMS = 2        # weekly.py reports the AI team and the human team
+MIN_CHARS = 1500          # a real one-team report is ~3-4k; the crash stub was ~200
+EXPECTED_TEAMS = 1        # Village Idiots only since GW13 (Santa Claude stopped); 2 if SANTA_ACTIVE
 
 
 def main(argv: list[str]) -> int:

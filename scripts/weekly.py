@@ -1091,7 +1091,12 @@ HUMAN = [("Kinsky","GK","TOT",4.5),("N.Williams","DEF","NFO",5.0),("Konsa","DEF"
 
 # Entry ids never change; squads do. Reading the fifteen from the API at run time is the whole
 # point of live_squads() below — these two numbers are the only thing worth hardcoding.
-ENTRIES = [("SANTA CLAUDE (AI team)", 4180925), ("JON'S TEAM", 1169767)]
+SANTA_ID, JON_ID = 4180925, 1169767
+# Santa Claude was stopped from GW13 (2026-12-01): Jon had no email access while away, its calls
+# went un-actioned from GW9, and advice for a team nobody manages is noise in the deadline alert.
+# The code is kept so it can be switched back on; flip this to True to report on it again.
+SANTA_ACTIVE = False
+ENTRIES = ([("SANTA CLAUDE (AI team)", SANTA_ID)] if SANTA_ACTIVE else []) + [("JON'S TEAM", JON_ID)]
 
 
 def live_squads():
@@ -1150,8 +1155,11 @@ if __name__ == "__main__":
               f"2026-09-01. Treat every transfer call below as suspect.")
     print()
 
+    _santa = None
     if _live:
-        _santa_src, _jon_src = _live
+        _by_id = {src["entry"]["id"]: src for src in _live}
+        _santa_src, _jon_src = _by_id.get(SANTA_ID), _by_id[JON_ID]
+    if _live and _santa_src:
         # Santa Claude never chip-shapes, so it is never given a planned wildcard week.
         _santa = report(_santa_src["team_name"], _santa_src["squad_def"],
                         itb=_santa_src["itb"], banked=_santa_src["banked"],
@@ -1160,6 +1168,7 @@ if __name__ == "__main__":
                         planned=["Neutral baseline — follow this engine's weekly call exactly, "
                                  "no chip shaping."]
                                 + squad_notes(_santa_src["entry"], _santa_src["gw"]))
+    if _live:
         # both reports are built into strings first, so ACTIONS is complete before the TLDR
         _jon = report(_jon_src["team_name"], _jon_src["squad_def"],
                       itb=_jon_src["itb"], banked=_jon_src["banked"],
@@ -1167,14 +1176,15 @@ if __name__ == "__main__":
                       entry=_jon_src["entry"]["id"],
                       planned=squad_notes(_jon_src["entry"], _jon_src["gw"]))
     else:
-        _santa = report("SANTA CLAUDE (AI team)", SANTA, itb=0.3, banked=0,
-                     chips={}, planned_wc=None, planned=[
-                         "⚠ STALE SQUAD (pasted 2026-09-01) — the live read failed.",
-                         "Neutral baseline — follow this engine's weekly call exactly, no chip shaping."])
+        if SANTA_ACTIVE:
+          _santa = report("SANTA CLAUDE (AI team)", SANTA, itb=0.3, banked=0,
+                       chips={}, planned_wc=None, planned=[
+                           "⚠ STALE SQUAD (pasted 2026-09-01) — the live read failed.",
+                           "Neutral baseline — follow this engine's weekly call exactly, no chip shaping."])
         _jon = report("JON'S TEAM", HUMAN, itb=0.0, banked=2,
-                     chips={"1": {"BB": 1}}, planned_wc=planned_wildcard(), planned=[
-                         "⚠ STALE SQUAD (pasted 2026-09-01) — the live read failed.",
-                         "BENCH BOOST PLAYED GW1."])
+                       chips={"1": {"BB": 1}}, planned_wc=planned_wildcard(), planned=[
+                           "⚠ STALE SQUAD (pasted 2026-09-01) — the live read failed.",
+                           "BENCH BOOST PLAYED GW1."])
 
 
     # The do-this-now summary prints FIRST but can only be built LAST, because it reads
@@ -1194,7 +1204,7 @@ if __name__ == "__main__":
         if DL_INFO.get("next_gw"):
             _last = int(DL_INFO["next_gw"]) - 1      # the gameweek just gone, deadline-based
         if _last and _last >= 1:
-            for line in _wrap_report(RC.block(_last, _els)): print(line)
+            for line in _wrap_report(RC.block(_last, _els, [eid for _, eid in ENTRIES])): print(line)
         # Only record a recommendation for the gameweek that is actually OPEN. While the model is
         # a week behind (GW played, FPL not finished with it), ACTIONS holds projections for a
         # gameweek already in the books; filing those as "what we recommended" would have next
@@ -1205,7 +1215,8 @@ if __name__ == "__main__":
             RC.save_recommendations(ACTIONS, _proj)
     except Exception as _e:
         print(f"  (recommended-vs-actual check unavailable: {_e})")
-    print()
-    print(_santa)
+    if _santa:
+        print()
+        print(_santa)
     print()
     print(_jon)

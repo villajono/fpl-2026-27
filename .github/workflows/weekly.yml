@@ -80,7 +80,7 @@ jobs:
             echo "══════════════════════════════════════════════════════"
             echo "CHIP AND TRANSFER PLAN — searched, not guessed"
             echo "══════════════════════════════════════════════════════"
-            for entry in 4180925 1169767; do
+            for entry in 1169767; do   # Village Idiots only; Santa Claude (4180925) stopped GW13
               echo
               python -W ignore strategy.py --entry "$entry" || echo "  (strategy.py failed for entry $entry — see the run log)"
             done
