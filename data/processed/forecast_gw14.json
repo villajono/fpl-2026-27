@@ -1,0 +1,8178 @@
+{
+ "generated": "2026-12-04T15:51:57",
+ "gw0": 14,
+ "horizon": 6,
+ "decay": {
+  "1": 1.0,
+  "2": 0.92,
+  "3": 0.88,
+  "4": 0.83,
+  "5": 0.8,
+  "6": 0.79
+ },
+ "current_gw": 13,
+ "n_players": 480,
+ "note": "Central estimates, locked. Downstream tools must read this file and must not recompute EV. Confidence is the share of each rate that is the player's own data rather than his position prior; it is information for the reader, not an input to the optimiser.",
+ "players": {
+  "Raya|ARS": {
+   "code": 154561,
+   "pos": "GK",
+   "team": "ARS",
+   "price": 6.2,
+   "ev": [
+    4.0997,
+    4.0637,
+    4.0435,
+    3.9651,
+    4.1821,
+    4.5513
+   ],
+   "p60": 0.97,
+   "minutes": 4479,
+   "confidence": 1.0
+  },
+  "Arrizabalaga|ARS": {
+   "code": 109745,
+   "pos": "GK",
+   "team": "ARS",
+   "price": 4.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 110,
+   "confidence": 0.244
+  },
+  "Meslier|ARS": {
+   "code": 437495,
+   "pos": "GK",
+   "team": "ARS",
+   "price": 4.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Gabriel|ARS": {
+   "code": 226597,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 8.1,
+   "ev": [
+    5.0543,
+    5.3669,
+    5.4308,
+    5.1557,
+    5.3971,
+    6.4487
+   ],
+   "p60": 0.97,
+   "minutes": 3920,
+   "confidence": 1.0
+  },
+  "J.Timber|ARS": {
+   "code": 445122,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 6.5,
+   "ev": [
+    2.413,
+    2.6392,
+    2.6875,
+    2.5066,
+    2.6415,
+    3.3267
+   ],
+   "p60": 0.58,
+   "minutes": 2996,
+   "confidence": 1.0
+  },
+  "Saliba|ARS": {
+   "code": 462424,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 5.9,
+   "ev": [
+    3.0964,
+    3.1762,
+    3.1842,
+    3.0425,
+    3.2607,
+    3.8262
+   ],
+   "p60": 0.72,
+   "minutes": 2704,
+   "confidence": 1.0
+  },
+  "Lewis-Skelly|ARS": {
+   "code": 499169,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 5.3,
+   "ev": [
+    0.7989,
+    0.8356,
+    0.8441,
+    0.8207,
+    0.8297,
+    0.9176
+   ],
+   "p60": 0.29,
+   "minutes": 1188,
+   "confidence": 1.0
+  },
+  "Calafiori|ARS": {
+   "code": 466075,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 5.7,
+   "ev": [
+    1.7329,
+    1.884,
+    1.9159,
+    1.7914,
+    1.8894,
+    2.362
+   ],
+   "p60": 0.41,
+   "minutes": 2599,
+   "confidence": 1.0
+  },
+  "Hincapie|ARS": {
+   "code": 448104,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 5.2,
+   "ev": [
+    3.124,
+    3.1875,
+    3.1917,
+    3.0597,
+    3.2755,
+    3.8054
+   ],
+   "p60": 0.7,
+   "minutes": 1989,
+   "confidence": 1.0
+  },
+  "White|ARS": {
+   "code": 198869,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 5.3,
+   "ev": [
+    2.9567,
+    3.0865,
+    3.1083,
+    2.9536,
+    3.1426,
+    3.7477
+   ],
+   "p60": 0.67,
+   "minutes": 1291,
+   "confidence": 1.0
+  },
+  "Mosquera|ARS": {
+   "code": 500040,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 5.1,
+   "ev": [
+    1.132,
+    1.1383,
+    1.1348,
+    1.088,
+    1.1832,
+    1.3757
+   ],
+   "p60": 0.29,
+   "minutes": 1154,
+   "confidence": 1.0
+  },
+  "Rice|ARS": {
+   "code": 204480,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 7.4,
+   "ev": [
+    1.894,
+    2.0797,
+    2.1263,
+    2.0373,
+    2.0178,
+    2.3356
+   ],
+   "p60": 0.44,
+   "minutes": 4034,
+   "confidence": 1.0
+  },
+  "Eze|ARS": {
+   "code": 232413,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 6.2,
+   "ev": [
+    2.9798,
+    3.4944,
+    3.6251,
+    3.3916,
+    3.3087,
+    4.1319
+   ],
+   "p60": 0.76,
+   "minutes": 2306,
+   "confidence": 1.0
+  },
+  "\u00d8degaard|ARS": {
+   "code": 184029,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 6.6,
+   "ev": [
+    3.044,
+    3.517,
+    3.6369,
+    3.4205,
+    3.3482,
+    4.1124
+   ],
+   "p60": 0.76,
+   "minutes": 2423,
+   "confidence": 1.0
+  },
+  "Madueke|ARS": {
+   "code": 248857,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 6.2,
+   "ev": [
+    2.9746,
+    3.4054,
+    3.5143,
+    3.3141,
+    3.2551,
+    3.9646
+   ],
+   "p60": 0.8,
+   "minutes": 1880,
+   "confidence": 1.0
+  },
+  "Merino|ARS": {
+   "code": 195384,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 5.6,
+   "ev": [
+    2.9429,
+    3.5328,
+    3.6833,
+    3.4213,
+    3.3136,
+    4.2323
+   ],
+   "p60": 0.67,
+   "minutes": 1362,
+   "confidence": 1.0
+  },
+  "Dowman|ARS": {
+   "code": 616077,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 5.2,
+   "ev": [
+    0.4987,
+    0.5939,
+    0.6181,
+    0.5758,
+    0.5586,
+    0.707
+   ],
+   "p60": 0.11,
+   "minutes": 181,
+   "confidence": 0.402
+  },
+  "Gy\u00f6keres|ARS": {
+   "code": 224117,
+   "pos": "FWD",
+   "team": "ARS",
+   "price": 7.0,
+   "ev": [
+    2.6285,
+    3.2837,
+    3.4532,
+    3.1835,
+    3.017,
+    3.945
+   ],
+   "p60": 0.7,
+   "minutes": 2514,
+   "confidence": 1.0
+  },
+  "Havertz|ARS": {
+   "code": 219847,
+   "pos": "FWD",
+   "team": "ARS",
+   "price": 7.4,
+   "ev": [
+    1.5726,
+    1.8953,
+    1.9788,
+    1.8459,
+    1.7639,
+    2.221
+   ],
+   "p60": 0.42,
+   "minutes": 1493,
+   "confidence": 1.0
+  },
+  "Konsa|ARS": {
+   "code": 199798,
+   "pos": "DEF",
+   "team": "ARS",
+   "price": 4.8,
+   "ev": [
+    2.4922,
+    2.5441,
+    2.547,
+    2.4349,
+    2.6206,
+    3.0716
+   ],
+   "p60": 0.6,
+   "minutes": 3946,
+   "confidence": 1.0
+  },
+  "Bruno G.|ARS": {
+   "code": 208706,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 6.7,
+   "ev": [
+    4.0788,
+    4.627,
+    4.7656,
+    4.5123,
+    4.4341,
+    5.3309
+   ],
+   "p60": 0.97,
+   "minutes": 3061,
+   "confidence": 1.0
+  },
+  "Tzolis|ARS": {
+   "code": 439509,
+   "pos": "MID",
+   "team": "ARS",
+   "price": 6.1,
+   "ev": [
+    0.5397,
+    0.5952,
+    0.609,
+    0.5813,
+    0.5779,
+    0.6777
+   ],
+   "p60": 0.17,
+   "minutes": 601,
+   "confidence": 1.0
+  },
+  "M.Bizot|AVL": {
+   "code": 72147,
+   "pos": "GK",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 675,
+   "confidence": 1.0
+  },
+  "Cash|AVL": {
+   "code": 199796,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.3,
+   "ev": [
+    1.9457,
+    2.135,
+    1.2734,
+    1.9268,
+    1.4896,
+    1.3394
+   ],
+   "p60": 0.74,
+   "minutes": 3784,
+   "confidence": 1.0
+  },
+  "Mings|AVL": {
+   "code": 149484,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    1.2414,
+    1.3244,
+    0.904,
+    1.2238,
+    1.0081,
+    0.9374
+   ],
+   "p60": 0.35,
+   "minutes": 1763,
+   "confidence": 1.0
+  },
+  "Pau|AVL": {
+   "code": 244954,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.4,
+   "ev": [
+    3.103,
+    3.3085,
+    2.1448,
+    3.0314,
+    2.4277,
+    2.2399
+   ],
+   "p60": 0.96,
+   "minutes": 2413,
+   "confidence": 1.0
+  },
+  "Bogarde|AVL": {
+   "code": 515597,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 4.8,
+   "ev": [
+    0.7552,
+    0.7687,
+    0.7196,
+    0.7553,
+    0.7305,
+    0.7227
+   ],
+   "p60": 0.29,
+   "minutes": 1058,
+   "confidence": 1.0
+  },
+  "Maatsen|AVL": {
+   "code": 441302,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.4,
+   "ev": [
+    3.0969,
+    3.2958,
+    2.1533,
+    3.024,
+    2.4305,
+    2.247
+   ],
+   "p60": 0.94,
+   "minutes": 2465,
+   "confidence": 1.0
+  },
+  "Lindel\u00f6f|AVL": {
+   "code": 184667,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    2.5693,
+    2.8111,
+    1.8523,
+    2.5768,
+    2.0985,
+    1.9221
+   ],
+   "p60": 0.85,
+   "minutes": 2022,
+   "confidence": 1.0
+  },
+  "Buend\u00eda|AVL": {
+   "code": 195546,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.7,
+   "ev": [
+    1.23,
+    1.1806,
+    1.0595,
+    1.1564,
+    1.0743,
+    1.0775
+   ],
+   "p60": 0.27,
+   "minutes": 2440,
+   "confidence": 1.0
+  },
+  "McGinn|AVL": {
+   "code": 122806,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.5,
+   "ev": [
+    3.7579,
+    3.5754,
+    3.1546,
+    3.4926,
+    3.2045,
+    3.2183
+   ],
+   "p60": 0.88,
+   "minutes": 3123,
+   "confidence": 1.0
+  },
+  "Barkley|AVL": {
+   "code": 88894,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 4.9,
+   "ev": [
+    0.8919,
+    0.8632,
+    0.7785,
+    0.8457,
+    0.7897,
+    0.7903
+   ],
+   "p60": 0.22,
+   "minutes": 1257,
+   "confidence": 1.0
+  },
+  "Kamara|AVL": {
+   "code": 226944,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.0,
+   "ev": [
+    1.9575,
+    1.9558,
+    1.8204,
+    1.9231,
+    1.8448,
+    1.8338
+   ],
+   "p60": 0.59,
+   "minutes": 2516,
+   "confidence": 1.0
+  },
+  "Burrowes|AVL": {
+   "code": 645618,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 4.3,
+   "ev": [
+    0.4761,
+    0.4585,
+    0.4121,
+    0.4491,
+    0.418,
+    0.4188
+   ],
+   "p60": 0.11,
+   "minutes": 16,
+   "confidence": 0.036
+  },
+  "George Hemmings|AVL": {
+   "code": 577285,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 4.3,
+   "ev": [
+    0.3829,
+    0.3787,
+    0.3487,
+    0.3719,
+    0.3535,
+    0.3521
+   ],
+   "p60": 0.11,
+   "minutes": 341,
+   "confidence": 0.758
+  },
+  "Alysson|AVL": {
+   "code": 653481,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 4.9,
+   "ev": [
+    1.3407,
+    1.3071,
+    1.1804,
+    1.2799,
+    1.1985,
+    1.1969
+   ],
+   "p60": 0.38,
+   "minutes": 578,
+   "confidence": 1.0
+  },
+  "Manzambi|AVL": {
+   "code": 614071,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 6.3,
+   "ev": [
+    4.329,
+    4.1147,
+    3.6779,
+    4.0314,
+    3.7262,
+    3.7472
+   ],
+   "p60": 0.78,
+   "minutes": 694,
+   "confidence": 1.0
+  },
+  "Gomes|AVL": {
+   "code": 448089,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.5,
+   "ev": [
+    3.3243,
+    3.3033,
+    3.0813,
+    3.2516,
+    3.1186,
+    3.1055
+   ],
+   "p60": 0.87,
+   "minutes": 3381,
+   "confidence": 1.0
+  },
+  "Abraham|AVL": {
+   "code": 173879,
+   "pos": "FWD",
+   "team": "AVL",
+   "price": 5.5,
+   "ev": [
+    0.8801,
+    0.8114,
+    0.7278,
+    0.7984,
+    0.733,
+    0.7446
+   ],
+   "p60": 0.17,
+   "minutes": 349,
+   "confidence": 0.776
+  },
+  "Garnacho|AVL": {
+   "code": 493105,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.6,
+   "ev": [
+    1.3046,
+    1.2263,
+    1.0701,
+    1.1967,
+    1.0872,
+    1.0951
+   ],
+   "p60": 0.27,
+   "minutes": 1295,
+   "confidence": 1.0
+  },
+  "N.Jackson|AVL": {
+   "code": 517052,
+   "pos": "FWD",
+   "team": "AVL",
+   "price": 7.2,
+   "ev": [
+    4.5948,
+    4.3087,
+    3.9608,
+    4.2546,
+    3.9824,
+    4.0304
+   ],
+   "p60": 0.9,
+   "minutes": 949,
+   "confidence": 1.0
+  },
+  "Madjo|AVL": {
+   "code": 690838,
+   "pos": "FWD",
+   "team": "AVL",
+   "price": 5.3,
+   "ev": [
+    0.1935,
+    0.1797,
+    0.1629,
+    0.1771,
+    0.1639,
+    0.1662
+   ],
+   "p60": 0.02,
+   "minutes": 52,
+   "confidence": 0.116
+  },
+  "Suzuki|AVL": {
+   "code": 433969,
+   "pos": "GK",
+   "team": "AVL",
+   "price": 5.1,
+   "ev": [
+    3.3424,
+    3.5162,
+    3.0422,
+    3.3732,
+    3.1392,
+    3.064
+   ],
+   "p60": 0.97,
+   "minutes": 1080,
+   "confidence": 1.0
+  },
+  "Rowe|AVL": {
+   "code": 569577,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.0,
+   "ev": [
+    0.1118,
+    0.1168,
+    0.0844,
+    0.1094,
+    0.0925,
+    0.0872
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Wan-Bissaka|AVL": {
+   "code": 214590,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    1.1736,
+    1.2973,
+    0.8533,
+    1.188,
+    0.9697,
+    0.8843
+   ],
+   "p60": 0.4,
+   "minutes": 2443,
+   "confidence": 1.0
+  },
+  "Goretzka|AVL": {
+   "code": 119090,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 5.9,
+   "ev": [
+    0.7382,
+    0.7106,
+    0.6365,
+    0.6955,
+    0.646,
+    0.6471
+   ],
+   "p60": 0.18,
+   "minutes": 268,
+   "confidence": 0.596
+  },
+  "Harwood-Bellis|AVL": {
+   "code": 245719,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    1.0177,
+    1.1007,
+    0.7242,
+    1.0099,
+    0.819,
+    0.7531
+   ],
+   "p60": 0.32,
+   "minutes": 292,
+   "confidence": 0.649
+  },
+  "Mbaye|AVL": {
+   "code": 638987,
+   "pos": "MID",
+   "team": "AVL",
+   "price": 6.0,
+   "ev": [
+    0.1538,
+    0.1466,
+    0.1333,
+    0.1441,
+    0.1346,
+    0.1355
+   ],
+   "p60": 0.02,
+   "minutes": 201,
+   "confidence": 0.447
+  },
+  "Wright|AVL": {
+   "code": 481283,
+   "pos": "GK",
+   "team": "AVL",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Ciss\u00e9|AVL": {
+   "code": 671103,
+   "pos": "DEF",
+   "team": "AVL",
+   "price": 4.5,
+   "ev": [
+    0.1118,
+    0.1168,
+    0.0844,
+    0.1094,
+    0.0925,
+    0.0872
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Petrovi\u0107|BOU": {
+   "code": 457569,
+   "pos": "GK",
+   "team": "BOU",
+   "price": 4.5,
+   "ev": [
+    3.5799,
+    2.6046,
+    3.4989,
+    2.8787,
+    2.7351,
+    3.1981
+   ],
+   "p60": 0.97,
+   "minutes": 4590,
+   "confidence": 1.0
+  },
+  "Forster|BOU": {
+   "code": 40383,
+   "pos": "GK",
+   "team": "BOU",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Hill|BOU": {
+   "code": 463981,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 5.8,
+   "ev": [
+    4.9058,
+    3.2394,
+    4.8022,
+    3.7272,
+    3.627,
+    4.3741
+   ],
+   "p60": 0.94,
+   "minutes": 3272,
+   "confidence": 1.0
+  },
+  "Truffert|BOU": {
+   "code": 494521,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 5.4,
+   "ev": [
+    4.4469,
+    2.6516,
+    4.3401,
+    3.168,
+    3.0998,
+    3.8898
+   ],
+   "p60": 0.97,
+   "minutes": 4541,
+   "confidence": 1.0
+  },
+  "Diakit\u00e9|BOU": {
+   "code": 242882,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 4.9,
+   "ev": [
+    1.3784,
+    0.8692,
+    1.3418,
+    1.0284,
+    0.955,
+    1.1994
+   ],
+   "p60": 0.33,
+   "minutes": 1308,
+   "confidence": 1.0
+  },
+  "Milosavljevi\u0107|BOU": {
+   "code": 620487,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 4.9,
+   "ev": [
+    0.8221,
+    0.5066,
+    0.803,
+    0.5986,
+    0.5829,
+    0.7232
+   ],
+   "p60": 0.17,
+   "minutes": 367,
+   "confidence": 0.816
+  },
+  "Smith|BOU": {
+   "code": 54469,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 4.5,
+   "ev": [
+    3.2972,
+    1.7606,
+    3.1969,
+    2.2197,
+    2.0871,
+    2.7911
+   ],
+   "p60": 0.91,
+   "minutes": 2172,
+   "confidence": 1.0
+  },
+  "Soler|BOU": {
+   "code": 575901,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 4.0,
+   "ev": [
+    0.5111,
+    0.2968,
+    0.4986,
+    0.3587,
+    0.3514,
+    0.4455
+   ],
+   "p60": 0.11,
+   "minutes": 40,
+   "confidence": 0.089
+  },
+  "Rayan|BOU": {
+   "code": 499604,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 6.3,
+   "ev": [
+    4.3554,
+    3.0285,
+    4.3358,
+    3.2839,
+    3.7519,
+    4.1397
+   ],
+   "p60": 0.94,
+   "minutes": 2227,
+   "confidence": 1.0
+  },
+  "Tavernier|BOU": {
+   "code": 201658,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 6.9,
+   "ev": [
+    3.7139,
+    2.5415,
+    3.7015,
+    2.7606,
+    3.211,
+    3.5402
+   ],
+   "p60": 0.59,
+   "minutes": 3780,
+   "confidence": 1.0
+  },
+  "Scott|BOU": {
+   "code": 503139,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 5.9,
+   "ev": [
+    3.5131,
+    2.7693,
+    3.4983,
+    2.9174,
+    3.1516,
+    3.3793
+   ],
+   "p60": 0.71,
+   "minutes": 3412,
+   "confidence": 1.0
+  },
+  "Kluivert|BOU": {
+   "code": 222683,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 5.9,
+   "ev": [
+    1.5571,
+    1.0538,
+    1.5504,
+    1.1497,
+    1.3328,
+    1.4779
+   ],
+   "p60": 0.32,
+   "minutes": 1561,
+   "confidence": 1.0
+  },
+  "Cook|BOU": {
+   "code": 155408,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 4.9,
+   "ev": [
+    1.0758,
+    0.9475,
+    1.0695,
+    0.9779,
+    0.991,
+    1.0403
+   ],
+   "p60": 0.3,
+   "minutes": 1270,
+   "confidence": 1.0
+  },
+  "Gannon-Doak|BOU": {
+   "code": 496208,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 4.7,
+   "ev": [
+    0.5806,
+    0.4407,
+    0.5783,
+    0.4679,
+    0.5156,
+    0.5571
+   ],
+   "p60": 0.11,
+   "minutes": 202,
+   "confidence": 0.449
+  },
+  "Adams|BOU": {
+   "code": 200785,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 5.0,
+   "ev": [
+    3.1546,
+    2.7861,
+    3.1347,
+    2.8759,
+    2.8999,
+    3.0463
+   ],
+   "p60": 0.95,
+   "minutes": 2744,
+   "confidence": 1.0
+  },
+  "Brooks|BOU": {
+   "code": 111317,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 4.9,
+   "ev": [
+    1.2629,
+    0.7957,
+    1.2585,
+    0.8823,
+    1.0657,
+    1.1954
+   ],
+   "p60": 0.21,
+   "minutes": 1313,
+   "confidence": 1.0
+  },
+  "Christie|BOU": {
+   "code": 158499,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 5.0,
+   "ev": [
+    1.2047,
+    0.9311,
+    1.1991,
+    0.9858,
+    1.0706,
+    1.1549
+   ],
+   "p60": 0.27,
+   "minutes": 1539,
+   "confidence": 1.0
+  },
+  "Adli|BOU": {
+   "code": 489888,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 4.8,
+   "ev": [
+    3.2087,
+    2.2728,
+    3.1962,
+    2.4512,
+    2.791,
+    3.061
+   ],
+   "p60": 0.6,
+   "minutes": 1162,
+   "confidence": 1.0
+  },
+  "Kroupi.Jr|BOU": {
+   "code": 560262,
+   "pos": "MID",
+   "team": "BOU",
+   "price": 7.3,
+   "ev": [
+    3.3633,
+    2.1722,
+    3.3511,
+    2.3942,
+    2.8548,
+    3.1881
+   ],
+   "p60": 0.58,
+   "minutes": 2014,
+   "confidence": 1.0
+  },
+  "Evanilson|BOU": {
+   "code": 444102,
+   "pos": "FWD",
+   "team": "BOU",
+   "price": 6.7,
+   "ev": [
+    4.5354,
+    3.2761,
+    4.5354,
+    3.494,
+    4.0753,
+    4.3933
+   ],
+   "p60": 0.94,
+   "minutes": 3830,
+   "confidence": 1.0
+  },
+  "Rodr\u00edguez|BOU": {
+   "code": 561245,
+   "pos": "FWD",
+   "team": "BOU",
+   "price": 6.0,
+   "ev": [
+    0.1824,
+    0.1282,
+    0.1824,
+    0.1376,
+    0.1626,
+    0.1763
+   ],
+   "p60": 0.02,
+   "minutes": 74,
+   "confidence": 0.164
+  },
+  "Silva|BOU": {
+   "code": 483067,
+   "pos": "DEF",
+   "team": "BOU",
+   "price": 5.2,
+   "ev": [
+    5.4555,
+    3.4798,
+    5.3519,
+    4.0212,
+    4.0637,
+    4.8889
+   ],
+   "p60": 0.94,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Jebbison|BOU": {
+   "code": 523700,
+   "pos": "FWD",
+   "team": "BOU",
+   "price": 5.0,
+   "ev": [
+    0.17,
+    0.1228,
+    0.17,
+    0.1309,
+    0.1528,
+    0.1647
+   ],
+   "p60": 0.02,
+   "minutes": 31,
+   "confidence": 0.069
+  },
+  "Di Gregorio|BOU": {
+   "code": 230650,
+   "pos": "GK",
+   "team": "BOU",
+   "price": 4.5,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Kelleher|BRE": {
+   "code": 200720,
+   "pos": "GK",
+   "team": "BRE",
+   "price": 5.0,
+   "ev": [
+    3.2105,
+    3.3931,
+    3.4271,
+    3.5168,
+    3.5902,
+    3.4196
+   ],
+   "p60": 0.97,
+   "minutes": 4500,
+   "confidence": 1.0
+  },
+  "Valdimarsson|BRE": {
+   "code": 507433,
+   "pos": "GK",
+   "team": "BRE",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 90,
+   "confidence": 0.2
+  },
+  "Van den Berg|BRE": {
+   "code": 444765,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.9,
+   "ev": [
+    3.1764,
+    3.5734,
+    3.7454,
+    4.0051,
+    4.0302,
+    3.8314
+   ],
+   "p60": 0.97,
+   "minutes": 3349,
+   "confidence": 1.0
+  },
+  "Lewis-Potter|BRE": {
+   "code": 249231,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.5,
+   "ev": [
+    3.7146,
+    3.7639,
+    3.9712,
+    4.1698,
+    3.9964,
+    4.1568
+   ],
+   "p60": 0.92,
+   "minutes": 2974,
+   "confidence": 1.0
+  },
+  "Ajer|BRE": {
+   "code": 191866,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.6,
+   "ev": [
+    2.7748,
+    3.1611,
+    3.2958,
+    3.5196,
+    3.5755,
+    3.3487
+   ],
+   "p60": 0.94,
+   "minutes": 2975,
+   "confidence": 1.0
+  },
+  "Kayode|BRE": {
+   "code": 607464,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.5,
+   "ev": [
+    2.4446,
+    2.8416,
+    3.0146,
+    3.2751,
+    3.2992,
+    3.1015
+   ],
+   "p60": 0.97,
+   "minutes": 4269,
+   "confidence": 1.0
+  },
+  "Ji-soo|BRE": {
+   "code": 570241,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.4,
+   "ev": [
+    0.0969,
+    0.1076,
+    0.1123,
+    0.1192,
+    0.1196,
+    0.1147
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Schuster|BRE": {
+   "code": 513086,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.4,
+   "ev": [
+    0.3681,
+    0.3991,
+    0.4124,
+    0.4325,
+    0.4344,
+    0.4191
+   ],
+   "p60": 0.07,
+   "minutes": 298,
+   "confidence": 0.662
+  },
+  "Schade|BRE": {
+   "code": 513418,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 6.0,
+   "ev": [
+    3.2505,
+    3.2847,
+    3.5702,
+    3.8335,
+    3.5767,
+    3.8326
+   ],
+   "p60": 0.74,
+   "minutes": 3672,
+   "confidence": 1.0
+  },
+  "O.Dango|BRE": {
+   "code": 533463,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 6.2,
+   "ev": [
+    4.5447,
+    4.5884,
+    4.9173,
+    5.222,
+    4.9284,
+    5.2189
+   ],
+   "p60": 0.92,
+   "minutes": 2952,
+   "confidence": 1.0
+  },
+  "Damsgaard|BRE": {
+   "code": 440089,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.2,
+   "ev": [
+    3.874,
+    3.9224,
+    4.1232,
+    4.3157,
+    4.148,
+    4.3029
+   ],
+   "p60": 0.9,
+   "minutes": 2647,
+   "confidence": 1.0
+  },
+  "Jensen|BRE": {
+   "code": 207283,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.4,
+   "ev": [
+    1.2187,
+    1.2369,
+    1.3004,
+    1.3622,
+    1.3107,
+    1.3567
+   ],
+   "p60": 0.33,
+   "minutes": 2602,
+   "confidence": 1.0
+  },
+  "Janelt|BRE": {
+   "code": 204580,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.0,
+   "ev": [
+    3.3215,
+    3.3771,
+    3.477,
+    3.5823,
+    3.5157,
+    3.56
+   ],
+   "p60": 0.94,
+   "minutes": 2505,
+   "confidence": 1.0
+  },
+  "Carvalho|BRE": {
+   "code": 244858,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.0,
+   "ev": [
+    0.9899,
+    0.9963,
+    1.0934,
+    1.1814,
+    1.0912,
+    1.1837
+   ],
+   "p60": 0.17,
+   "minutes": 117,
+   "confidence": 0.26
+  },
+  "Yarmoliuk|BRE": {
+   "code": 508395,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 4.6,
+   "ev": [
+    1.258,
+    1.2809,
+    1.311,
+    1.3445,
+    1.3278,
+    1.3347
+   ],
+   "p60": 0.38,
+   "minutes": 3129,
+   "confidence": 1.0
+  },
+  "Dasilva|BRE": {
+   "code": 183656,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 4.8,
+   "ev": [
+    0.4447,
+    0.4505,
+    0.4762,
+    0.5007,
+    0.4791,
+    0.4992
+   ],
+   "p60": 0.11,
+   "minutes": 2,
+   "confidence": 0.004
+  },
+  "Anthony|BRE": {
+   "code": 444180,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.9,
+   "ev": [
+    3.327,
+    3.3761,
+    3.5748,
+    3.7656,
+    3.6004,
+    3.7522
+   ],
+   "p60": 0.91,
+   "minutes": 3434,
+   "confidence": 1.0
+  },
+  "Thiago|BRE": {
+   "code": 502500,
+   "pos": "FWD",
+   "team": "BRE",
+   "price": 7.7,
+   "ev": [
+    1.6151,
+    1.6084,
+    1.7519,
+    1.8772,
+    1.7353,
+    1.8888
+   ],
+   "p60": 0.35,
+   "minutes": 4106,
+   "confidence": 1.0
+  },
+  "M.Sangar\u00e9|BRE": {
+   "code": 513545,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 5.3,
+   "ev": [
+    2.9141,
+    2.9585,
+    3.039,
+    3.1236,
+    3.0697,
+    3.1058
+   ],
+   "p60": 0.75,
+   "minutes": 775,
+   "confidence": 1.0
+  },
+  "Diouf|BRE": {
+   "code": 613804,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.4,
+   "ev": [
+    0.893,
+    1.0387,
+    1.0841,
+    1.1636,
+    1.1898,
+    1.0989
+   ],
+   "p60": 0.35,
+   "minutes": 2921,
+   "confidence": 1.0
+  },
+  "Nunes|BRE": {
+   "code": 626464,
+   "pos": "MID",
+   "team": "BRE",
+   "price": 4.5,
+   "ev": [
+    0.1341,
+    0.135,
+    0.1421,
+    0.1486,
+    0.1423,
+    0.1485
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Fredrick|BRE": {
+   "code": 612534,
+   "pos": "DEF",
+   "team": "BRE",
+   "price": 4.0,
+   "ev": [
+    0.0969,
+    0.1076,
+    0.1123,
+    0.1192,
+    0.1196,
+    0.1147
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Balcombe|BRE": {
+   "code": 235448,
+   "pos": "GK",
+   "team": "BRE",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Verbruggen|BHA": {
+   "code": 489639,
+   "pos": "GK",
+   "team": "BHA",
+   "price": 4.8,
+   "ev": [
+    3.5109,
+    3.8646,
+    4.0249,
+    3.6342,
+    3.5527,
+    3.5128
+   ],
+   "p60": 0.97,
+   "minutes": 4590,
+   "confidence": 1.0
+  },
+  "Steele|BHA": {
+   "code": 49262,
+   "pos": "GK",
+   "team": "BHA",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "F.Kad\u0131o\u011flu|BHA": {
+   "code": 231416,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.3,
+   "ev": [
+    2.6959,
+    3.3722,
+    3.7693,
+    2.9281,
+    2.6835,
+    2.8517
+   ],
+   "p60": 0.88,
+   "minutes": 3813,
+   "confidence": 1.0
+  },
+  "Boscagli|BHA": {
+   "code": 204120,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.5,
+   "ev": [
+    1.176,
+    1.4583,
+    1.6084,
+    1.2753,
+    1.1838,
+    1.2213
+   ],
+   "p60": 0.39,
+   "minutes": 1692,
+   "confidence": 1.0
+  },
+  "De Cuyper|BHA": {
+   "code": 465730,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 5.6,
+   "ev": [
+    3.7545,
+    4.758,
+    5.5689,
+    4.0657,
+    3.5513,
+    4.2685
+   ],
+   "p60": 0.94,
+   "minutes": 2475,
+   "confidence": 1.0
+  },
+  "Coppola|BHA": {
+   "code": 550090,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.5,
+   "ev": [
+    0.4943,
+    0.6161,
+    0.6782,
+    0.5376,
+    0.4998,
+    0.5104
+   ],
+   "p60": 0.17,
+   "minutes": 193,
+   "confidence": 0.429
+  },
+  "Costinha|BHA": {
+   "code": 451490,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.5,
+   "ev": [
+    2.2987,
+    2.8758,
+    3.2808,
+    2.4869,
+    2.2329,
+    2.5162
+   ],
+   "p60": 0.64,
+   "minutes": 532,
+   "confidence": 1.0
+  },
+  "Svoboda|BHA": {
+   "code": 454490,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 5.0,
+   "ev": [
+    0.7664,
+    0.946,
+    1.0453,
+    0.8291,
+    0.7682,
+    0.8001
+   ],
+   "p60": 0.24,
+   "minutes": 95,
+   "confidence": 0.211
+  },
+  "Minteh|BHA": {
+   "code": 592031,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.8,
+   "ev": [
+    1.1934,
+    1.3362,
+    1.4998,
+    1.2302,
+    1.1249,
+    1.3269
+   ],
+   "p60": 0.32,
+   "minutes": 2443,
+   "confidence": 1.0
+  },
+  "Hinshelwood|BHA": {
+   "code": 532529,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.9,
+   "ev": [
+    2.9885,
+    3.452,
+    4.0186,
+    3.1028,
+    2.7358,
+    3.4685
+   ],
+   "p60": 0.69,
+   "minutes": 1995,
+   "confidence": 1.0
+  },
+  "Gro\u00df|BHA": {
+   "code": 60307,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 6.4,
+   "ev": [
+    4.2957,
+    4.8412,
+    5.4918,
+    4.4324,
+    4.0119,
+    4.8394
+   ],
+   "p60": 0.97,
+   "minutes": 2786,
+   "confidence": 1.0
+  },
+  "Georginio|BHA": {
+   "code": 463067,
+   "pos": "FWD",
+   "team": "BHA",
+   "price": 5.2,
+   "ev": [
+    1.7626,
+    1.9518,
+    2.212,
+    1.8052,
+    1.6348,
+    1.9964
+   ],
+   "p60": 0.52,
+   "minutes": 2113,
+   "confidence": 1.0
+  },
+  "Gomez|BHA": {
+   "code": 514254,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.1,
+   "ev": [
+    3.7817,
+    4.2497,
+    4.7969,
+    3.9006,
+    3.5477,
+    4.2336
+   ],
+   "p60": 0.94,
+   "minutes": 3214,
+   "confidence": 1.0
+  },
+  "Ayari|BHA": {
+   "code": 509416,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.4,
+   "ev": [
+    2.2318,
+    2.4794,
+    2.7613,
+    2.2958,
+    2.1144,
+    2.4611
+   ],
+   "p60": 0.57,
+   "minutes": 2828,
+   "confidence": 1.0
+  },
+  "Wieffer|BHA": {
+   "code": 467779,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.8,
+   "ev": [
+    1.2086,
+    1.4775,
+    1.6516,
+    1.2985,
+    1.1901,
+    1.2912
+   ],
+   "p60": 0.32,
+   "minutes": 2160,
+   "confidence": 1.0
+  },
+  "Oriola|BHA": {
+   "code": 556637,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 4.3,
+   "ev": [
+    0.4318,
+    0.4806,
+    0.5365,
+    0.4444,
+    0.4084,
+    0.4774
+   ],
+   "p60": 0.11,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Kostoulas|BHA": {
+   "code": 647850,
+   "pos": "FWD",
+   "team": "BHA",
+   "price": 5.6,
+   "ev": [
+    2.4637,
+    2.7467,
+    3.1358,
+    2.5274,
+    2.2727,
+    2.8134
+   ],
+   "p60": 0.63,
+   "minutes": 1183,
+   "confidence": 1.0
+  },
+  "Struijk|BHA": {
+   "code": 222694,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.9,
+   "ev": [
+    2.5593,
+    3.1414,
+    3.4993,
+    2.7567,
+    2.5352,
+    2.7139
+   ],
+   "p60": 0.73,
+   "minutes": 3225,
+   "confidence": 1.0
+  },
+  "Vuskovic|BHA": {
+   "code": 610799,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 5.4,
+   "ev": [
+    2.9606,
+    3.5988,
+    4.0218,
+    3.1725,
+    2.9087,
+    3.1692
+   ],
+   "p60": 0.75,
+   "minutes": 1110,
+   "confidence": 1.0
+  },
+  "David|BHA": {
+   "code": 538007,
+   "pos": "FWD",
+   "team": "BHA",
+   "price": 5.9,
+   "ev": [
+    0.1278,
+    0.1475,
+    0.1745,
+    0.1322,
+    0.1145,
+    0.1521
+   ],
+   "p60": 0.02,
+   "minutes": 23,
+   "confidence": 0.051
+  },
+  "Osman|BHA": {
+   "code": 612855,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 4.9,
+   "ev": [
+    0.1326,
+    0.1456,
+    0.1614,
+    0.1358,
+    0.1256,
+    0.146
+   ],
+   "p60": 0.02,
+   "minutes": 53,
+   "confidence": 0.118
+  },
+  "Hadjam|BHA": {
+   "code": 512123,
+   "pos": "DEF",
+   "team": "BHA",
+   "price": 4.5,
+   "ev": [
+    0.1114,
+    0.133,
+    0.1474,
+    0.1186,
+    0.1095,
+    0.1189
+   ],
+   "p60": 0.02,
+   "minutes": 57,
+   "confidence": 0.127
+  },
+  "Andr\u00e9s|BHA": {
+   "code": 592984,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.5,
+   "ev": [
+    2.2724,
+    2.492,
+    2.7087,
+    2.3338,
+    2.1965,
+    2.4321
+   ],
+   "p60": 0.83,
+   "minutes": 720,
+   "confidence": 1.0
+  },
+  "Azeez|BHA": {
+   "code": 471551,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 5.5,
+   "ev": [
+    0.1324,
+    0.1453,
+    0.161,
+    0.1356,
+    0.1254,
+    0.1456
+   ],
+   "p60": 0.02,
+   "minutes": 11,
+   "confidence": 0.024
+  },
+  "Ibrahim|BHA": {
+   "code": 661016,
+   "pos": "MID",
+   "team": "BHA",
+   "price": 4.5,
+   "ev": [
+    0.1327,
+    0.1459,
+    0.162,
+    0.136,
+    0.1256,
+    0.1463
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Martinez|CHE": {
+   "code": 98980,
+   "pos": "GK",
+   "team": "CHE",
+   "price": 4.9,
+   "ev": [
+    3.4659,
+    3.3372,
+    3.8141,
+    3.8249,
+    3.7548,
+    3.6709
+   ],
+   "p60": 0.97,
+   "minutes": 3629,
+   "confidence": 1.0
+  },
+  "Rogers|CHE": {
+   "code": 244850,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 8.1,
+   "ev": [
+    3.7277,
+    3.5159,
+    4.3842,
+    4.1651,
+    4.3923,
+    4.1425
+   ],
+   "p60": 0.97,
+   "minutes": 4430,
+   "confidence": 1.0
+  },
+  "Henderson|CHE": {
+   "code": 56979,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 4.9,
+   "ev": [
+    2.7369,
+    2.6374,
+    3.0045,
+    2.9459,
+    2.9934,
+    2.9043
+   ],
+   "p60": 0.93,
+   "minutes": 2570,
+   "confidence": 1.0
+  },
+  "Welbeck|CHE": {
+   "code": 50175,
+   "pos": "FWD",
+   "team": "CHE",
+   "price": 5.7,
+   "ev": [
+    1.2439,
+    1.1877,
+    1.4403,
+    1.358,
+    1.4505,
+    1.3689
+   ],
+   "p60": 0.32,
+   "minutes": 2460,
+   "confidence": 1.0
+  },
+  "Gusto|CHE": {
+   "code": 482609,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 4.8,
+   "ev": [
+    1.9053,
+    1.5615,
+    2.599,
+    2.5461,
+    2.528,
+    2.3433
+   ],
+   "p60": 0.7,
+   "minutes": 2638,
+   "confidence": 1.0
+  },
+  "Fofana|CHE": {
+   "code": 444463,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 5.0,
+   "ev": [
+    1.318,
+    1.1316,
+    1.6695,
+    1.6622,
+    1.6247,
+    1.5397
+   ],
+   "p60": 0.41,
+   "minutes": 2355,
+   "confidence": 1.0
+  },
+  "Colwill|CHE": {
+   "code": 460028,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 4.8,
+   "ev": [
+    1.964,
+    1.6343,
+    2.6014,
+    2.5754,
+    2.5258,
+    2.3661
+   ],
+   "p60": 0.71,
+   "minutes": 1185,
+   "confidence": 1.0
+  },
+  "Acheampong|CHE": {
+   "code": 577016,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 4.5,
+   "ev": [
+    1.3555,
+    1.1514,
+    1.7402,
+    1.7325,
+    1.6911,
+    1.5981
+   ],
+   "p60": 0.45,
+   "minutes": 1422,
+   "confidence": 1.0
+  },
+  "Palestra|CHE": {
+   "code": 620109,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 5.2,
+   "ev": [
+    0.3199,
+    0.2663,
+    0.422,
+    0.4181,
+    0.4099,
+    0.3844
+   ],
+   "p60": 0.11,
+   "minutes": 183,
+   "confidence": 0.407
+  },
+  "Palmer|CHE": {
+   "code": 244851,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 9.6,
+   "ev": [
+    4.0082,
+    3.757,
+    4.8038,
+    4.5253,
+    4.8197,
+    4.5115
+   ],
+   "p60": 0.95,
+   "minutes": 3102,
+   "confidence": 1.0
+  },
+  "Neto|CHE": {
+   "code": 247632,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 6.5,
+   "ev": [
+    3.3229,
+    3.1439,
+    3.8708,
+    3.6931,
+    3.8751,
+    3.6687
+   ],
+   "p60": 0.9,
+   "minutes": 3573,
+   "confidence": 1.0
+  },
+  "Est\u00eav\u00e3o|CHE": {
+   "code": 624773,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 6.3,
+   "ev": [
+    1.0329,
+    0.9742,
+    1.2165,
+    1.154,
+    1.2193,
+    1.1489
+   ],
+   "p60": 0.25,
+   "minutes": 1108,
+   "confidence": 1.0
+  },
+  "Gittens|CHE": {
+   "code": 463936,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 5.8,
+   "ev": [
+    0.7866,
+    0.7448,
+    0.9136,
+    0.873,
+    0.9143,
+    0.8667
+   ],
+   "p60": 0.22,
+   "minutes": 486,
+   "confidence": 1.0
+  },
+  "Caicedo|CHE": {
+   "code": 486672,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 5.3,
+   "ev": [
+    2.8947,
+    2.805,
+    3.1307,
+    3.0836,
+    3.1187,
+    3.0421
+   ],
+   "p60": 0.9,
+   "minutes": 3437,
+   "confidence": 1.0
+  },
+  "Lavia|CHE": {
+   "code": 514356,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 5.0,
+   "ev": [
+    2.8117,
+    2.7109,
+    3.0934,
+    3.0226,
+    3.086,
+    2.9885
+   ],
+   "p60": 0.82,
+   "minutes": 1086,
+   "confidence": 1.0
+  },
+  "Quenda|CHE": {
+   "code": 593117,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 5.2,
+   "ev": [
+    0.1996,
+    0.192,
+    0.2227,
+    0.2153,
+    0.2228,
+    0.2142
+   ],
+   "p60": 0.04,
+   "minutes": 133,
+   "confidence": 0.296
+  },
+  "Mheuka|CHE": {
+   "code": 567119,
+   "pos": "FWD",
+   "team": "CHE",
+   "price": 4.5,
+   "ev": [
+    0.4484,
+    0.4271,
+    0.5227,
+    0.4916,
+    0.5266,
+    0.4957
+   ],
+   "p60": 0.11,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Emegha|CHE": {
+   "code": 503037,
+   "pos": "FWD",
+   "team": "CHE",
+   "price": 4.9,
+   "ev": [
+    2.9723,
+    2.8514,
+    3.3942,
+    3.2175,
+    3.4163,
+    3.2408
+   ],
+   "p60": 0.58,
+   "minutes": 201,
+   "confidence": 0.447
+  },
+  "Penders|CHE": {
+   "code": 549939,
+   "pos": "GK",
+   "team": "CHE",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 285,
+   "confidence": 0.633
+  },
+  "Barco|CHE": {
+   "code": 543158,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 5.3,
+   "ev": [
+    0.2153,
+    0.2047,
+    0.249,
+    0.2372,
+    0.2497,
+    0.2366
+   ],
+   "p60": 0.04,
+   "minutes": 124,
+   "confidence": 0.276
+  },
+  "Chavarria|CHE": {
+   "code": 498444,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 4.9,
+   "ev": [
+    1.9099,
+    1.563,
+    2.5576,
+    2.5509,
+    2.4719,
+    2.3182
+   ],
+   "p60": 0.78,
+   "minutes": 637,
+   "confidence": 1.0
+  },
+  "Nicoll-Jazuli|CHE": {
+   "code": 636846,
+   "pos": "MID",
+   "team": "CHE",
+   "price": 4.5,
+   "ev": [
+    0.1328,
+    0.1276,
+    0.1496,
+    0.1437,
+    0.1499,
+    0.1434
+   ],
+   "p60": 0.02,
+   "minutes": 3,
+   "confidence": 0.007
+  },
+  "Sharman-Lowe|CHE": {
+   "code": 499857,
+   "pos": "GK",
+   "team": "CHE",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Subuloye|CHE": {
+   "code": 616109,
+   "pos": "DEF",
+   "team": "CHE",
+   "price": 4.0,
+   "ev": [
+    0.1018,
+    0.0886,
+    0.1273,
+    0.1251,
+    0.1249,
+    0.118
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Pinnock|COV": {
+   "code": 231065,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 4.5,
+   "ev": [
+    2.4308,
+    3.3686,
+    2.4458,
+    2.7807,
+    2.9812,
+    2.2297
+   ],
+   "p60": 0.88,
+   "minutes": 1320,
+   "confidence": 1.0
+  },
+  "Onyeka|COV": {
+   "code": 428580,
+   "pos": "MID",
+   "team": "COV",
+   "price": 4.8,
+   "ev": [
+    1.1083,
+    1.1892,
+    1.0978,
+    1.132,
+    1.1577,
+    1.0653
+   ],
+   "p60": 0.34,
+   "minutes": 561,
+   "confidence": 1.0
+  },
+  "Rushworth|COV": {
+   "code": 472739,
+   "pos": "GK",
+   "team": "COV",
+   "price": 4.5,
+   "ev": [
+    2.402,
+    2.999,
+    2.4189,
+    2.6061,
+    2.726,
+    2.321
+   ],
+   "p60": 0.97,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Wilson|COV": {
+   "code": 110690,
+   "pos": "GK",
+   "team": "COV",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Thomas|COV": {
+   "code": 461102,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 4.0,
+   "ev": [
+    2.9671,
+    3.9555,
+    2.951,
+    3.3239,
+    3.5588,
+    2.6778
+   ],
+   "p60": 0.85,
+   "minutes": 946,
+   "confidence": 1.0
+  },
+  "van Ewijk|COV": {
+   "code": 451284,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 3.9,
+   "ev": [
+    1.7493,
+    2.7176,
+    1.7693,
+    2.1123,
+    2.3159,
+    1.5526
+   ],
+   "p60": 0.92,
+   "minutes": 1080,
+   "confidence": 1.0
+  },
+  "Dasilva|COV": {
+   "code": 173878,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 4.0,
+   "ev": [
+    0.8208,
+    1.2906,
+    0.8171,
+    0.9921,
+    1.1008,
+    0.6927
+   ],
+   "p60": 0.41,
+   "minutes": 984,
+   "confidence": 1.0
+  },
+  "Kesler-Hayden|COV": {
+   "code": 465390,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 3.9,
+   "ev": [
+    0.0842,
+    0.1158,
+    0.0836,
+    0.096,
+    0.1036,
+    0.0743
+   ],
+   "p60": 0.02,
+   "minutes": 3,
+   "confidence": 0.007
+  },
+  "Bidwell|COV": {
+   "code": 80178,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 4.0,
+   "ev": [
+    0.0837,
+    0.1153,
+    0.0831,
+    0.0954,
+    0.1031,
+    0.0737
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Latibeaudiere|COV": {
+   "code": 204813,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 3.9,
+   "ev": [
+    0.0854,
+    0.117,
+    0.0848,
+    0.0972,
+    0.1048,
+    0.0754
+   ],
+   "p60": 0.02,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Rudoni|COV": {
+   "code": 480457,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.0,
+   "ev": [
+    4.0422,
+    4.5134,
+    3.92,
+    4.1637,
+    4.3595,
+    3.635
+   ],
+   "p60": 0.92,
+   "minutes": 972,
+   "confidence": 1.0
+  },
+  "Grimes|COV": {
+   "code": 168144,
+   "pos": "MID",
+   "team": "COV",
+   "price": 4.7,
+   "ev": [
+    1.7846,
+    1.9242,
+    1.7731,
+    1.8273,
+    1.8668,
+    1.7273
+   ],
+   "p60": 0.7,
+   "minutes": 897,
+   "confidence": 1.0
+  },
+  "Sakamoto|COV": {
+   "code": 501459,
+   "pos": "MID",
+   "team": "COV",
+   "price": 4.8,
+   "ev": [
+    2.4081,
+    2.6563,
+    2.3649,
+    2.4778,
+    2.5652,
+    2.2477
+   ],
+   "p60": 0.85,
+   "minutes": 641,
+   "confidence": 1.0
+  },
+  "Mason-Clark|COV": {
+   "code": 241293,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.2,
+   "ev": [
+    0.2227,
+    0.2462,
+    0.2168,
+    0.2288,
+    0.2384,
+    0.203
+   ],
+   "p60": 0.05,
+   "minutes": 339,
+   "confidence": 0.753
+  },
+  "Torp|COV": {
+   "code": 226965,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.3,
+   "ev": [
+    2.1086,
+    2.3158,
+    2.0679,
+    2.1656,
+    2.2419,
+    1.963
+   ],
+   "p60": 0.63,
+   "minutes": 386,
+   "confidence": 0.858
+  },
+  "Shepherd|COV": {
+   "code": 684268,
+   "pos": "MID",
+   "team": "COV",
+   "price": 4.3,
+   "ev": [
+    0.1349,
+    0.1474,
+    0.1315,
+    0.1381,
+    0.1434,
+    0.1236
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Tchaouna|COV": {
+   "code": 469272,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.2,
+   "ev": [
+    0.7865,
+    0.8684,
+    0.7711,
+    0.8092,
+    0.8389,
+    0.7307
+   ],
+   "p60": 0.26,
+   "minutes": 1474,
+   "confidence": 1.0
+  },
+  "Thomas-Asante|COV": {
+   "code": 230730,
+   "pos": "FWD",
+   "team": "COV",
+   "price": 5.0,
+   "ev": [
+    2.4693,
+    2.6713,
+    2.3941,
+    2.5152,
+    2.6162,
+    2.2363
+   ],
+   "p60": 0.61,
+   "minutes": 631,
+   "confidence": 1.0
+  },
+  "Simms|COV": {
+   "code": 218997,
+   "pos": "FWD",
+   "team": "COV",
+   "price": 4.8,
+   "ev": [
+    0.2239,
+    0.2437,
+    0.2166,
+    0.2284,
+    0.2383,
+    0.2011
+   ],
+   "p60": 0.04,
+   "minutes": 143,
+   "confidence": 0.318
+  },
+  "Hamer|COV": {
+   "code": 196100,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.2,
+   "ev": [
+    0.8829,
+    0.9821,
+    0.8598,
+    0.9092,
+    0.9484,
+    0.804
+   ],
+   "p60": 0.24,
+   "minutes": 152,
+   "confidence": 0.338
+  },
+  "Cherif|COV": {
+   "code": 627221,
+   "pos": "FWD",
+   "team": "COV",
+   "price": 5.0,
+   "ev": [
+    0.8746,
+    0.9229,
+    0.8566,
+    0.8856,
+    0.9097,
+    0.8189
+   ],
+   "p60": 0.27,
+   "minutes": 361,
+   "confidence": 0.802
+  },
+  "Bentley|COV": {
+   "code": 79602,
+   "pos": "GK",
+   "team": "COV",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 270,
+   "confidence": 0.6
+  },
+  "Gboho|COV": {
+   "code": 242893,
+   "pos": "MID",
+   "team": "COV",
+   "price": 5.5,
+   "ev": [
+    2.0767,
+    2.2965,
+    2.0319,
+    2.1367,
+    2.2189,
+    1.9179
+   ],
+   "p60": 0.64,
+   "minutes": 315,
+   "confidence": 0.7
+  },
+  "Mfuni|COV": {
+   "code": 566213,
+   "pos": "DEF",
+   "team": "COV",
+   "price": 4.0,
+   "ev": [
+    2.7519,
+    3.7486,
+    2.7286,
+    3.109,
+    3.3511,
+    2.4432
+   ],
+   "p60": 0.84,
+   "minutes": 577,
+   "confidence": 1.0
+  },
+  "Disasi|CRY": {
+   "code": 220362,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.4,
+   "ev": [
+    1.9456,
+    1.9021,
+    2.1534,
+    1.772,
+    1.8912,
+    1.6724
+   ],
+   "p60": 0.6,
+   "minutes": 1843,
+   "confidence": 1.0
+  },
+  "Henderson|CRY": {
+   "code": 172649,
+   "pos": "GK",
+   "team": "CRY",
+   "price": 4.9,
+   "ev": [
+    3.1312,
+    3.0672,
+    3.2787,
+    3.0841,
+    3.0796,
+    2.9855
+   ],
+   "p60": 0.97,
+   "minutes": 4050,
+   "confidence": 1.0
+  },
+  "Benitez|CRY": {
+   "code": 121709,
+   "pos": "GK",
+   "team": "CRY",
+   "price": 4.5,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 540,
+   "confidence": 1.0
+  },
+  "Richards|CRY": {
+   "code": 427623,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.9,
+   "ev": [
+    3.492,
+    3.4141,
+    3.8256,
+    3.226,
+    3.4009,
+    3.0545
+   ],
+   "p60": 0.97,
+   "minutes": 3995,
+   "confidence": 1.0
+  },
+  "Canvot|CRY": {
+   "code": 651426,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.7,
+   "ev": [
+    2.4994,
+    2.4323,
+    2.7428,
+    2.3212,
+    2.428,
+    2.1809
+   ],
+   "p60": 0.71,
+   "minutes": 2158,
+   "confidence": 1.0
+  },
+  "Mingueza|CRY": {
+   "code": 242313,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.2,
+   "ev": [
+    0.7439,
+    0.7147,
+    0.8373,
+    0.6808,
+    0.7148,
+    0.6217
+   ],
+   "p60": 0.27,
+   "minutes": 231,
+   "confidence": 0.513
+  },
+  "Wharton|CRY": {
+   "code": 496221,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 5.3,
+   "ev": [
+    3.4591,
+    3.5934,
+    3.5298,
+    3.1702,
+    3.5122,
+    3.3602
+   ],
+   "p60": 0.94,
+   "minutes": 3705,
+   "confidence": 1.0
+  },
+  "Yeremy|CRY": {
+   "code": 488024,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 5.5,
+   "ev": [
+    3.2291,
+    3.4711,
+    3.3053,
+    2.7645,
+    3.3327,
+    3.1122
+   ],
+   "p60": 0.78,
+   "minutes": 2904,
+   "confidence": 1.0
+  },
+  "Hughes|CRY": {
+   "code": 108413,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.2,
+   "ev": [
+    1.0166,
+    1.0469,
+    1.0386,
+    0.9446,
+    1.0276,
+    0.987
+   ],
+   "p60": 0.32,
+   "minutes": 1604,
+   "confidence": 1.0
+  },
+  "Lerma|CRY": {
+   "code": 152551,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.8,
+   "ev": [
+    2.754,
+    2.8568,
+    2.8082,
+    2.5328,
+    2.7946,
+    2.6782
+   ],
+   "p60": 0.72,
+   "minutes": 2125,
+   "confidence": 1.0
+  },
+  "Kamada|CRY": {
+   "code": 209400,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 5.0,
+   "ev": [
+    3.184,
+    3.3153,
+    3.2543,
+    2.9003,
+    3.2357,
+    3.0859
+   ],
+   "p60": 0.94,
+   "minutes": 3027,
+   "confidence": 1.0
+  },
+  "Doucour\u00e9|CRY": {
+   "code": 438464,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.7,
+   "ev": [
+    0.1375,
+    0.1449,
+    0.1396,
+    0.1234,
+    0.1407,
+    0.1341
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Drakes-Thomas|CRY": {
+   "code": 672492,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.3,
+   "ev": [
+    0.4512,
+    0.4748,
+    0.4605,
+    0.4038,
+    0.461,
+    0.4375
+   ],
+   "p60": 0.11,
+   "minutes": 7,
+   "confidence": 0.016
+  },
+  "Strand Larsen|CRY": {
+   "code": 247412,
+   "pos": "FWD",
+   "team": "CRY",
+   "price": 5.9,
+   "ev": [
+    1.7844,
+    1.9053,
+    1.8006,
+    1.5763,
+    1.8395,
+    1.7521
+   ],
+   "p60": 0.55,
+   "minutes": 3001,
+   "confidence": 1.0
+  },
+  "Mateta|CRY": {
+   "code": 231747,
+   "pos": "FWD",
+   "team": "CRY",
+   "price": 6.3,
+   "ev": [
+    3.472,
+    3.8237,
+    3.519,
+    2.8661,
+    3.6322,
+    3.378
+   ],
+   "p60": 0.7,
+   "minutes": 2442,
+   "confidence": 1.0
+  },
+  "Nketiah|CRY": {
+   "code": 205533,
+   "pos": "FWD",
+   "team": "CRY",
+   "price": 5.3,
+   "ev": [
+    0.5662,
+    0.6217,
+    0.5737,
+    0.4706,
+    0.5915,
+    0.5514
+   ],
+   "p60": 0.11,
+   "minutes": 730,
+   "confidence": 1.0
+  },
+  "McNeil|CRY": {
+   "code": 433154,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 5.2,
+   "ev": [
+    3.1803,
+    3.3162,
+    3.2496,
+    2.8906,
+    3.2344,
+    3.083
+   ],
+   "p60": 0.91,
+   "minutes": 1676,
+   "confidence": 1.0
+  },
+  "Matthews|CRY": {
+   "code": 169593,
+   "pos": "GK",
+   "team": "CRY",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Khalaili|CRY": {
+   "code": 570794,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 5.0,
+   "ev": [
+    2.4426,
+    2.4627,
+    2.6906,
+    2.1225,
+    2.4121,
+    2.1102
+   ],
+   "p60": 0.69,
+   "minutes": 863,
+   "confidence": 1.0
+  },
+  "Gozo|CRY": {
+   "code": 559152,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.8,
+   "ev": [
+    0.1468,
+    0.1563,
+    0.1492,
+    0.1291,
+    0.1509,
+    0.1429
+   ],
+   "p60": 0.02,
+   "minutes": 36,
+   "confidence": 0.08
+  },
+  "Ahanor|CRY": {
+   "code": 605972,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.5,
+   "ev": [
+    0.1619,
+    0.1576,
+    0.1775,
+    0.1501,
+    0.1573,
+    0.1409
+   ],
+   "p60": 0.04,
+   "minutes": 160,
+   "confidence": 0.356
+  },
+  "Chilwell|CRY": {
+   "code": 172850,
+   "pos": "DEF",
+   "team": "CRY",
+   "price": 4.3,
+   "ev": [
+    0.0976,
+    0.0981,
+    0.1069,
+    0.0858,
+    0.0963,
+    0.0847
+   ],
+   "p60": 0.02,
+   "minutes": 69,
+   "confidence": 0.153
+  },
+  "Timber|CRY": {
+   "code": 450063,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 4.9,
+   "ev": [
+    0.7375,
+    0.7547,
+    0.7511,
+    0.6958,
+    0.7436,
+    0.7195
+   ],
+   "p60": 0.2,
+   "minutes": 585,
+   "confidence": 1.0
+  },
+  "Osorio|CRY": {
+   "code": 533646,
+   "pos": "MID",
+   "team": "CRY",
+   "price": 5.4,
+   "ev": [
+    0.1516,
+    0.1608,
+    0.1539,
+    0.1345,
+    0.1556,
+    0.1478
+   ],
+   "p60": 0.02,
+   "minutes": 90,
+   "confidence": 0.2
+  },
+  "Johnson|EVE": {
+   "code": 242898,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 5.8,
+   "ev": [
+    1.0831,
+    0.9496,
+    0.9747,
+    1.1338,
+    0.9854,
+    0.9681
+   ],
+   "p60": 0.32,
+   "minutes": 2146,
+   "confidence": 1.0
+  },
+  "Pickford|EVE": {
+   "code": 111234,
+   "pos": "GK",
+   "team": "EVE",
+   "price": 5.5,
+   "ev": [
+    3.3486,
+    2.7538,
+    2.9504,
+    3.5182,
+    2.8528,
+    2.9032
+   ],
+   "p60": 0.97,
+   "minutes": 4590,
+   "confidence": 1.0
+  },
+  "Travers|EVE": {
+   "code": 229600,
+   "pos": "GK",
+   "team": "EVE",
+   "price": 5.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "King|EVE": {
+   "code": 138001,
+   "pos": "GK",
+   "team": "EVE",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Branthwaite|EVE": {
+   "code": 480455,
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 5.5,
+   "ev": [
+    4.1375,
+    3.0561,
+    3.4185,
+    4.4279,
+    3.2824,
+    3.3352
+   ],
+   "p60": 0.92,
+   "minutes": 1747,
+   "confidence": 1.0
+  },
+  "Keane|EVE": {
+   "code": 106611,
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 4.7,
+   "ev": [
+    2.157,
+    1.5824,
+    1.7762,
+    2.3103,
+    1.7022,
+    1.7318
+   ],
+   "p60": 0.49,
+   "minutes": 2821,
+   "confidence": 1.0
+  },
+  "O'Brien|EVE": {
+   "code": 512462,
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 4.8,
+   "ev": [
+    3.4347,
+    2.3365,
+    2.7061,
+    3.7284,
+    2.5655,
+    2.6213
+   ],
+   "p60": 0.94,
+   "minutes": 3604,
+   "confidence": 1.0
+  },
+  "Mykolenko|EVE": {
+   "code": 224967,
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 4.5,
+   "ev": [
+    3.2541,
+    2.1786,
+    2.5547,
+    3.5315,
+    2.3958,
+    2.4689
+   ],
+   "p60": 0.97,
+   "minutes": 4022,
+   "confidence": 1.0
+  },
+  "Dewsbury-Hall|EVE": {
+   "code": 215413,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 6.7,
+   "ev": [
+    4.4123,
+    3.908,
+    3.9931,
+    4.6105,
+    4.0494,
+    3.9699
+   ],
+   "p60": 0.97,
+   "minutes": 3770,
+   "confidence": 1.0
+  },
+  "Grealish|EVE": {
+   "code": 114283,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 6.5,
+   "ev": [
+    3.4804,
+    3.0717,
+    3.1444,
+    3.6384,
+    3.1838,
+    3.1248
+   ],
+   "p60": 0.88,
+   "minutes": 2154,
+   "confidence": 1.0
+  },
+  "Garner|EVE": {
+   "code": 232928,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 6.0,
+   "ev": [
+    3.8431,
+    3.4833,
+    3.5552,
+    3.9768,
+    3.5768,
+    3.5364
+   ],
+   "p60": 0.97,
+   "minutes": 4455,
+   "confidence": 1.0
+  },
+  "George|EVE": {
+   "code": 550615,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 5.5,
+   "ev": [
+    0.6772,
+    0.595,
+    0.6094,
+    0.7092,
+    0.6178,
+    0.6055
+   ],
+   "p60": 0.17,
+   "minutes": 1052,
+   "confidence": 1.0
+  },
+  "Alcaraz|EVE": {
+   "code": 502697,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 4.8,
+   "ev": [
+    0.9326,
+    0.8171,
+    0.8365,
+    0.9781,
+    0.8495,
+    0.8312
+   ],
+   "p60": 0.22,
+   "minutes": 702,
+   "confidence": 1.0
+  },
+  "Armstrong|EVE": {
+   "code": 609873,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 5.0,
+   "ev": [
+    1.3369,
+    1.2,
+    1.2274,
+    1.3877,
+    1.2356,
+    1.2203
+   ],
+   "p60": 0.37,
+   "minutes": 1513,
+   "confidence": 1.0
+  },
+  "Dibling|EVE": {
+   "code": 496661,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 5.3,
+   "ev": [
+    1.4853,
+    1.3413,
+    1.371,
+    1.5382,
+    1.3782,
+    1.3633
+   ],
+   "p60": 0.41,
+   "minutes": 540,
+   "confidence": 1.0
+  },
+  "R\u00f6hl|EVE": {
+   "code": 513466,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 4.9,
+   "ev": [
+    2.347,
+    2.1553,
+    2.2034,
+    2.4116,
+    2.1987,
+    2.1914
+   ],
+   "p60": 0.76,
+   "minutes": 1421,
+   "confidence": 1.0
+  },
+  "Hackney|EVE": {
+   "code": 244860,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 5.3,
+   "ev": [
+    2.4299,
+    2.2103,
+    2.2581,
+    2.5088,
+    2.2648,
+    2.2458
+   ],
+   "p60": 0.69,
+   "minutes": 342,
+   "confidence": 0.76
+  },
+  "Barry|EVE": {
+   "code": 586309,
+   "pos": "FWD",
+   "team": "EVE",
+   "price": 5.7,
+   "ev": [
+    4.6865,
+    4.0656,
+    4.1222,
+    4.9633,
+    4.2712,
+    4.1034
+   ],
+   "p60": 0.94,
+   "minutes": 2988,
+   "confidence": 1.0
+  },
+  "Maitland-Niles|EVE": {
+   "code": 154043,
+   "pos": "DEF",
+   "team": "EVE",
+   "price": 4.4,
+   "ev": [
+    2.2982,
+    1.5949,
+    1.8289,
+    2.4882,
+    1.743,
+    1.7751
+   ],
+   "p60": 0.59,
+   "minutes": 374,
+   "confidence": 0.831
+  },
+  "Graham|EVE": {
+   "code": 629068,
+   "pos": "MID",
+   "team": "EVE",
+   "price": 4.4,
+   "ev": [
+    0.1829,
+    0.157,
+    0.1602,
+    0.1939,
+    0.1651,
+    0.1592
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "G. Pickford|EVE": {
+   "code": 565410,
+   "pos": "GK",
+   "team": "EVE",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Leno|FUL": {
+   "code": 80201,
+   "pos": "GK",
+   "team": "FUL",
+   "price": 4.5,
+   "ev": [
+    3.1596,
+    3.1295,
+    2.9939,
+    3.0647,
+    3.0642,
+    3.0409
+   ],
+   "p60": 0.97,
+   "minutes": 4590,
+   "confidence": 1.0
+  },
+  "Robinson|FUL": {
+   "code": 169528,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.4,
+   "ev": [
+    2.5846,
+    2.6428,
+    2.3366,
+    2.5007,
+    2.3489,
+    2.4033
+   ],
+   "p60": 0.73,
+   "minutes": 2416,
+   "confidence": 1.0
+  },
+  "J.Cuenca|FUL": {
+   "code": 246301,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.4,
+   "ev": [
+    0.9728,
+    0.9707,
+    0.882,
+    0.9294,
+    0.9087,
+    0.9079
+   ],
+   "p60": 0.29,
+   "minutes": 1025,
+   "confidence": 1.0
+  },
+  "Tete|FUL": {
+   "code": 167074,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.4,
+   "ev": [
+    3.3857,
+    3.4284,
+    3.0813,
+    3.2671,
+    3.1235,
+    3.1649
+   ],
+   "p60": 0.93,
+   "minutes": 2195,
+   "confidence": 1.0
+  },
+  "Bassey|FUL": {
+   "code": 232892,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.5,
+   "ev": [
+    2.9355,
+    2.96,
+    2.6251,
+    2.8042,
+    2.686,
+    2.7114
+   ],
+   "p60": 0.97,
+   "minutes": 3702,
+   "confidence": 1.0
+  },
+  "Castagne|FUL": {
+   "code": 166477,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.5,
+   "ev": [
+    1.2515,
+    1.2918,
+    1.1242,
+    1.2141,
+    1.1206,
+    1.1578
+   ],
+   "p60": 0.36,
+   "minutes": 2603,
+   "confidence": 1.0
+  },
+  "Iwobi|FUL": {
+   "code": 153133,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.4,
+   "ev": [
+    3.586,
+    3.8092,
+    3.4602,
+    3.6482,
+    3.283,
+    3.4819
+   ],
+   "p60": 0.96,
+   "minutes": 3447,
+   "confidence": 1.0
+  },
+  "Kevin|FUL": {
+   "code": 560552,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.1,
+   "ev": [
+    0.7732,
+    0.8186,
+    0.7463,
+    0.7852,
+    0.7106,
+    0.7511
+   ],
+   "p60": 0.22,
+   "minutes": 1105,
+   "confidence": 1.0
+  },
+  "Berge|FUL": {
+   "code": 207189,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 4.8,
+   "ev": [
+    2.9043,
+    2.9819,
+    2.8298,
+    2.9114,
+    2.7761,
+    2.8458
+   ],
+   "p60": 0.96,
+   "minutes": 3910,
+   "confidence": 1.0
+  },
+  "Cairney|FUL": {
+   "code": 76357,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 4.9,
+   "ev": [
+    0.6197,
+    0.6566,
+    0.5979,
+    0.6295,
+    0.5689,
+    0.6018
+   ],
+   "p60": 0.18,
+   "minutes": 816,
+   "confidence": 1.0
+  },
+  "King|FUL": {
+   "code": 577725,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.3,
+   "ev": [
+    2.7757,
+    2.9677,
+    2.6672,
+    2.8291,
+    2.5149,
+    2.686
+   ],
+   "p60": 0.83,
+   "minutes": 2325,
+   "confidence": 1.0
+  },
+  "Sessegnon|FUL": {
+   "code": 184349,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.3,
+   "ev": [
+    2.8297,
+    2.9253,
+    2.5592,
+    2.7555,
+    2.5422,
+    2.6299
+   ],
+   "p60": 0.76,
+   "minutes": 2205,
+   "confidence": 1.0
+  },
+  "Reed|FUL": {
+   "code": 153366,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 4.3,
+   "ev": [
+    0.4929,
+    0.5249,
+    0.4763,
+    0.5025,
+    0.4505,
+    0.479
+   ],
+   "p60": 0.11,
+   "minutes": 89,
+   "confidence": 0.198
+  },
+  "Muniz|FUL": {
+   "code": 244042,
+   "pos": "FWD",
+   "team": "FUL",
+   "price": 5.3,
+   "ev": [
+    3.0929,
+    3.3768,
+    2.9929,
+    3.2003,
+    2.7521,
+    3.004
+   ],
+   "p60": 0.81,
+   "minutes": 1326,
+   "confidence": 1.0
+  },
+  "Kusi-Asare|FUL": {
+   "code": 631786,
+   "pos": "FWD",
+   "team": "FUL",
+   "price": 4.3,
+   "ev": [
+    0.4264,
+    0.4695,
+    0.4112,
+    0.4427,
+    0.3746,
+    0.4129
+   ],
+   "p60": 0.11,
+   "minutes": 49,
+   "confidence": 0.109
+  },
+  "Gonzalo|FUL": {
+   "code": 551466,
+   "pos": "FWD",
+   "team": "FUL",
+   "price": 5.7,
+   "ev": [
+    0.8394,
+    0.9202,
+    0.8109,
+    0.8699,
+    0.7423,
+    0.8141
+   ],
+   "p60": 0.23,
+   "minutes": 910,
+   "confidence": 1.0
+  },
+  "Palacios|FUL": {
+   "code": 571779,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.2,
+   "ev": [
+    0.3105,
+    0.331,
+    0.2999,
+    0.3166,
+    0.2834,
+    0.3016
+   ],
+   "p60": 0.07,
+   "minutes": 324,
+   "confidence": 0.72
+  },
+  "Charles|FUL": {
+   "code": 463210,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 4.9,
+   "ev": [
+    3.2389,
+    3.3564,
+    3.1528,
+    3.2622,
+    3.0648,
+    3.1697
+   ],
+   "p60": 0.91,
+   "minutes": 991,
+   "confidence": 1.0
+  },
+  "Zepa|FUL": {
+   "code": 616069,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 4.4,
+   "ev": [
+    0.1355,
+    0.1444,
+    0.1314,
+    0.1384,
+    0.1241,
+    0.132
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Larsson|FUL": {
+   "code": 551050,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.0,
+   "ev": [
+    0.1974,
+    0.2105,
+    0.1908,
+    0.2014,
+    0.1802,
+    0.1919
+   ],
+   "p60": 0.04,
+   "minutes": 174,
+   "confidence": 0.387
+  },
+  "\u00c1ngel|FUL": {
+   "code": 500033,
+   "pos": "MID",
+   "team": "FUL",
+   "price": 5.0,
+   "ev": [
+    0.0891,
+    0.0976,
+    0.0851,
+    0.0918,
+    0.0781,
+    0.0857
+   ],
+   "p60": 0.02,
+   "minutes": 19,
+   "confidence": 0.042
+  },
+  "Affengruber|FUL": {
+   "code": 442299,
+   "pos": "DEF",
+   "team": "FUL",
+   "price": 4.5,
+   "ev": [
+    3.2349,
+    3.2734,
+    2.9351,
+    3.1161,
+    2.9799,
+    3.0176
+   ],
+   "p60": 0.92,
+   "minutes": 900,
+   "confidence": 1.0
+  },
+  "Kaiser|FUL": {
+   "code": 605845,
+   "pos": "GK",
+   "team": "FUL",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Phillips|HUL": {
+   "code": 167825,
+   "pos": "GK",
+   "team": "HUL",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Butland|HUL": {
+   "code": 105666,
+   "pos": "GK",
+   "team": "HUL",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Egan|HUL": {
+   "code": 108416,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 4.0,
+   "ev": [
+    1.0097,
+    1.3599,
+    0.9133,
+    1.0909,
+    1.3151,
+    1.375
+   ],
+   "p60": 0.39,
+   "minutes": 932,
+   "confidence": 1.0
+  },
+  "Ajayi|HUL": {
+   "code": 146426,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 4.2,
+   "ev": [
+    2.1373,
+    2.9622,
+    1.8897,
+    2.3264,
+    2.8852,
+    3.027
+   ],
+   "p60": 0.94,
+   "minutes": 1121,
+   "confidence": 1.0
+  },
+  "Coyle|HUL": {
+   "code": 193278,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 4.0,
+   "ev": [
+    1.0187,
+    1.6733,
+    0.8486,
+    1.1712,
+    1.5765,
+    1.6885
+   ],
+   "p60": 0.73,
+   "minutes": 886,
+   "confidence": 1.0
+  },
+  "McCarthy|HUL": {
+   "code": 661800,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 4.0,
+   "ev": [
+    0.0831,
+    0.1062,
+    0.0747,
+    0.0886,
+    0.1057,
+    0.1095
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "McNair|HUL": {
+   "code": 160817,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 3.9,
+   "ev": [
+    0.082,
+    0.1052,
+    0.0737,
+    0.0875,
+    0.1044,
+    0.1082
+   ],
+   "p60": 0.02,
+   "minutes": 26,
+   "confidence": 0.058
+  },
+  "Belloumi|HUL": {
+   "code": 540324,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 5.2,
+   "ev": [
+    3.5533,
+    3.5565,
+    3.3432,
+    3.5318,
+    3.8442,
+    3.851
+   ],
+   "p60": 0.85,
+   "minutes": 933,
+   "confidence": 1.0
+  },
+  "Dowell|HUL": {
+   "code": 171270,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.3,
+   "ev": [
+    0.1315,
+    0.1311,
+    0.1257,
+    0.1308,
+    0.1392,
+    0.1393
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Crooks|HUL": {
+   "code": 101282,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.3,
+   "ev": [
+    1.2371,
+    1.3091,
+    1.2041,
+    1.2497,
+    1.3217,
+    1.3361
+   ],
+   "p60": 0.64,
+   "minutes": 528,
+   "confidence": 1.0
+  },
+  "Slater|HUL": {
+   "code": 243413,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.5,
+   "ev": [
+    2.5595,
+    2.6492,
+    2.4822,
+    2.5713,
+    2.7145,
+    2.7335
+   ],
+   "p60": 0.94,
+   "minutes": 1120,
+   "confidence": 1.0
+  },
+  "\u00d6m\u00fcr|HUL": {
+   "code": 208481,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.8,
+   "ev": [
+    0.1315,
+    0.1311,
+    0.1257,
+    0.1308,
+    0.1392,
+    0.1393
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Zambrano|HUL": {
+   "code": 553783,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.4,
+   "ev": [
+    0.1315,
+    0.1311,
+    0.1257,
+    0.1308,
+    0.1392,
+    0.1393
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Tzolakis|HUL": {
+   "code": 473284,
+   "pos": "GK",
+   "team": "HUL",
+   "price": 4.7,
+   "ev": [
+    3.5523,
+    3.8282,
+    3.5311,
+    3.5925,
+    3.7556,
+    3.8194
+   ],
+   "p60": 0.97,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Hjert\u00f8-Dahl|HUL": {
+   "code": 552946,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.7,
+   "ev": [
+    0.1327,
+    0.1322,
+    0.1267,
+    0.132,
+    0.1408,
+    0.1409
+   ],
+   "p60": 0.02,
+   "minutes": 30,
+   "confidence": 0.067
+  },
+  "Herrington|HUL": {
+   "code": 597462,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 3.9,
+   "ev": [
+    1.3792,
+    1.8968,
+    1.2551,
+    1.5007,
+    1.806,
+    1.8943
+   ],
+   "p60": 0.57,
+   "minutes": 443,
+   "confidence": 0.984
+  },
+  "Mendy|HUL": {
+   "code": 606930,
+   "pos": "DEF",
+   "team": "HUL",
+   "price": 4.1,
+   "ev": [
+    2.3367,
+    3.0764,
+    2.1187,
+    2.5067,
+    3.002,
+    3.129
+   ],
+   "p60": 0.84,
+   "minutes": 789,
+   "confidence": 1.0
+  },
+  "Gourna-Douath|HUL": {
+   "code": 469266,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 4.9,
+   "ev": [
+    0.8283,
+    0.8536,
+    0.8028,
+    0.8312,
+    0.8771,
+    0.8826
+   ],
+   "p60": 0.28,
+   "minutes": 369,
+   "confidence": 0.82
+  },
+  "Cho|HUL": {
+   "code": 490884,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 5.0,
+   "ev": [
+    0.1607,
+    0.1578,
+    0.1503,
+    0.159,
+    0.1734,
+    0.1732
+   ],
+   "p60": 0.02,
+   "minutes": 251,
+   "confidence": 0.558
+  },
+  "Ansah|HUL": {
+   "code": 626751,
+   "pos": "FWD",
+   "team": "HUL",
+   "price": 4.9,
+   "ev": [
+    0.1447,
+    0.1401,
+    0.1365,
+    0.1428,
+    0.1535,
+    0.1529
+   ],
+   "p60": 0.02,
+   "minutes": 6,
+   "confidence": 0.013
+  },
+  "Vaz|HUL": {
+   "code": 631000,
+   "pos": "FWD",
+   "team": "HUL",
+   "price": 5.0,
+   "ev": [
+    0.1395,
+    0.1354,
+    0.1321,
+    0.1378,
+    0.1475,
+    0.1469
+   ],
+   "p60": 0.02,
+   "minutes": 50,
+   "confidence": 0.111
+  },
+  "Thomas|HUL": {
+   "code": 243951,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 5.5,
+   "ev": [
+    2.4395,
+    2.476,
+    2.3197,
+    2.4349,
+    2.6241,
+    2.6344
+   ],
+   "p60": 0.73,
+   "minutes": 482,
+   "confidence": 1.0
+  },
+  "Mouzakitis|HUL": {
+   "code": 647839,
+   "pos": "MID",
+   "team": "HUL",
+   "price": 5.0,
+   "ev": [
+    0.1305,
+    0.1302,
+    0.1249,
+    0.1299,
+    0.1381,
+    0.1382
+   ],
+   "p60": 0.02,
+   "minutes": 18,
+   "confidence": 0.04
+  },
+  "Diop|IPS": {
+   "code": 219924,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 3.8,
+   "ev": [
+    1.9879,
+    2.397,
+    1.7143,
+    2.2845,
+    2.0695,
+    1.6421
+   ],
+   "p60": 0.92,
+   "minutes": 1982,
+   "confidence": 1.0
+  },
+  "Luki\u0107|IPS": {
+   "code": 212314,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.9,
+   "ev": [
+    2.6765,
+    2.8376,
+    2.6397,
+    2.8519,
+    2.7713,
+    2.498
+   ],
+   "p60": 0.91,
+   "minutes": 2485,
+   "confidence": 1.0
+  },
+  "Walton|IPS": {
+   "code": 108813,
+   "pos": "GK",
+   "team": "IPS",
+   "price": 4.4,
+   "ev": [
+    2.6321,
+    2.7639,
+    2.5647,
+    2.7117,
+    2.6448,
+    2.5621
+   ],
+   "p60": 0.97,
+   "minutes": 810,
+   "confidence": 1.0
+  },
+  "Palmer|IPS": {
+   "code": 112520,
+   "pos": "GK",
+   "team": "IPS",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Button|IPS": {
+   "code": 50093,
+   "pos": "GK",
+   "team": "IPS",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Kipr\u00e9|IPS": {
+   "code": 183015,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 3.8,
+   "ev": [
+    0.0824,
+    0.0973,
+    0.0735,
+    0.0947,
+    0.0869,
+    0.0682
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "O'Shea|IPS": {
+   "code": 216616,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 3.9,
+   "ev": [
+    2.623,
+    3.0353,
+    2.344,
+    2.9189,
+    2.702,
+    2.277
+   ],
+   "p60": 0.94,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Davis|IPS": {
+   "code": 455084,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 4.0,
+   "ev": [
+    2.1006,
+    2.6677,
+    1.8102,
+    2.5931,
+    2.2997,
+    1.5556
+   ],
+   "p60": 0.94,
+   "minutes": 1162,
+   "confidence": 1.0
+  },
+  "Greaves|IPS": {
+   "code": 449429,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 3.8,
+   "ev": [
+    0.1991,
+    0.2423,
+    0.1672,
+    0.228,
+    0.2052,
+    0.1643
+   ],
+   "p60": 0.1,
+   "minutes": 454,
+   "confidence": 1.0
+  },
+  "N\u00fa\u00f1ez|IPS": {
+   "code": 501390,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.7,
+   "ev": [
+    0.2141,
+    0.2286,
+    0.2116,
+    0.2309,
+    0.2237,
+    0.197
+   ],
+   "p60": 0.05,
+   "minutes": 140,
+   "confidence": 0.311
+  },
+  "Matusiwa|IPS": {
+   "code": 241117,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.9,
+   "ev": [
+    0.1325,
+    0.1421,
+    0.1312,
+    0.144,
+    0.1393,
+    0.1208
+   ],
+   "p60": 0.02,
+   "minutes": 48,
+   "confidence": 0.107
+  },
+  "Taylor|IPS": {
+   "code": 231899,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.4,
+   "ev": [
+    0.1297,
+    0.1403,
+    0.1284,
+    0.1426,
+    0.1373,
+    0.1167
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Clarke|IPS": {
+   "code": 443261,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 5.2,
+   "ev": [
+    0.9999,
+    1.1124,
+    0.9843,
+    1.1341,
+    1.0782,
+    0.8638
+   ],
+   "p60": 0.27,
+   "minutes": 424,
+   "confidence": 0.942
+  },
+  "Fatawu|IPS": {
+   "code": 531442,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 5.4,
+   "ev": [
+    2.1001,
+    2.2998,
+    2.064,
+    2.3287,
+    2.2291,
+    1.8679
+   ],
+   "p60": 0.78,
+   "minutes": 751,
+   "confidence": 1.0
+  },
+  "Emersonn|IPS": {
+   "code": 543968,
+   "pos": "FWD",
+   "team": "IPS",
+   "price": 5.4,
+   "ev": [
+    2.6846,
+    2.9236,
+    2.6671,
+    2.988,
+    2.87,
+    2.3774
+   ],
+   "p60": 0.78,
+   "minutes": 811,
+   "confidence": 1.0
+  },
+  "Philogene|IPS": {
+   "code": 481624,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 5.4,
+   "ev": [
+    0.2392,
+    0.2518,
+    0.2363,
+    0.253,
+    0.2466,
+    0.2252
+   ],
+   "p60": 0.07,
+   "minutes": 368,
+   "confidence": 0.818
+  },
+  "Akpom|IPS": {
+   "code": 147675,
+   "pos": "FWD",
+   "team": "IPS",
+   "price": 5.0,
+   "ev": [
+    0.1572,
+    0.1764,
+    0.1558,
+    0.1815,
+    0.1721,
+    0.1326
+   ],
+   "p60": 0.02,
+   "minutes": 124,
+   "confidence": 0.276
+  },
+  "Walle Egeli|IPS": {
+   "code": 557012,
+   "pos": "FWD",
+   "team": "IPS",
+   "price": 4.3,
+   "ev": [
+    0.1427,
+    0.1577,
+    0.1416,
+    0.1618,
+    0.1544,
+    0.1233
+   ],
+   "p60": 0.02,
+   "minutes": 19,
+   "confidence": 0.042
+  },
+  "McAteer|IPS": {
+   "code": 461587,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.3,
+   "ev": [
+    0.129,
+    0.1393,
+    0.1277,
+    0.1414,
+    0.1363,
+    0.1164
+   ],
+   "p60": 0.02,
+   "minutes": 42,
+   "confidence": 0.093
+  },
+  "Mehmeti|IPS": {
+   "code": 232457,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.7,
+   "ev": [
+    0.1297,
+    0.1403,
+    0.1284,
+    0.1426,
+    0.1373,
+    0.1167
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Maeda|IPS": {
+   "code": 442967,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 5.2,
+   "ev": [
+    0.5169,
+    0.5588,
+    0.5094,
+    0.5649,
+    0.5441,
+    0.4681
+   ],
+   "p60": 0.16,
+   "minutes": 565,
+   "confidence": 1.0
+  },
+  "Scherpen|IPS": {
+   "code": 240514,
+   "pos": "GK",
+   "team": "IPS",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 360,
+   "confidence": 0.8
+  },
+  "Florentino|IPS": {
+   "code": 216055,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 4.8,
+   "ev": [
+    1.1508,
+    1.1874,
+    1.1385,
+    1.1861,
+    1.1676,
+    1.1147
+   ],
+   "p60": 0.35,
+   "minutes": 2560,
+   "confidence": 1.0
+  },
+  "Enciso|IPS": {
+   "code": 474120,
+   "pos": "MID",
+   "team": "IPS",
+   "price": 5.5,
+   "ev": [
+    3.5347,
+    3.9409,
+    3.4793,
+    4.0206,
+    3.8189,
+    3.0416
+   ],
+   "p60": 0.93,
+   "minutes": 1095,
+   "confidence": 1.0
+  },
+  "Ouattara|IPS": {
+   "code": 572584,
+   "pos": "DEF",
+   "team": "IPS",
+   "price": 4.0,
+   "ev": [
+    1.7118,
+    2.0855,
+    1.4775,
+    1.9971,
+    1.8015,
+    1.3842
+   ],
+   "p60": 0.78,
+   "minutes": 810,
+   "confidence": 1.0
+  },
+  "Flemming|IPS": {
+   "code": 431639,
+   "pos": "FWD",
+   "team": "IPS",
+   "price": 5.5,
+   "ev": [
+    1.4237,
+    1.5876,
+    1.4116,
+    1.6317,
+    1.5508,
+    1.2129
+   ],
+   "p60": 0.38,
+   "minutes": 2042,
+   "confidence": 1.0
+  },
+  "Wilson|LEE": {
+   "code": 153682,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 6.1,
+   "ev": [
+    1.5698,
+    1.1541,
+    1.3938,
+    1.3144,
+    1.3761,
+    1.3969
+   ],
+   "p60": 0.33,
+   "minutes": 3065,
+   "confidence": 1.0
+  },
+  "Bijol|LEE": {
+   "code": 434752,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.9,
+   "ev": [
+    1.6866,
+    1.0899,
+    1.5664,
+    1.3867,
+    1.5837,
+    1.5596
+   ],
+   "p60": 0.34,
+   "minutes": 2146,
+   "confidence": 1.0
+  },
+  "Rodon|LEE": {
+   "code": 214225,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.2,
+   "ev": [
+    3.0729,
+    1.8276,
+    2.8237,
+    2.4472,
+    2.8608,
+    2.8095
+   ],
+   "p60": 0.72,
+   "minutes": 3170,
+   "confidence": 1.0
+  },
+  "Bogle|LEE": {
+   "code": 226182,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.9,
+   "ev": [
+    2.8995,
+    1.491,
+    2.508,
+    2.14,
+    2.5134,
+    2.5015
+   ],
+   "p60": 0.59,
+   "minutes": 3780,
+   "confidence": 1.0
+  },
+  "Justin|LEE": {
+   "code": 220627,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.6,
+   "ev": [
+    2.9679,
+    1.7654,
+    2.6664,
+    2.335,
+    2.6819,
+    2.658
+   ],
+   "p60": 0.57,
+   "minutes": 2999,
+   "confidence": 1.0
+  },
+  "Muharemovi\u0107|LEE": {
+   "code": 522047,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 5.3,
+   "ev": [
+    4.8355,
+    3.1283,
+    4.4699,
+    3.9662,
+    4.5127,
+    4.4524
+   ],
+   "p60": 0.94,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Stach|LEE": {
+   "code": 466525,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 6.0,
+   "ev": [
+    1.8022,
+    1.4056,
+    1.6362,
+    1.5593,
+    1.6201,
+    1.639
+   ],
+   "p60": 0.34,
+   "minutes": 3114,
+   "confidence": 1.0
+  },
+  "Okafor|LEE": {
+   "code": 435997,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 5.8,
+   "ev": [
+    4.1603,
+    3.0193,
+    3.6728,
+    3.4578,
+    3.6229,
+    3.6818
+   ],
+   "p60": 0.85,
+   "minutes": 2243,
+   "confidence": 1.0
+  },
+  "Aaronson|LEE": {
+   "code": 427637,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 5.2,
+   "ev": [
+    1.3319,
+    1.0252,
+    1.2079,
+    1.1457,
+    1.197,
+    1.2096
+   ],
+   "p60": 0.32,
+   "minutes": 2781,
+   "confidence": 1.0
+  },
+  "Ampadu|LEE": {
+   "code": 199598,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 5.3,
+   "ev": [
+    4.0006,
+    3.36,
+    3.7645,
+    3.6202,
+    3.7504,
+    3.7659
+   ],
+   "p60": 0.97,
+   "minutes": 4289,
+   "confidence": 1.0
+  },
+  "Longstaff|LEE": {
+   "code": 180135,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 4.8,
+   "ev": [
+    2.7068,
+    1.9843,
+    2.3967,
+    2.2614,
+    2.3646,
+    2.4025
+   ],
+   "p60": 0.52,
+   "minutes": 1342,
+   "confidence": 1.0
+  },
+  "Gruev|LEE": {
+   "code": 486520,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 5.0,
+   "ev": [
+    1.081,
+    0.9109,
+    1.023,
+    0.9817,
+    1.0211,
+    1.0229
+   ],
+   "p60": 0.32,
+   "minutes": 1319,
+   "confidence": 1.0
+  },
+  "Tanaka|LEE": {
+   "code": 248056,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 4.9,
+   "ev": [
+    2.4639,
+    1.9238,
+    2.2452,
+    2.1359,
+    2.226,
+    2.2483
+   ],
+   "p60": 0.56,
+   "minutes": 2139,
+   "confidence": 1.0
+  },
+  "Calvert-Lewin|LEE": {
+   "code": 177815,
+   "pos": "FWD",
+   "team": "LEE",
+   "price": 6.1,
+   "ev": [
+    5.4024,
+    3.7684,
+    4.6113,
+    4.3617,
+    4.5055,
+    4.6333
+   ],
+   "p60": 0.95,
+   "minutes": 3840,
+   "confidence": 1.0
+  },
+  "Nmecha|LEE": {
+   "code": 174594,
+   "pos": "FWD",
+   "team": "LEE",
+   "price": 5.2,
+   "ev": [
+    1.425,
+    0.9847,
+    1.2118,
+    1.1445,
+    1.1833,
+    1.2177
+   ],
+   "p60": 0.25,
+   "minutes": 1295,
+   "confidence": 1.0
+  },
+  "Trafford|LEE": {
+   "code": 432720,
+   "pos": "GK",
+   "team": "LEE",
+   "price": 5.1,
+   "ev": [
+    4.3643,
+    3.6928,
+    4.2353,
+    3.9831,
+    4.274,
+    4.2223
+   ],
+   "p60": 0.97,
+   "minutes": 1530,
+   "confidence": 1.0
+  },
+  "Elvedi|LEE": {
+   "code": 173774,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.5,
+   "ev": [
+    4.2147,
+    2.487,
+    3.8051,
+    3.3163,
+    3.8353,
+    3.7909
+   ],
+   "p60": 0.87,
+   "minutes": 938,
+   "confidence": 1.0
+  },
+  "Lienou|LEE": {
+   "code": 643970,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.0,
+   "ev": [
+    0.1396,
+    0.0876,
+    0.1272,
+    0.113,
+    0.1279,
+    0.1268
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Cresswell|LEE": {
+   "code": 592740,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 4.5,
+   "ev": [
+    0.1618,
+    0.1247,
+    0.1454,
+    0.1388,
+    0.1435,
+    0.1457
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Cairns|LEE": {
+   "code": 97846,
+   "pos": "GK",
+   "team": "LEE",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Zetterer|LEE": {
+   "code": 155465,
+   "pos": "GK",
+   "team": "LEE",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Bard|LEE": {
+   "code": 437497,
+   "pos": "DEF",
+   "team": "LEE",
+   "price": 4.5,
+   "ev": [
+    2.4201,
+    1.4693,
+    2.2258,
+    1.9406,
+    2.2528,
+    2.2153
+   ],
+   "p60": 0.54,
+   "minutes": 161,
+   "confidence": 0.358
+  },
+  "Bahoya|LEE": {
+   "code": 587982,
+   "pos": "MID",
+   "team": "LEE",
+   "price": 4.8,
+   "ev": [
+    0.162,
+    0.1246,
+    0.1454,
+    0.1388,
+    0.1436,
+    0.1458
+   ],
+   "p60": 0.02,
+   "minutes": 11,
+   "confidence": 0.024
+  },
+  "A.Becker|LIV": {
+   "code": 116535,
+   "pos": "GK",
+   "team": "LIV",
+   "price": 5.5,
+   "ev": [
+    3.389,
+    3.8163,
+    3.917,
+    4.0425,
+    3.7157,
+    4.2186
+   ],
+   "p60": 0.97,
+   "minutes": 3510,
+   "confidence": 1.0
+  },
+  "Mamardashvili|LIV": {
+   "code": 449027,
+   "pos": "GK",
+   "team": "LIV",
+   "price": 4.8,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 867,
+   "confidence": 1.0
+  },
+  "Woodman|LIV": {
+   "code": 155503,
+   "pos": "GK",
+   "team": "LIV",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 212,
+   "confidence": 0.471
+  },
+  "Davies|LIV": {
+   "code": 464353,
+   "pos": "GK",
+   "team": "LIV",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Virgil|LIV": {
+   "code": 97032,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 6.5,
+   "ev": [
+    3.5465,
+    4.4402,
+    4.451,
+    4.8125,
+    4.251,
+    5.2306
+   ],
+   "p60": 0.97,
+   "minutes": 4590,
+   "confidence": 1.0
+  },
+  "Frimpong|LIV": {
+   "code": 216094,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 5.1,
+   "ev": [
+    1.1372,
+    1.5176,
+    1.5329,
+    1.678,
+    1.437,
+    1.8484
+   ],
+   "p60": 0.42,
+   "minutes": 1321,
+   "confidence": 1.0
+  },
+  "Kerkez|LIV": {
+   "code": 544877,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 5.2,
+   "ev": [
+    1.536,
+    2.0271,
+    2.0751,
+    2.2398,
+    1.9225,
+    2.4407
+   ],
+   "p60": 0.57,
+   "minutes": 3280,
+   "confidence": 1.0
+  },
+  "Gomez|LIV": {
+   "code": 171287,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 4.9,
+   "ev": [
+    0.6677,
+    0.8631,
+    0.8781,
+    0.9467,
+    0.8216,
+    1.0291
+   ],
+   "p60": 0.22,
+   "minutes": 613,
+   "confidence": 1.0
+  },
+  "Lucky|LIV": {
+   "code": 519440,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 3.9,
+   "ev": [
+    0.1042,
+    0.1273,
+    0.1273,
+    0.1365,
+    0.1225,
+    0.147
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Jacquet|LIV": {
+   "code": 606702,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 5.2,
+   "ev": [
+    3.3255,
+    4.1603,
+    4.2072,
+    4.5153,
+    3.983,
+    4.8807
+   ],
+   "p60": 0.94,
+   "minutes": 1132,
+   "confidence": 1.0
+  },
+  "Tsimikas|LIV": {
+   "code": 214285,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 4.8,
+   "ev": [
+    1.5263,
+    2.0009,
+    2.0358,
+    2.2043,
+    1.9001,
+    2.4063
+   ],
+   "p60": 0.54,
+   "minutes": 137,
+   "confidence": 0.304
+  },
+  "Wirtz|LIV": {
+   "code": 494595,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 7.8,
+   "ev": [
+    4.3826,
+    4.8303,
+    4.4891,
+    4.9528,
+    4.739,
+    5.4048
+   ],
+   "p60": 0.94,
+   "minutes": 3433,
+   "confidence": 1.0
+  },
+  "Szoboszlai|LIV": {
+   "code": 424876,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 6.8,
+   "ev": [
+    4.2556,
+    4.6514,
+    4.3742,
+    4.7652,
+    4.5702,
+    5.1491
+   ],
+   "p60": 0.96,
+   "minutes": 4073,
+   "confidence": 1.0
+  },
+  "Ngumoha|LIV": {
+   "code": 611922,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 5.7,
+   "ev": [
+    2.5542,
+    2.8502,
+    2.6225,
+    2.9308,
+    2.79,
+    3.231
+   ],
+   "p60": 0.61,
+   "minutes": 946,
+   "confidence": 1.0
+  },
+  "Chiesa|LIV": {
+   "code": 223541,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 5.3,
+   "ev": [
+    0.4865,
+    0.5432,
+    0.4983,
+    0.5584,
+    0.5317,
+    0.6167
+   ],
+   "p60": 0.11,
+   "minutes": 319,
+   "confidence": 0.709
+  },
+  "Mac Allister|LIV": {
+   "code": 243016,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 5.4,
+   "ev": [
+    2.0177,
+    2.1967,
+    2.0969,
+    2.254,
+    2.1594,
+    2.4112
+   ],
+   "p60": 0.57,
+   "minutes": 3598,
+   "confidence": 1.0
+  },
+  "Endo|LIV": {
+   "code": 158983,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 4.8,
+   "ev": [
+    0.4154,
+    0.4471,
+    0.4312,
+    0.4576,
+    0.4405,
+    0.4843
+   ],
+   "p60": 0.11,
+   "minutes": 170,
+   "confidence": 0.378
+  },
+  "Nyoni|LIV": {
+   "code": 591386,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 4.8,
+   "ev": [
+    2.2365,
+    2.4182,
+    2.3191,
+    2.4769,
+    2.3803,
+    2.6351
+   ],
+   "p60": 0.59,
+   "minutes": 355,
+   "confidence": 0.789
+  },
+  "Munoz|LIV": {
+   "code": 551499,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 6.4,
+   "ev": [
+    2.135,
+    2.3754,
+    2.2102,
+    2.4452,
+    2.326,
+    2.6763
+   ],
+   "p60": 0.6,
+   "minutes": 566,
+   "confidence": 1.0
+  },
+  "McConnell|LIV": {
+   "code": 491501,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 4.3,
+   "ev": [
+    0.1319,
+    0.1422,
+    0.1341,
+    0.1449,
+    0.1401,
+    0.1554
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Isak|LIV": {
+   "code": 219168,
+   "pos": "FWD",
+   "team": "LIV",
+   "price": 9.5,
+   "ev": [
+    4.0066,
+    4.3496,
+    3.9524,
+    4.4128,
+    4.2828,
+    4.8461
+   ],
+   "p60": 0.85,
+   "minutes": 1705,
+   "confidence": 1.0
+  },
+  "Koumas|LIV": {
+   "code": 514514,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 5.0,
+   "ev": [
+    0.206,
+    0.2246,
+    0.2106,
+    0.2297,
+    0.2208,
+    0.2483
+   ],
+   "p60": 0.04,
+   "minutes": 148,
+   "confidence": 0.329
+  },
+  "Danns|LIV": {
+   "code": 500058,
+   "pos": "FWD",
+   "team": "LIV",
+   "price": 4.5,
+   "ev": [
+    0.1426,
+    0.1543,
+    0.1408,
+    0.1565,
+    0.1521,
+    0.1713
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Araujo|LIV": {
+   "code": 445087,
+   "pos": "DEF",
+   "team": "LIV",
+   "price": 5.5,
+   "ev": [
+    2.4959,
+    3.1691,
+    3.1457,
+    3.4431,
+    3.0271,
+    3.7794
+   ],
+   "p60": 0.7,
+   "minutes": 847,
+   "confidence": 1.0
+  },
+  "Barcola|LIV": {
+   "code": 482616,
+   "pos": "MID",
+   "team": "LIV",
+   "price": 8.1,
+   "ev": [
+    1.7445,
+    1.9719,
+    1.7897,
+    2.0321,
+    1.9258,
+    2.2674
+   ],
+   "p60": 0.43,
+   "minutes": 750,
+   "confidence": 1.0
+  },
+  "Enzo|MCI": {
+   "code": 448047,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 6.8,
+   "ev": [
+    3.9593,
+    4.1454,
+    4.7953,
+    3.8886,
+    4.0004,
+    3.8607
+   ],
+   "p60": 0.9,
+   "minutes": 3886,
+   "confidence": 1.0
+  },
+  "Ndiaye|MCI": {
+   "code": 440993,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 5.7,
+   "ev": [
+    3.6858,
+    3.8337,
+    4.374,
+    3.6404,
+    3.7396,
+    3.6523
+   ],
+   "p60": 0.96,
+   "minutes": 3761,
+   "confidence": 1.0
+  },
+  "Donnarumma|MCI": {
+   "code": 204936,
+   "pos": "GK",
+   "team": "MCI",
+   "price": 5.4,
+   "ev": [
+    2.9918,
+    3.1108,
+    3.827,
+    3.0654,
+    3.2551,
+    3.436
+   ],
+   "p60": 0.97,
+   "minutes": 4230,
+   "confidence": 1.0
+  },
+  "Bettinelli|MCI": {
+   "code": 122074,
+   "pos": "GK",
+   "team": "MCI",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "O'Reilly|MCI": {
+   "code": 472769,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 6.2,
+   "ev": [
+    1.603,
+    1.747,
+    2.3559,
+    1.6206,
+    1.7707,
+    1.8093
+   ],
+   "p60": 0.38,
+   "minutes": 3110,
+   "confidence": 1.0
+  },
+  "Gu\u00e9hi|MCI": {
+   "code": 209036,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.9,
+   "ev": [
+    3.4024,
+    3.6768,
+    4.9345,
+    3.4923,
+    3.8293,
+    4.0203
+   ],
+   "p60": 0.94,
+   "minutes": 4140,
+   "confidence": 1.0
+  },
+  "Matheus N.|MCI": {
+   "code": 465351,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.9,
+   "ev": [
+    2.6644,
+    2.8794,
+    3.9255,
+    2.7709,
+    3.0675,
+    3.2921
+   ],
+   "p60": 0.87,
+   "minutes": 3554,
+   "confidence": 1.0
+  },
+  "R\u00faben|MCI": {
+   "code": 171314,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.5,
+   "ev": [
+    1.3115,
+    1.426,
+    1.9735,
+    1.3626,
+    1.5155,
+    1.6233
+   ],
+   "p60": 0.44,
+   "minutes": 3129,
+   "confidence": 1.0
+  },
+  "Gvardiol|MCI": {
+   "code": 477424,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.5,
+   "ev": [
+    3.3965,
+    3.6728,
+    4.9088,
+    3.4693,
+    3.7926,
+    3.948
+   ],
+   "p60": 0.88,
+   "minutes": 2262,
+   "confidence": 1.0
+  },
+  "A\u00eft-Nouri|MCI": {
+   "code": 448514,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.1,
+   "ev": [
+    1.1444,
+    1.2315,
+    1.6278,
+    1.1717,
+    1.2775,
+    1.3353
+   ],
+   "p60": 0.29,
+   "minutes": 971,
+   "confidence": 1.0
+  },
+  "Khusanov|MCI": {
+   "code": 578153,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 5.3,
+   "ev": [
+    3.0368,
+    3.2757,
+    4.4261,
+    3.1478,
+    3.4708,
+    3.7051
+   ],
+   "p60": 0.94,
+   "minutes": 2249,
+   "confidence": 1.0
+  },
+  "Lewis|MCI": {
+   "code": 477064,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 4.3,
+   "ev": [
+    0.607,
+    0.663,
+    0.9108,
+    0.6207,
+    0.6851,
+    0.7141
+   ],
+   "p60": 0.17,
+   "minutes": 502,
+   "confidence": 1.0
+  },
+  "Vitor Reis|MCI": {
+   "code": 616222,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 4.4,
+   "ev": [
+    0.1071,
+    0.1143,
+    0.1462,
+    0.1097,
+    0.1185,
+    0.1237
+   ],
+   "p60": 0.02,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Semenyo|MCI": {
+   "code": 437730,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 8.1,
+   "ev": [
+    1.4542,
+    1.5155,
+    1.7348,
+    1.4332,
+    1.4723,
+    1.4315
+   ],
+   "p60": 0.35,
+   "minutes": 3781,
+   "confidence": 1.0
+  },
+  "Foden|MCI": {
+   "code": 209244,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 6.8,
+   "ev": [
+    1.8326,
+    1.9199,
+    2.2207,
+    1.7976,
+    1.8482,
+    1.7786
+   ],
+   "p60": 0.38,
+   "minutes": 2531,
+   "confidence": 1.0
+  },
+  "Cherki|MCI": {
+   "code": 466052,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 7.6,
+   "ev": [
+    1.7827,
+    1.8668,
+    2.1538,
+    1.7479,
+    1.7955,
+    1.726
+   ],
+   "p60": 0.34,
+   "minutes": 2354,
+   "confidence": 1.0
+  },
+  "Doku|MCI": {
+   "code": 248875,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 7.5,
+   "ev": [
+    4.0809,
+    4.2407,
+    4.8149,
+    4.0276,
+    4.1306,
+    4.0269
+   ],
+   "p60": 0.94,
+   "minutes": 2405,
+   "confidence": 1.0
+  },
+  "Kova\u010di\u0107|MCI": {
+   "code": 91651,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 5.3,
+   "ev": [
+    0.4709,
+    0.4857,
+    0.5409,
+    0.467,
+    0.4775,
+    0.4702
+   ],
+   "p60": 0.11,
+   "minutes": 244,
+   "confidence": 0.542
+  },
+  "Haaland|MCI": {
+   "code": 223094,
+   "pos": "FWD",
+   "team": "MCI",
+   "price": 15.7,
+   "ev": [
+    5.889,
+    6.1484,
+    6.9322,
+    5.7351,
+    5.8377,
+    5.5214
+   ],
+   "p60": 0.96,
+   "minutes": 4112,
+   "confidence": 1.0
+  },
+  "Anderson|MCI": {
+   "code": 215379,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 6.2,
+   "ev": [
+    4.2194,
+    4.3232,
+    4.7308,
+    4.2007,
+    4.2829,
+    4.2505
+   ],
+   "p60": 0.97,
+   "minutes": 4372,
+   "confidence": 1.0
+  },
+  "Rulli|MCI": {
+   "code": 106921,
+   "pos": "GK",
+   "team": "MCI",
+   "price": 4.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Bouaddi|MCI": {
+   "code": 637238,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 5.5,
+   "ev": [
+    2.3344,
+    2.3947,
+    2.6517,
+    2.3326,
+    2.3891,
+    2.3903
+   ],
+   "p60": 0.77,
+   "minutes": 440,
+   "confidence": 0.978
+  },
+  "McAidoo|MCI": {
+   "code": 616288,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 4.3,
+   "ev": [
+    0.1226,
+    0.127,
+    0.1424,
+    0.1208,
+    0.1234,
+    0.1199
+   ],
+   "p60": 0.02,
+   "minutes": 32,
+   "confidence": 0.071
+  },
+  "Braithwaite|MCI": {
+   "code": 554054,
+   "pos": "DEF",
+   "team": "MCI",
+   "price": 3.9,
+   "ev": [
+    0.1071,
+    0.1143,
+    0.1462,
+    0.1097,
+    0.1185,
+    0.1237
+   ],
+   "p60": 0.02,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Allan|MCI": {
+   "code": 624777,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 6.0,
+   "ev": [
+    0.1342,
+    0.1383,
+    0.1527,
+    0.1326,
+    0.1351,
+    0.132
+   ],
+   "p60": 0.02,
+   "minutes": 41,
+   "confidence": 0.091
+  },
+  "Samba|MCI": {
+   "code": 595480,
+   "pos": "MID",
+   "team": "MCI",
+   "price": 4.4,
+   "ev": [
+    0.136,
+    0.1403,
+    0.1553,
+    0.1343,
+    0.1369,
+    0.1336
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Tielemans|MUN": {
+   "code": 166989,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 5.6,
+   "ev": [
+    3.8235,
+    3.4479,
+    3.0797,
+    3.5452,
+    3.7671,
+    3.283
+   ],
+   "p60": 0.94,
+   "minutes": 2730,
+   "confidence": 1.0
+  },
+  "Andrey Santos|MUN": {
+   "code": 532605,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 4.6,
+   "ev": [
+    1.0756,
+    0.9687,
+    0.8676,
+    0.9973,
+    1.0598,
+    0.923
+   ],
+   "p60": 0.28,
+   "minutes": 1592,
+   "confidence": 1.0
+  },
+  "Darlow|MUN": {
+   "code": 59735,
+   "pos": "GK",
+   "team": "MUN",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 1980,
+   "confidence": 1.0
+  },
+  "Lammens|MUN": {
+   "code": 465247,
+   "pos": "GK",
+   "team": "MUN",
+   "price": 4.7,
+   "ev": [
+    3.6543,
+    3.0006,
+    2.9022,
+    3.2917,
+    3.5839,
+    2.9034
+   ],
+   "p60": 0.97,
+   "minutes": 4050,
+   "confidence": 1.0
+  },
+  "Heaton|MUN": {
+   "code": 21205,
+   "pos": "GK",
+   "team": "MUN",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Dorgu|MUN": {
+   "code": 596777,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 5.7,
+   "ev": [
+    2.6694,
+    2.3517,
+    1.9599,
+    2.4143,
+    2.6172,
+    2.185
+   ],
+   "p60": 0.53,
+   "minutes": 1813,
+   "confidence": 1.0
+  },
+  "De Ligt|MUN": {
+   "code": 209365,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.9,
+   "ev": [
+    3.9092,
+    2.8166,
+    2.3283,
+    3.2804,
+    3.7895,
+    2.5112
+   ],
+   "p60": 0.79,
+   "minutes": 1340,
+   "confidence": 1.0
+  },
+  "Dalot|MUN": {
+   "code": 216051,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.7,
+   "ev": [
+    2.2923,
+    1.5421,
+    1.2585,
+    1.8748,
+    2.2135,
+    1.349
+   ],
+   "p60": 0.57,
+   "minutes": 3516,
+   "confidence": 1.0
+  },
+  "Maguire|MUN": {
+   "code": 95658,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.5,
+   "ev": [
+    2.2873,
+    1.5552,
+    1.2854,
+    1.8817,
+    2.2109,
+    1.3689
+   ],
+   "p60": 0.56,
+   "minutes": 2662,
+   "confidence": 1.0
+  },
+  "Martinez|MUN": {
+   "code": 221820,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.8,
+   "ev": [
+    2.9455,
+    1.9776,
+    1.6704,
+    2.4226,
+    2.8476,
+    1.7474
+   ],
+   "p60": 0.77,
+   "minutes": 2020,
+   "confidence": 1.0
+  },
+  "Yoro|MUN": {
+   "code": 550864,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.8,
+   "ev": [
+    3.7748,
+    2.6388,
+    2.2347,
+    3.1492,
+    3.6571,
+    2.3547
+   ],
+   "p60": 0.88,
+   "minutes": 2357,
+   "confidence": 1.0
+  },
+  "Heaven|MUN": {
+   "code": 606745,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.2,
+   "ev": [
+    1.1437,
+    0.7828,
+    0.6792,
+    0.9521,
+    1.108,
+    0.7003
+   ],
+   "p60": 0.29,
+   "minutes": 1153,
+   "confidence": 1.0
+  },
+  "Shaw|MUN": {
+   "code": 106760,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 4.2,
+   "ev": [
+    2.6815,
+    1.7453,
+    1.4047,
+    2.1639,
+    2.584,
+    1.5087
+   ],
+   "p60": 0.72,
+   "minutes": 3780,
+   "confidence": 1.0
+  },
+  "Amass|MUN": {
+   "code": 577974,
+   "pos": "DEF",
+   "team": "MUN",
+   "price": 3.9,
+   "ev": [
+    0.1321,
+    0.0975,
+    0.0823,
+    0.1128,
+    0.1284,
+    0.0876
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "B.Fernandes|MUN": {
+   "code": 141746,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 11.6,
+   "ev": [
+    6.275,
+    5.413,
+    4.2088,
+    5.5483,
+    6.1253,
+    4.9131
+   ],
+   "p60": 0.97,
+   "minutes": 4145,
+   "confidence": 1.0
+  },
+  "Mbeumo|MUN": {
+   "code": 446008,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 7.7,
+   "ev": [
+    2.407,
+    2.0415,
+    1.5216,
+    2.0966,
+    2.343,
+    1.8264
+   ],
+   "p60": 0.38,
+   "minutes": 3614,
+   "confidence": 1.0
+  },
+  "Cunha|MUN": {
+   "code": 430871,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 7.7,
+   "ev": [
+    1.7994,
+    1.5811,
+    1.3108,
+    1.6239,
+    1.7635,
+    1.4662
+   ],
+   "p60": 0.36,
+   "minutes": 3297,
+   "confidence": 1.0
+  },
+  "Mount|MUN": {
+   "code": 184341,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 5.4,
+   "ev": [
+    1.0906,
+    0.9637,
+    0.8127,
+    0.9901,
+    1.0701,
+    0.899
+   ],
+   "p60": 0.23,
+   "minutes": 1206,
+   "confidence": 1.0
+  },
+  "Amad|MUN": {
+   "code": 493250,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 5.7,
+   "ev": [
+    3.4589,
+    2.9978,
+    2.4175,
+    3.0858,
+    3.3825,
+    2.752
+   ],
+   "p60": 0.73,
+   "minutes": 2810,
+   "confidence": 1.0
+  },
+  "Mainoo|MUN": {
+   "code": 516895,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 5.5,
+   "ev": [
+    3.6247,
+    3.3423,
+    3.1328,
+    3.432,
+    3.5862,
+    3.241
+   ],
+   "p60": 0.93,
+   "minutes": 2485,
+   "confidence": 1.0
+  },
+  "J.Fletcher|MUN": {
+   "code": 547037,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 4.8,
+   "ev": [
+    0.4733,
+    0.4219,
+    0.3659,
+    0.4338,
+    0.4653,
+    0.3974
+   ],
+   "p60": 0.11,
+   "minutes": 107,
+   "confidence": 0.238
+  },
+  "Lacey|MUN": {
+   "code": 576628,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 4.9,
+   "ev": [
+    0.5041,
+    0.4439,
+    0.3727,
+    0.4565,
+    0.4943,
+    0.4134
+   ],
+   "p60": 0.11,
+   "minutes": 106,
+   "confidence": 0.236
+  },
+  "Bendito Mantato|MUN": {
+   "code": 576620,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 4.4,
+   "ev": [
+    0.497,
+    0.4391,
+    0.3719,
+    0.4515,
+    0.4877,
+    0.4102
+   ],
+   "p60": 0.11,
+   "minutes": 15,
+   "confidence": 0.033
+  },
+  "Fletcher|MUN": {
+   "code": 519913,
+   "pos": "MID",
+   "team": "MUN",
+   "price": 4.3,
+   "ev": [
+    0.5009,
+    0.4432,
+    0.3762,
+    0.4556,
+    0.4916,
+    0.4143
+   ],
+   "p60": 0.11,
+   "minutes": 17,
+   "confidence": 0.038
+  },
+  "Zirkzee|MUN": {
+   "code": 458249,
+   "pos": "FWD",
+   "team": "MUN",
+   "price": 5.3,
+   "ev": [
+    3.4622,
+    3.0951,
+    2.4575,
+    3.1222,
+    3.3914,
+    2.8401
+   ],
+   "p60": 0.79,
+   "minutes": 893,
+   "confidence": 1.0
+  },
+  "N.Gonzalez|NEW": {
+   "code": 465694,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 5.5,
+   "ev": [
+    1.2134,
+    1.1844,
+    1.1072,
+    1.1093,
+    1.1582,
+    1.0853
+   ],
+   "p60": 0.35,
+   "minutes": 2143,
+   "confidence": 1.0
+  },
+  "Pope|NEW": {
+   "code": 98747,
+   "pos": "GK",
+   "team": "NEW",
+   "price": 4.8,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 2416,
+   "confidence": 1.0
+  },
+  "Gillespie|NEW": {
+   "code": 81441,
+   "pos": "GK",
+   "team": "NEW",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Thiaw|NEW": {
+   "code": 465642,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.9,
+   "ev": [
+    4.7831,
+    4.3566,
+    3.4108,
+    3.4759,
+    4.1549,
+    3.1341
+   ],
+   "p60": 0.96,
+   "minutes": 3948,
+   "confidence": 1.0
+  },
+  "Sch\u00e4r|NEW": {
+   "code": 119471,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.9,
+   "ev": [
+    1.4173,
+    1.2837,
+    1.0055,
+    1.0275,
+    1.2338,
+    0.9248
+   ],
+   "p60": 0.3,
+   "minutes": 1299,
+   "confidence": 1.0
+  },
+  "Botman|NEW": {
+   "code": 220237,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 5.0,
+   "ev": [
+    1.6137,
+    1.4674,
+    1.1729,
+    1.1978,
+    1.4198,
+    1.0879
+   ],
+   "p60": 0.33,
+   "minutes": 2465,
+   "confidence": 1.0
+  },
+  "Burn|NEW": {
+   "code": 78916,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.8,
+   "ev": [
+    4.0134,
+    3.5972,
+    2.7863,
+    2.8587,
+    3.4797,
+    2.5541
+   ],
+   "p60": 0.95,
+   "minutes": 2737,
+   "confidence": 1.0
+  },
+  "Hall|NEW": {
+   "code": 487838,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 5.1,
+   "ev": [
+    4.2144,
+    3.8007,
+    2.958,
+    3.0271,
+    3.658,
+    2.7148
+   ],
+   "p60": 0.94,
+   "minutes": 3345,
+   "confidence": 1.0
+  },
+  "Livramento|NEW": {
+   "code": 441191,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.8,
+   "ev": [
+    1.7655,
+    1.5514,
+    1.163,
+    1.2026,
+    1.5116,
+    1.0531
+   ],
+   "p60": 0.49,
+   "minutes": 1488,
+   "confidence": 1.0
+  },
+  "Barnes|NEW": {
+   "code": 201666,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 6.2,
+   "ev": [
+    5.0621,
+    4.9623,
+    4.2926,
+    4.2685,
+    4.5883,
+    4.0794
+   ],
+   "p60": 0.94,
+   "minutes": 3107,
+   "confidence": 1.0
+  },
+  "Elanga|NEW": {
+   "code": 449434,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 6.0,
+   "ev": [
+    2.7884,
+    2.7194,
+    2.4273,
+    2.4238,
+    2.5808,
+    2.3381
+   ],
+   "p60": 0.76,
+   "minutes": 1852,
+   "confidence": 1.0
+  },
+  "J.Ramsey|NEW": {
+   "code": 232653,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 4.8,
+   "ev": [
+    3.1692,
+    3.095,
+    2.8303,
+    2.8303,
+    2.9806,
+    2.7511
+   ],
+   "p60": 0.85,
+   "minutes": 1730,
+   "confidence": 1.0
+  },
+  "J.Murphy|NEW": {
+   "code": 114243,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 5.9,
+   "ev": [
+    0.8945,
+    0.8737,
+    0.7852,
+    0.7841,
+    0.8317,
+    0.7581
+   ],
+   "p60": 0.23,
+   "minutes": 2127,
+   "confidence": 1.0
+  },
+  "L.Miley|NEW": {
+   "code": 547719,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 5.5,
+   "ev": [
+    3.4217,
+    3.3443,
+    3.103,
+    3.1057,
+    3.2494,
+    3.0323
+   ],
+   "p60": 0.91,
+   "minutes": 2336,
+   "confidence": 1.0
+  },
+  "Willock|NEW": {
+   "code": 200089,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 5.0,
+   "ev": [
+    3.4712,
+    3.3927,
+    2.9888,
+    2.9793,
+    3.1848,
+    2.863
+   ],
+   "p60": 0.82,
+   "minutes": 1754,
+   "confidence": 1.0
+  },
+  "Tour\u00e9|NEW": {
+   "code": 611665,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 5.6,
+   "ev": [
+    0.1635,
+    0.1613,
+    0.1448,
+    0.1441,
+    0.1518,
+    0.1395
+   ],
+   "p60": 0.02,
+   "minutes": 118,
+   "confidence": 0.262
+  },
+  "Wissa|NEW": {
+   "code": 216646,
+   "pos": "FWD",
+   "team": "NEW",
+   "price": 5.8,
+   "ev": [
+    0.8905,
+    0.8853,
+    0.7754,
+    0.7684,
+    0.8132,
+    0.7387
+   ],
+   "p60": 0.2,
+   "minutes": 1278,
+   "confidence": 1.0
+  },
+  "Osula|NEW": {
+   "code": 538207,
+   "pos": "FWD",
+   "team": "NEW",
+   "price": 5.8,
+   "ev": [
+    3.4669,
+    3.452,
+    3.1373,
+    3.1171,
+    3.2454,
+    3.0323
+   ],
+   "p60": 0.84,
+   "minutes": 1377,
+   "confidence": 1.0
+  },
+  "Bamba|NEW": {
+   "code": 632794,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 4.7,
+   "ev": [
+    0.1516,
+    0.1495,
+    0.1364,
+    0.1359,
+    0.1423,
+    0.1322
+   ],
+   "p60": 0.02,
+   "minutes": 34,
+   "confidence": 0.076
+  },
+  "Horn\u00ed\u010dek|NEW": {
+   "code": 470551,
+   "pos": "GK",
+   "team": "NEW",
+   "price": 5.0,
+   "ev": [
+    4.0333,
+    3.8119,
+    3.5283,
+    3.5526,
+    3.7893,
+    3.4772
+   ],
+   "p60": 0.97,
+   "minutes": 1170,
+   "confidence": 1.0
+  },
+  "Dedi\u0107|NEW": {
+   "code": 463726,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.3,
+   "ev": [
+    2.4506,
+    2.1711,
+    1.6554,
+    1.7064,
+    2.1129,
+    1.5091
+   ],
+   "p60": 0.64,
+   "minutes": 765,
+   "confidence": 1.0
+  },
+  "Miley|NEW": {
+   "code": 665243,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 4.5,
+   "ev": [
+    0.1511,
+    0.149,
+    0.135,
+    0.1345,
+    0.1412,
+    0.1305
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Pivas|NEW": {
+   "code": 578512,
+   "pos": "DEF",
+   "team": "NEW",
+   "price": 4.0,
+   "ev": [
+    0.1331,
+    0.1222,
+    0.0982,
+    0.1001,
+    0.1177,
+    0.091
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Salia|NEW": {
+   "code": 601767,
+   "pos": "FWD",
+   "team": "NEW",
+   "price": 4.5,
+   "ev": [
+    0.1679,
+    0.167,
+    0.1487,
+    0.1476,
+    0.155,
+    0.1426
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Mills|NEW": {
+   "code": 655585,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 4.5,
+   "ev": [
+    0.1511,
+    0.149,
+    0.135,
+    0.1345,
+    0.1412,
+    0.1305
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Thompson|NEW": {
+   "code": 671875,
+   "pos": "MID",
+   "team": "NEW",
+   "price": 4.5,
+   "ev": [
+    0.1511,
+    0.149,
+    0.135,
+    0.1345,
+    0.1412,
+    0.1305
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Mu\u00f1oz|NFO": {
+   "code": 247348,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 5.2,
+   "ev": [
+    3.4952,
+    3.9303,
+    4.1478,
+    3.0106,
+    3.2311,
+    4.1612
+   ],
+   "p60": 0.96,
+   "minutes": 3297,
+   "confidence": 1.0
+  },
+  "Sels|NFO": {
+   "code": 85633,
+   "pos": "GK",
+   "team": "NFO",
+   "price": 5.0,
+   "ev": [
+    3.135,
+    3.3835,
+    3.4655,
+    2.9121,
+    3.0484,
+    3.4798
+   ],
+   "p60": 0.97,
+   "minutes": 3837,
+   "confidence": 1.0
+  },
+  "John|NFO": {
+   "code": 221389,
+   "pos": "GK",
+   "team": "NFO",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 437,
+   "confidence": 0.971
+  },
+  "N.Williams|NFO": {
+   "code": 215136,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 4.8,
+   "ev": [
+    3.3585,
+    3.7962,
+    3.9984,
+    2.8742,
+    3.1115,
+    4.0136
+   ],
+   "p60": 0.97,
+   "minutes": 4347,
+   "confidence": 1.0
+  },
+  "Milenkovi\u0107|NFO": {
+   "code": 227444,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 5.4,
+   "ev": [
+    1.8433,
+    2.1111,
+    2.2022,
+    1.5529,
+    1.7286,
+    2.2151
+   ],
+   "p60": 0.6,
+   "minutes": 4095,
+   "confidence": 1.0
+  },
+  "Murillo|NFO": {
+   "code": 575476,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 5.5,
+   "ev": [
+    3.4884,
+    3.9246,
+    4.1139,
+    3.0079,
+    3.2559,
+    4.1304
+   ],
+   "p60": 0.97,
+   "minutes": 3299,
+   "confidence": 1.0
+  },
+  "Aina|NFO": {
+   "code": 159506,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 4.1,
+   "ev": [
+    1.0626,
+    1.2205,
+    1.2801,
+    0.8901,
+    0.9884,
+    1.2871
+   ],
+   "p60": 0.35,
+   "minutes": 2028,
+   "confidence": 1.0
+  },
+  "Jair Cunha|NFO": {
+   "code": 575458,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 4.4,
+   "ev": [
+    2.8563,
+    3.2638,
+    3.4245,
+    2.4105,
+    2.6572,
+    3.4417
+   ],
+   "p60": 0.91,
+   "minutes": 1498,
+   "confidence": 1.0
+  },
+  "O.Richards|NFO": {
+   "code": 204822,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 3.9,
+   "ev": [
+    0.1098,
+    0.1211,
+    0.1263,
+    0.0967,
+    0.1032,
+    0.1267
+   ],
+   "p60": 0.02,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Netz|NFO": {
+   "code": 470315,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 4.4,
+   "ev": [
+    0.5157,
+    0.5935,
+    0.6216,
+    0.4307,
+    0.4805,
+    0.6251
+   ],
+   "p60": 0.17,
+   "minutes": 429,
+   "confidence": 0.953
+  },
+  "Gibbs-White|NFO": {
+   "code": 222531,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 7.9,
+   "ev": [
+    5.037,
+    5.1351,
+    5.3889,
+    4.8972,
+    4.7505,
+    5.3697
+   ],
+   "p60": 0.96,
+   "minutes": 4181,
+   "confidence": 1.0
+  },
+  "Hudson-Odoi|NFO": {
+   "code": 209046,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 5.7,
+   "ev": [
+    1.2231,
+    1.2516,
+    1.2978,
+    1.1881,
+    1.1709,
+    1.2953
+   ],
+   "p60": 0.32,
+   "minutes": 1883,
+   "confidence": 1.0
+  },
+  "Ndoye|NFO": {
+   "code": 456512,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 5.4,
+   "ev": [
+    1.088,
+    1.1136,
+    1.1606,
+    1.0554,
+    1.0349,
+    1.1577
+   ],
+   "p60": 0.28,
+   "minutes": 1846,
+   "confidence": 1.0
+  },
+  "I.Sangar\u00e9|NFO": {
+   "code": 210462,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 4.6,
+   "ev": [
+    1.1596,
+    1.1855,
+    1.2083,
+    1.1317,
+    1.1338,
+    1.2082
+   ],
+   "p60": 0.32,
+   "minutes": 2243,
+   "confidence": 1.0
+  },
+  "Yates|NFO": {
+   "code": 204968,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 4.3,
+   "ev": [
+    2.1854,
+    2.2366,
+    2.2907,
+    2.1284,
+    2.1244,
+    2.2894
+   ],
+   "p60": 0.62,
+   "minutes": 852,
+   "confidence": 1.0
+  },
+  "Wood|NFO": {
+   "code": 60689,
+   "pos": "FWD",
+   "team": "NFO",
+   "price": 5.6,
+   "ev": [
+    0.9552,
+    0.9603,
+    1.0071,
+    0.941,
+    0.9024,
+    1.0024
+   ],
+   "p60": 0.22,
+   "minutes": 1061,
+   "confidence": 1.0
+  },
+  "Igor Jesus|NFO": {
+   "code": 482973,
+   "pos": "FWD",
+   "team": "NFO",
+   "price": 5.6,
+   "ev": [
+    2.9735,
+    2.9855,
+    3.094,
+    2.9407,
+    2.8511,
+    3.0831
+   ],
+   "p60": 0.84,
+   "minutes": 2741,
+   "confidence": 1.0
+  },
+  "Kalimuendo|NFO": {
+   "code": 465680,
+   "pos": "FWD",
+   "team": "NFO",
+   "price": 5.3,
+   "ev": [
+    0.4497,
+    0.4518,
+    0.4709,
+    0.444,
+    0.4282,
+    0.469
+   ],
+   "p60": 0.11,
+   "minutes": 156,
+   "confidence": 0.347
+  },
+  "Schlager|NFO": {
+   "code": 204561,
+   "pos": "MID",
+   "team": "NFO",
+   "price": 4.9,
+   "ev": [
+    2.9122,
+    2.9776,
+    3.0403,
+    2.8408,
+    2.8413,
+    3.0393
+   ],
+   "p60": 0.8,
+   "minutes": 974,
+   "confidence": 1.0
+  },
+  "Diomande|NFO": {
+   "code": 568420,
+   "pos": "DEF",
+   "team": "NFO",
+   "price": 5.3,
+   "ev": [
+    2.0417,
+    2.3102,
+    2.4076,
+    1.7494,
+    1.92,
+    2.4199
+   ],
+   "p60": 0.6,
+   "minutes": 433,
+   "confidence": 0.962
+  },
+  "Benda|NFO": {
+   "code": 428971,
+   "pos": "GK",
+   "team": "NFO",
+   "price": 4.5,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Van Hecke|TOT": {
+   "code": 469142,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 5.3,
+   "ev": [
+    2.5136,
+    3.1092,
+    2.1551,
+    2.7279,
+    2.6991,
+    2.1827
+   ],
+   "p60": 0.6,
+   "minutes": 4335,
+   "confidence": 1.0
+  },
+  "Tosin|TOT": {
+   "code": 109646,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 4.3,
+   "ev": [
+    1.2212,
+    1.4383,
+    1.0304,
+    1.2424,
+    1.2431,
+    1.0336
+   ],
+   "p60": 0.3,
+   "minutes": 863,
+   "confidence": 1.0
+  },
+  "Marmoush|TOT": {
+   "code": 438234,
+   "pos": "FWD",
+   "team": "TOT",
+   "price": 7.0,
+   "ev": [
+    2.0717,
+    2.3341,
+    2.1036,
+    2.3466,
+    2.2985,
+    2.1373
+   ],
+   "p60": 0.74,
+   "minutes": 1523,
+   "confidence": 1.0
+  },
+  "Tonali|TOT": {
+   "code": 432422,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 5.3,
+   "ev": [
+    2.8934,
+    3.2611,
+    2.83,
+    3.1662,
+    3.1208,
+    2.8638
+   ],
+   "p60": 0.88,
+   "minutes": 3591,
+   "confidence": 1.0
+  },
+  "Austin|TOT": {
+   "code": 214572,
+   "pos": "GK",
+   "team": "TOT",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Kinsky|TOT": {
+   "code": 485055,
+   "pos": "GK",
+   "team": "TOT",
+   "price": 4.5,
+   "ev": [
+    3.4142,
+    3.8367,
+    3.0439,
+    3.4032,
+    3.4142,
+    3.0439
+   ],
+   "p60": 0.97,
+   "minutes": 1800,
+   "confidence": 1.0
+  },
+  "Dubravka|TOT": {
+   "code": 67089,
+   "pos": "GK",
+   "team": "TOT",
+   "price": 3.9,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 3150,
+   "confidence": 1.0
+  },
+  "Senesi|TOT": {
+   "code": 221466,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 5.7,
+   "ev": [
+    1.886,
+    2.241,
+    1.6336,
+    1.9771,
+    1.9672,
+    1.6457
+   ],
+   "p60": 0.41,
+   "minutes": 3601,
+   "confidence": 1.0
+  },
+  "Pedro Porro|TOT": {
+   "code": 441164,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 5.3,
+   "ev": [
+    1.5564,
+    1.9551,
+    1.3022,
+    1.6865,
+    1.6699,
+    1.319
+   ],
+   "p60": 0.42,
+   "minutes": 3260,
+   "confidence": 1.0
+  },
+  "Robertson|TOT": {
+   "code": 122798,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 4.3,
+   "ev": [
+    1.787,
+    2.2556,
+    1.4985,
+    1.9496,
+    1.9282,
+    1.5195
+   ],
+   "p60": 0.48,
+   "minutes": 1947,
+   "confidence": 1.0
+  },
+  "Van de Ven|TOT": {
+   "code": 491279,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 5.0,
+   "ev": [
+    2.9285,
+    3.672,
+    2.3674,
+    3.0875,
+    3.0729,
+    2.3889
+   ],
+   "p60": 0.91,
+   "minutes": 3957,
+   "confidence": 1.0
+  },
+  "Udogie|TOT": {
+   "code": 487053,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 4.4,
+   "ev": [
+    2.1866,
+    2.7588,
+    1.7114,
+    2.2679,
+    2.2647,
+    1.723
+   ],
+   "p60": 0.76,
+   "minutes": 1658,
+   "confidence": 1.0
+  },
+  "Davies|TOT": {
+   "code": 115556,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 3.9,
+   "ev": [
+    0.7311,
+    0.9163,
+    0.6289,
+    0.8071,
+    0.7963,
+    0.6386
+   ],
+   "p60": 0.17,
+   "minutes": 158,
+   "confidence": 0.351
+  },
+  "Byfield|TOT": {
+   "code": 640419,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 4.0,
+   "ev": [
+    0.4302,
+    0.5278,
+    0.36,
+    0.4551,
+    0.4524,
+    0.3633
+   ],
+   "p60": 0.11,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Rowswell|TOT": {
+   "code": 499716,
+   "pos": "DEF",
+   "team": "TOT",
+   "price": 4.0,
+   "ev": [
+    0.4302,
+    0.5278,
+    0.36,
+    0.4551,
+    0.4524,
+    0.3633
+   ],
+   "p60": 0.11,
+   "minutes": 1,
+   "confidence": 0.002
+  },
+  "Kudus|TOT": {
+   "code": 460842,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 6.6,
+   "ev": [
+    2.0236,
+    2.3345,
+    1.9889,
+    2.274,
+    2.2317,
+    2.0199
+   ],
+   "p60": 0.59,
+   "minutes": 2279,
+   "confidence": 1.0
+  },
+  "Maddison|TOT": {
+   "code": 172780,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 6.2,
+   "ev": [
+    1.4548,
+    1.6939,
+    1.4384,
+    1.658,
+    1.6234,
+    1.4635
+   ],
+   "p60": 0.37,
+   "minutes": 360,
+   "confidence": 0.8
+  },
+  "Bentancur|TOT": {
+   "code": 202993,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 5.4,
+   "ev": [
+    1.6972,
+    1.8236,
+    1.6548,
+    1.7696,
+    1.7582,
+    1.6639
+   ],
+   "p60": 0.47,
+   "minutes": 2376,
+   "confidence": 1.0
+  },
+  "Gallagher|TOT": {
+   "code": 232787,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 5.3,
+   "ev": [
+    1.3847,
+    1.5791,
+    1.3592,
+    1.5373,
+    1.5116,
+    1.3781
+   ],
+   "p60": 0.4,
+   "minutes": 1653,
+   "confidence": 1.0
+  },
+  "Bergvall|TOT": {
+   "code": 570526,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 5.3,
+   "ev": [
+    0.7063,
+    0.7907,
+    0.6896,
+    0.7666,
+    0.7566,
+    0.697
+   ],
+   "p60": 0.22,
+   "minutes": 1169,
+   "confidence": 1.0
+  },
+  "Kulusevski|TOT": {
+   "code": 445044,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 6.5,
+   "ev": [
+    0.1267,
+    0.1445,
+    0.1264,
+    0.1428,
+    0.14,
+    0.1284
+   ],
+   "p60": 0.02,
+   "minutes": 62,
+   "confidence": 0.138
+  },
+  "Gray|TOT": {
+   "code": 547701,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 4.9,
+   "ev": [
+    2.7017,
+    3.0148,
+    2.6329,
+    2.9186,
+    2.8829,
+    2.6599
+   ],
+   "p60": 0.87,
+   "minutes": 2364,
+   "confidence": 1.0
+  },
+  "Olusesi|TOT": {
+   "code": 499726,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 4.3,
+   "ev": [
+    0.4141,
+    0.4814,
+    0.4088,
+    0.4706,
+    0.461,
+    0.4157
+   ],
+   "p60": 0.11,
+   "minutes": 14,
+   "confidence": 0.031
+  },
+  "Fernandes|TOT": {
+   "code": 551226,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 5.6,
+   "ev": [
+    2.7806,
+    3.0713,
+    2.7164,
+    2.9818,
+    2.9487,
+    2.7414
+   ],
+   "p60": 0.81,
+   "minutes": 3711,
+   "confidence": 1.0
+  },
+  "Solanke|TOT": {
+   "code": 154566,
+   "pos": "FWD",
+   "team": "TOT",
+   "price": 5.8,
+   "ev": [
+    1.6246,
+    1.8994,
+    1.658,
+    1.9124,
+    1.8621,
+    1.6933
+   ],
+   "p60": 0.51,
+   "minutes": 1637,
+   "confidence": 1.0
+  },
+  "Williams-Barnett|TOT": {
+   "code": 611917,
+   "pos": "MID",
+   "team": "TOT",
+   "price": 4.4,
+   "ev": [
+    2.2269,
+    2.6126,
+    2.2049,
+    2.5595,
+    2.5027,
+    2.246
+   ],
+   "p60": 0.56,
+   "minutes": 181,
+   "confidence": 0.402
+  },
+  "Gunter|TOT": {
+   "code": 536108,
+   "pos": "GK",
+   "team": "TOT",
+   "price": 4.0,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Danso|SUN": {
+   "code": 135720,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 5.0,
+   "ev": [
+    1.9607,
+    2.3887,
+    2.3414,
+    2.2056,
+    1.7702,
+    2.9563
+   ],
+   "p60": 0.7,
+   "minutes": 1955,
+   "confidence": 1.0
+  },
+  "Roefs|SUN": {
+   "code": 498016,
+   "pos": "GK",
+   "team": "SUN",
+   "price": 4.8,
+   "ev": [
+    3.0355,
+    3.3285,
+    3.2464,
+    3.2061,
+    2.9048,
+    3.7814
+   ],
+   "p60": 0.97,
+   "minutes": 4320,
+   "confidence": 1.0
+  },
+  "Ellborg|SUN": {
+   "code": 515046,
+   "pos": "GK",
+   "team": "SUN",
+   "price": 4.4,
+   "ev": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "p60": 0.0,
+   "minutes": 270,
+   "confidence": 0.6
+  },
+  "Hume|SUN": {
+   "code": 487676,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 4.1,
+   "ev": [
+    2.2458,
+    2.8502,
+    2.8283,
+    2.5809,
+    2.0085,
+    3.6635
+   ],
+   "p60": 0.94,
+   "minutes": 3942,
+   "confidence": 1.0
+  },
+  "Reinildo|SUN": {
+   "code": 434399,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 4.4,
+   "ev": [
+    2.1573,
+    2.7008,
+    2.5798,
+    2.4825,
+    1.8725,
+    3.4067
+   ],
+   "p60": 0.96,
+   "minutes": 3028,
+   "confidence": 1.0
+  },
+  "O'Nien|SUN": {
+   "code": 167512,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 3.9,
+   "ev": [
+    2.3553,
+    2.8995,
+    2.8234,
+    2.6704,
+    2.1019,
+    3.6177
+   ],
+   "p60": 0.91,
+   "minutes": 1202,
+   "confidence": 1.0
+  },
+  "Sadiki|SUN": {
+   "code": 577669,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.8,
+   "ev": [
+    2.5029,
+    2.6409,
+    2.6963,
+    2.5634,
+    2.4988,
+    2.8584
+   ],
+   "p60": 0.96,
+   "minutes": 3996,
+   "confidence": 1.0
+  },
+  "Rigg|SUN": {
+   "code": 554197,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.8,
+   "ev": [
+    1.9186,
+    2.0426,
+    2.1278,
+    1.9651,
+    1.9378,
+    2.2424
+   ],
+   "p60": 0.6,
+   "minutes": 1098,
+   "confidence": 1.0
+  },
+  "Talbi|SUN": {
+   "code": 549912,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 5.2,
+   "ev": [
+    2.84,
+    3.0234,
+    3.145,
+    2.9097,
+    2.8655,
+    3.3184
+   ],
+   "p60": 0.92,
+   "minutes": 1953,
+   "confidence": 1.0
+  },
+  "Jocelin.T|SUN": {
+   "code": 699989,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.9,
+   "ev": [
+    0.4106,
+    0.4383,
+    0.4606,
+    0.4203,
+    0.417,
+    0.4834
+   ],
+   "p60": 0.11,
+   "minutes": 63,
+   "confidence": 0.14
+  },
+  "N.Angulo|SUN": {
+   "code": 536661,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.9,
+   "ev": [
+    0.4155,
+    0.4434,
+    0.4631,
+    0.4258,
+    0.4202,
+    0.4883
+   ],
+   "p60": 0.13,
+   "minutes": 965,
+   "confidence": 1.0
+  },
+  "Isidor|SUN": {
+   "code": 437505,
+   "pos": "FWD",
+   "team": "SUN",
+   "price": 5.3,
+   "ev": [
+    3.1005,
+    3.3113,
+    3.5937,
+    3.1491,
+    3.2221,
+    3.6681
+   ],
+   "p60": 0.81,
+   "minutes": 1652,
+   "confidence": 1.0
+  },
+  "Methalie|SUN": {
+   "code": 638411,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 4.5,
+   "ev": [
+    0.1189,
+    0.148,
+    0.1463,
+    0.1353,
+    0.1065,
+    0.186
+   ],
+   "p60": 0.04,
+   "minutes": 108,
+   "confidence": 0.24
+  },
+  "Ahoka|SUN": {
+   "code": 696104,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.4,
+   "ev": [
+    2.8706,
+    3.0289,
+    3.1385,
+    2.9297,
+    2.8956,
+    3.2842
+   ],
+   "p60": 0.76,
+   "minutes": 381,
+   "confidence": 0.847
+  },
+  "Fofana|SUN": {
+   "code": 549940,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 5.3,
+   "ev": [
+    0.1411,
+    0.1498,
+    0.1588,
+    0.1437,
+    0.1444,
+    0.1642
+   ],
+   "p60": 0.02,
+   "minutes": 145,
+   "confidence": 0.322
+  },
+  "J.Angulo|SUN": {
+   "code": 661313,
+   "pos": "FWD",
+   "team": "SUN",
+   "price": 4.4,
+   "ev": [
+    0.1443,
+    0.1537,
+    0.1663,
+    0.1465,
+    0.1497,
+    0.1696
+   ],
+   "p60": 0.02,
+   "minutes": 9,
+   "confidence": 0.02
+  },
+  "Tutierov|SUN": {
+   "code": 604211,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.7,
+   "ev": [
+    0.1249,
+    0.1317,
+    0.1381,
+    0.1271,
+    0.1271,
+    0.1429
+   ],
+   "p60": 0.02,
+   "minutes": 83,
+   "confidence": 0.184
+  },
+  "Browne|SUN": {
+   "code": 171422,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.5,
+   "ev": [
+    0.2635,
+    0.2811,
+    0.2966,
+    0.2694,
+    0.2685,
+    0.3099
+   ],
+   "p60": 0.06,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Proctor|SUN": {
+   "code": 629583,
+   "pos": "MID",
+   "team": "SUN",
+   "price": 4.5,
+   "ev": [
+    0.3291,
+    0.3516,
+    0.3709,
+    0.3367,
+    0.3351,
+    0.3883
+   ],
+   "p60": 0.08,
+   "minutes": 0,
+   "confidence": 0.0
+  },
+  "Jones|SUN": {
+   "code": 232356,
+   "pos": "DEF",
+   "team": "SUN",
+   "price": 4.0,
+   "ev": [
+    0.4255,
+    0.5236,
+    0.5175,
+    0.4806,
+    0.3848,
+    0.654
+   ],
+   "p60": 0.15,
+   "minutes": 0,
+   "confidence": 0.0
+  }
+ }
+}

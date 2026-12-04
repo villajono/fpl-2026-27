@@ -1,0 +1,22 @@
+{
+ "gw": 14,
+ "written": "2026-12-04T15:46:31+00:00",
+ "teams": {
+  "1169767": {
+   "team": "JON'S TEAM",
+   "transfer": {
+    "out": "Konsa",
+    "in": "Virgil"
+   },
+   "chip": "WC",
+   "captain": "Haaland",
+   "vice": "Silva",
+   "bench": [
+    "Kinsky",
+    "Schade",
+    "Ajer",
+    "Konsa"
+   ]
+  }
+ }
+}
