@@ -1,7 +1,6 @@
 ⟳ Refreshing models from live FPL API (detect → ingest → refresh)...
-   all 13 completed GW(s) already ingested — no new
-     data
-   Bayesian team ratings updated from 13 live GW(s) of
+   ingested GW14: 309 players played
+   Bayesian team ratings updated from 14 live GW(s) of
      xG (20 clubs)
    overrides: 0 active for GW15; players.json
      refreshed for the form
@@ -11,19 +10,12 @@
 players_2026-27.csv refreshed: 679 -> 679 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW14, by Sat 12 Dec, 13:30 UK (141.4h)
+DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (113.0h)
 ======================================================
 
-  ⚠ DO NOT ACT — these are GW14 projections and GW14
-    has been played.
-    FPL has not finalised it, so the model cannot see
-      it yet. The next run after their data check will
-      project GW15 properly.
-
-
   JON'S TEAM
-    1. TRANSFER  Bogle -> Virgil (LIV £6.5)
-                 +11.2 over 6 GWs, £1.3m left
+    1. TRANSFER  Hill -> Gabriel (ARS £8.2)
+                 +8.9 over 6 GWs, £0.5m left
     2. CHIP      play WC
        the full wildcard squad (sell, buy, captain,
        XI) is in the CHIP AND
@@ -65,38 +57,37 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 
 
 ══════════════════════════════════════════════════════
-JON'S TEAM — GW14 DECISIONS
-Models updated: GW13 data ingested ✓ (13 GWs played →
+JON'S TEAM — GW15 DECISIONS
+Models updated: GW14 data ingested ✓ (14 GWs played →
   Bayesian blended)
-⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 141.4h)
-⚠ STALE: these are GW14 projections, but the open
-  deadline is GW15. GW14 is played and not yet
-  finalised by FPL, so the model cannot see it. Do NOT
-  act on the transfer call below — the next run after
-  FPL's data check will project GW15 properly.
+⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 113.0h)
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
 ━━━━━━━━━━━━━━━━━━━━━━━━
-  ⟳ all 13 completed GW(s) already ingested — no new
-    data
-  ⟳ Bayesian team ratings updated from 13 live GW(s)
+  ⟳ ingested GW14: 309 players played
+  ⟳ Bayesian team ratings updated from 14 live GW(s)
     of xG (20 clubs)
   ⟳ overrides: 0 active for GW15; players.json
     refreshed for the form
-  MCI att 1.30→1.28 def 0.86→0.85  [K=22, prior
-    63%/data 37%]
-  LIV att 1.29→1.28 def 0.79→0.79  [K=12, prior
-    48%/data 52%]
-  CHE att 1.50→1.20 def 0.82→0.95  [K=12, prior
-    48%/data 52%]
+  MCI att 1.30→1.29 def 0.86→0.87  [K=22, prior
+    61%/data 39%]
+  LIV att 1.29→1.24 def 0.79→0.83  [K=12, prior
+    46%/data 54%]
+  CHE att 1.50→1.22 def 0.82→0.93  [K=12, prior
+    46%/data 54%]
   (team ratings move once GW1 xG lands; divergence>30%
     after 3 GWs → flag)
 
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  No >20% P(starts) moves since last week.
+  P(starts) moved >20% since last week — verify
+    against team news:
+    • Bogle: P(60+) 0.59 → 0.81 (nailed upgrade) —
+      confirm?
+    • Tavernier: P(60+) 0.59 → 0.81 (nailed upgrade) —
+      confirm?
   No overrides set — add one from the form when you
     know something the model can't.
 
@@ -105,13 +96,13 @@ MODEL UPDATES THIS WEEK
   from the form, then re-run the workflow for a
     revised call.
   player          team   P(60+)  source
-  Bogle           LEE      0.59  model
-  Tavernier       BOU      0.59  model
-  Mendy           HUL      0.84  model
+  Bogle           LEE      0.81  model
+  Tavernier       BOU      0.81  model
+  Mendy           HUL      0.87  model
   Barnes          NEW      0.94  model
   Barry           EVE      0.94  model
   Hill            BOU      0.94  model
-  → Virgil        LIV      0.97  model  (transfer
+  → Gabriel       ARS      0.97  model  (transfer
     target)
 
 FIXTURE INPUTS — DATA SOURCES
@@ -119,31 +110,31 @@ FIXTURE INPUTS — DATA SOURCES
   Bookmaker odds ON — market average
     (football-data.co.uk), 1X2 + O/U, overround
     removed ✓  (GW+4+ always xG model)
-  GW+1 (GW14): odds — 10/10 fixtures priced
-  GW+2 (GW15): xG model (no odds published)
-  GW+3 (GW16): xG model (no odds published)
-  GW+4 (GW17): xG model (no odds published)
-  GW+5 (GW18): xG model (no odds published)
-  GW+6 (GW19): xG model (no odds published)
+  GW+1 (GW15): xG model (no odds published)
+  GW+2 (GW16): xG model (no odds published)
+  GW+3 (GW17): xG model (no odds published)
+  GW+4 (GW18): xG model (no odds published)
+  GW+5 (GW19): xG model (no odds published)
+  GW+6 (GW20): xG model (no odds published)
 
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
   Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +19 pts / 6 weeks vs
+               rebuild value: +23 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
                free transfers banked (roll through
                WC): 2
   Bench Boost: Used GW1
-               bench EV this GW: 12.5   |   peak
-               remaining this half: 12.5
+               bench EV this GW: 11.8   |   peak
+               remaining this half: 14.3
   Triple Cap:  Used GW3
-               captain EV this GW: 6.9   |   best
+               captain EV this GW: 6.0   |   best
                remaining captain week this half: 6.9
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +1.6 pts vs current
+               free-hit team gain: +6.5 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -151,15 +142,15 @@ CHIP EVALUATION
 
 TRANSFER DECISION
 ━━━━━━━━━━━━━━━━━
-  Best target: OUT Bogle (DEF LEE) → IN Virgil (LIV
-    £6.5)
-    P(60+) assumed: Bogle 0.59 → Virgil 0.97 — if you
+  Best target: OUT Hill (DEF BOU) → IN Gabriel (ARS
+    £8.2)
+    P(60+) assumed: Hill 0.94 → Gabriel 0.97 — if you
       know better, override in the form and re-run for
       a revised call
     better clean-sheet team · effective-out adjusted
       for bench cover · 6-GW hold
-    gain: GW+1 +1.0 · GW+1&2 +3.8 · full 6-GW +11.2
-    → TRANSFER ✓ (free)    (budget after £1.3m ITB, 2
+    gain: GW+1 +2.1 · GW+1&2 +2.7 · full 6-GW +8.9
+    → TRANSFER ✓ (free)    (budget after £0.5m ITB, 2
       banked)
 
 STAGE 1 — RE-CALIBRATION (what moved in the inputs)
@@ -174,9 +165,9 @@ STAGE 1 — RE-CALIBRATION (what moved in the inputs)
 STAGE 2 — MODEL IMPROVEMENT (standing audit)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   elite compression Haaland vs Mbeumo: model ratio
-    1.56, history 1.88
-    the model keeps 83% of the real gap  OK
-  positional bias spread 0.49 pts across 4 positions —
+    1.58, history 1.88
+    the model keeps 84% of the real gap  OK
+  positional bias spread 0.51 pts across 4 positions —
     see FORECAST ACCURACY below
   Neither stage changes a number. Auto-tuning on two
     gameweeks would chase noise,
@@ -186,49 +177,53 @@ STAGE 2 — MODEL IMPROVEMENT (standing audit)
 FORECAST ACCURACY (locked predictions vs what
   happened)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  2101 expected starters across 10 gameweek(s)
-  overall bias +0.06 pts/player  (negative = model
-    over-predicts) · MAE 2.33
+  2326 expected starters across 11 gameweek(s)
+  overall bias +0.04 pts/player  (negative = model
+    over-predicts) · MAE 2.32
   pos       n  predicted   actual    bias
-  GK      191       3.35     3.54   +0.19
-  DEF     814       3.02     3.10   +0.09
-  MID     914       3.24     3.17   -0.06
-  FWD     182       3.51     3.93   +0.43
-  spread between positions: 0.49 pts
-  Positions are biased consistently, so the ranking —
-    and the squad — stands.
+  GK      211       3.35     3.57   +0.22
+  DEF     902       3.00     3.07   +0.07
+  MID    1010       3.23     3.13   -0.10
+  FWD     203       3.48     3.90   +0.41
+  spread between positions: 0.51 pts
+  ** That is the number that corrupts SELECTION. A
+    uniform bias leaves the
+  ** ranking intact; a positional one makes the
+    optimiser prefer a position
+  ** for reasons that are not football. Investigate
+    before trusting a build.
 
 WATCHLIST (monitor, not acting)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  • Hill: DC90 12.1, P(DC bonus) 62% — DC-point
+  • Hill: DC90 11.8, P(DC bonus) 60% — DC-point
     engine, hold
 
 CAPTAIN — highest-EV starter (doubles)
 ━━━━━━━
-  Captain: Haaland — EV 6.9 (×2 = 13.8), MCI vs BRE
-  Vice:    B.Fernandes — EV 6.8
+  Captain: Haaland — EV 6.0 (×2 = 12.1), MCI vs CHE
+  Vice:    B.Fernandes — EV 5.6
 
 STARTING XI — 3-4-3
 ━━━━━━━━━━━━━━━━━━━━━━━━
   GK: Horníček
-  DEF: Silva, Hill, Muharemović
-  MID: B.Fernandes, Barnes, Gibbs-White, Groß
-  FWD: Haaland, Calvert-Lewin, Barry
-  Bench: Leno, Tavernier, Bogle, Mendy
+  DEF: Silva, Muharemović, Hill
+  MID: B.Fernandes, Gibbs-White, Barnes, Groß
+  FWD: Haaland, Barry, Calvert-Lewin
+  Bench: Leno, Tavernier, Mendy, Bogle
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  GW14  GW15  GW16  GW17  GW18  GW19
-    65    54    60    55    56    56   (min 54)
-  GW14 = XI 58 + captain bonus 7 + auto-sub 0.2
+  GW15  GW16  GW17  GW18  GW19  GW20
+    55    62    55    58    58    55   (min 55)
+  GW15 = XI 48 + captain bonus 6 + auto-sub 0.2
     (auto-sub small by design)
 
 PLANNED TRANSFERS
 ━━━━━━━━━━━━━━━━━
   Squad, bank and chips read live from the FPL API
     after GW14 — not hand-entered.
-  GW14: 61 pts, 14 left on the bench. 892 overall,
-    rank 96,012.
+  GW14: 73 pts, 16 left on the bench. 892 overall,
+    rank 115,863.
   Chips played: BB GW1, TC GW3, FH GW14. Still held:
     WC.
   £2.9m in the bank, 2 free transfer(s).
