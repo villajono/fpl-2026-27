@@ -1,5 +1,6 @@
 ⟳ Refreshing models from live FPL API (detect → ingest → refresh)...
-   ingested GW14: 309 players played
+   all 14 completed GW(s) already ingested — no new
+     data
    Bayesian team ratings updated from 14 live GW(s) of
      xG (20 clubs)
    overrides: 0 active for GW15; players.json
@@ -10,7 +11,7 @@
 players_2026-27.csv refreshed: 679 -> 679 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (113.0h)
+DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (90.2h)
 ======================================================
 
   JON'S TEAM
@@ -60,12 +61,13 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW15 DECISIONS
 Models updated: GW14 data ingested ✓ (14 GWs played →
   Bayesian blended)
-⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 113.0h)
+⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 90.2h)
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
 ━━━━━━━━━━━━━━━━━━━━━━━━
-  ⟳ ingested GW14: 309 players played
+  ⟳ all 14 completed GW(s) already ingested — no new
+    data
   ⟳ Bayesian team ratings updated from 14 live GW(s)
     of xG (20 clubs)
   ⟳ overrides: 0 active for GW15; players.json
@@ -82,12 +84,7 @@ MODEL UPDATES THIS WEEK
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  P(starts) moved >20% since last week — verify
-    against team news:
-    • Bogle: P(60+) 0.59 → 0.81 (nailed upgrade) —
-      confirm?
-    • Tavernier: P(60+) 0.59 → 0.81 (nailed upgrade) —
-      confirm?
+  No >20% P(starts) moves since last week.
   No overrides set — add one from the form when you
     know something the model can't.
 
