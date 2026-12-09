@@ -11,12 +11,12 @@
 players_2026-27.csv refreshed: 679 -> 679 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (90.2h)
+DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (63.5h)
 ======================================================
 
   JON'S TEAM
-    1. TRANSFER  Hill -> Gabriel (ARS £8.2)
-                 +8.9 over 6 GWs, £0.5m left
+    1. TRANSFER  N.Jackson -> Barry (EVE £5.7)
+                 +13.9 over 6 GWs, £4.3m left
     2. CHIP      play WC
        the full wildcard squad (sell, buy, captain,
        XI) is in the CHIP AND
@@ -61,7 +61,7 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW15 DECISIONS
 Models updated: GW14 data ingested ✓ (14 GWs played →
   Bayesian blended)
-⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 90.2h)
+⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 63.5h)
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
@@ -93,13 +93,13 @@ MODEL UPDATES THIS WEEK
   from the form, then re-run the workflow for a
     revised call.
   player          team   P(60+)  source
-  Bogle           LEE      0.81  model
-  Tavernier       BOU      0.81  model
-  Mendy           HUL      0.87  model
-  Barnes          NEW      0.94  model
-  Barry           EVE      0.94  model
-  Hill            BOU      0.94  model
-  → Gabriel       ARS      0.97  model  (transfer
+  N.Jackson       AVL      0.40  model
+  Schade          BRE      0.49  model
+  Konsa           ARS      0.82  model
+  Vuskovic        BHA      0.84  model
+  Ajer            BRE      0.94  model
+  Jacquet         LIV      0.94  model
+  → Barry         EVE      0.94  model  (transfer
     target)
 
 FIXTURE INPUTS — DATA SOURCES
@@ -117,21 +117,21 @@ FIXTURE INPUTS — DATA SOURCES
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
   Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +23 pts / 6 weeks vs
+               rebuild value: +31 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
                free transfers banked (roll through
                WC): 2
   Bench Boost: Used GW1
-               bench EV this GW: 11.8   |   peak
-               remaining this half: 14.3
+               bench EV this GW: 11.2   |   peak
+               remaining this half: 11.4
   Triple Cap:  Used GW3
                captain EV this GW: 6.0   |   best
                remaining captain week this half: 6.9
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +6.5 pts vs current
+               free-hit team gain: +7.7 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -139,15 +139,15 @@ CHIP EVALUATION
 
 TRANSFER DECISION
 ━━━━━━━━━━━━━━━━━
-  Best target: OUT Hill (DEF BOU) → IN Gabriel (ARS
-    £8.2)
-    P(60+) assumed: Hill 0.94 → Gabriel 0.97 — if you
-      know better, override in the form and re-run for
-      a revised call
-    better clean-sheet team · effective-out adjusted
-      for bench cover · 6-GW hold
-    gain: GW+1 +2.1 · GW+1&2 +2.7 · full 6-GW +8.9
-    → TRANSFER ✓ (free)    (budget after £0.5m ITB, 2
+  Best target: OUT N.Jackson (FWD AVL) → IN Barry (EVE
+    £5.7)
+    P(60+) assumed: N.Jackson 0.40 → Barry 0.94 — if
+      you know better, override in the form and re-run
+      for a revised call
+    quality upgrade · effective-out adjusted for bench
+      cover · 6-GW hold
+    gain: GW+1 +2.3 · GW+1&2 +4.5 · full 6-GW +13.9
+    → TRANSFER ✓ (free)    (budget after £4.3m ITB, 2
       banked)
 
 STAGE 1 — RE-CALIBRATION (what moved in the inputs)
@@ -192,27 +192,27 @@ FORECAST ACCURACY (locked predictions vs what
 
 WATCHLIST (monitor, not acting)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  • Hill: DC90 11.8, P(DC bonus) 60% — DC-point
-    engine, hold
+  • Ajer: DC90 9.1, P(DC bonus) 40% — DC-point engine,
+    hold
 
 CAPTAIN — highest-EV starter (doubles)
 ━━━━━━━
   Captain: Haaland — EV 6.0 (×2 = 12.1), MCI vs CHE
-  Vice:    B.Fernandes — EV 5.6
+  Vice:    Gibbs-White — EV 5.1
 
-STARTING XI — 3-4-3
+STARTING XI — 4-4-2
 ━━━━━━━━━━━━━━━━━━━━━━━━
-  GK: Horníček
-  DEF: Silva, Muharemović, Hill
-  MID: B.Fernandes, Gibbs-White, Barnes, Groß
-  FWD: Haaland, Barry, Calvert-Lewin
-  Bench: Leno, Tavernier, Mendy, Bogle
+  GK: Verbruggen
+  DEF: Vuskovic, Jacquet, Silva, Konsa
+  MID: Gibbs-White, Groß, Wirtz, Rogers
+  FWD: Haaland, Calvert-Lewin
+  Bench: Kinsky, Ajer, Schade, N.Jackson
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
   GW15  GW16  GW17  GW18  GW19  GW20
-    55    62    55    58    58    55   (min 55)
-  GW15 = XI 48 + captain bonus 6 + auto-sub 0.2
+    54    60    54    53    57    54   (min 53)
+  GW15 = XI 47 + captain bonus 6 + auto-sub 0.8
     (auto-sub small by design)
 
 PLANNED TRANSFERS

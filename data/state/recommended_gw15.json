@@ -1,21 +1,21 @@
 {
  "gw": 15,
- "written": "2026-12-08T19:25:31+00:00",
+ "written": "2026-12-09T22:06:17+00:00",
  "teams": {
   "1169767": {
    "team": "JON'S TEAM",
    "transfer": {
-    "out": "Hill",
-    "in": "Gabriel"
+    "out": "N.Jackson",
+    "in": "Barry"
    },
    "chip": "WC",
    "captain": "Haaland",
-   "vice": "B.Fernandes",
+   "vice": "Gibbs-White",
    "bench": [
-    "Leno",
-    "Tavernier",
-    "Mendy",
-    "Bogle"
+    "Kinsky",
+    "Ajer",
+    "Schade",
+    "N.Jackson"
    ]
   }
  }
