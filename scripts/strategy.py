@@ -80,8 +80,10 @@ def live(entry, gw=None):
     el = {e["id"]: e for e in boot["elements"]}
     short = {t["id"]: t["short_name"] for t in boot["teams"]}
     POS = {1: "GK", 2: "DEF", 3: "MID", 4: "FWD"}
-    picks = json.load(urllib.request.urlopen(API + "/entry/%d/event/%d/picks/" % (entry, gw)))
     hist = json.load(urllib.request.urlopen(API + "/entry/%d/history/" % entry))
+    # A Free Hit squad reverts after its week, so the held squad and bank are the week before's.
+    fh = any(c["name"] == "freehit" and c["event"] == gw for c in hist.get("chips", []))
+    picks = json.load(urllib.request.urlopen(API + "/entry/%d/event/%d/picks/" % (entry, gw - 1 if fh else gw)))
     used = {c["name"] for c in hist.get("chips", [])}
     # SELLING price, not current price. FPL keeps half of any rise (rounded down to £0.1m), so
     # valuing the squad at now_cost overstated the budget whenever a held player had gone up -

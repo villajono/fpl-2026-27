@@ -105,7 +105,11 @@ def free_transfers(hist: dict, gw: int) -> int:
 def one_entry(eid: int, gw: int, els: dict) -> dict:
     info = get(f"entry/{eid}/")
     hist = get(f"entry/{eid}/history/")
-    picks = get(f"entry/{eid}/event/{gw}/picks/")
+    # A Free Hit squad reverts after its week: the squad (and bank) you hold going forward is the
+    # one from the week BEFORE. Reading the Free Hit picks planned Village Idiots' GW15 around
+    # eleven players it no longer owned (GW14 Free Hit, found 2026-12-08).
+    fh = any(c["name"] == "freehit" and c["event"] == gw for c in hist.get("chips", []))
+    picks = get(f"entry/{eid}/event/{gw - 1 if fh else gw}/picks/")
 
     # chips -> {half: {CHIP: gameweek}}, the shape weekly.py's status() prints as "Used GWn"
     chips: dict[str, dict[str, int]] = {"1": {}, "2": {}}
