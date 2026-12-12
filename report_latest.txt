@@ -11,12 +11,12 @@
 players_2026-27.csv refreshed: 679 -> 679 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (37.8h)
+DO THIS  --  GW15, by Sat 12 Dec, 13:30 UK (13.4h)
 ======================================================
 
   JON'S TEAM
     1. TRANSFER  N.Jackson -> Barry (EVE £5.7)
-                 +13.9 over 6 GWs, £4.3m left
+                 +13.6 over 6 GWs, £4.3m left
     2. CHIP      play WC
        the full wildcard squad (sell, buy, captain,
        XI) is in the CHIP AND
@@ -61,7 +61,8 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW15 DECISIONS
 Models updated: GW14 data ingested ✓ (14 GWs played →
   Bayesian blended)
-⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 37.8h)
+⏰ GW15 DEADLINE: Sat 12 Dec, 13:30 UK  (in 13.4h)   ⚠
+  ACT BEFORE DEADLINE
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
@@ -107,7 +108,7 @@ FIXTURE INPUTS — DATA SOURCES
   Bookmaker odds ON — market average
     (football-data.co.uk), 1X2 + O/U, overround
     removed ✓  (GW+4+ always xG model)
-  GW+1 (GW15): xG model (no odds published)
+  GW+1 (GW15): odds — 10/10 fixtures priced
   GW+2 (GW16): xG model (no odds published)
   GW+3 (GW17): xG model (no odds published)
   GW+4 (GW18): xG model (no odds published)
@@ -124,14 +125,14 @@ CHIP EVALUATION
                free transfers banked (roll through
                WC): 2
   Bench Boost: Used GW1
-               bench EV this GW: 11.2   |   peak
-               remaining this half: 11.4
+               bench EV this GW: 11.4   |   peak
+               remaining this half: 11.6
   Triple Cap:  Used GW3
-               captain EV this GW: 6.0   |   best
-               remaining captain week this half: 6.9
+               captain EV this GW: 7.6   |   best
+               remaining captain week this half: 7.6
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +7.7 pts vs current
+               free-hit team gain: +7.9 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -146,7 +147,7 @@ TRANSFER DECISION
       for a revised call
     quality upgrade · effective-out adjusted for bench
       cover · 6-GW hold
-    gain: GW+1 +2.3 · GW+1&2 +4.5 · full 6-GW +13.9
+    gain: GW+1 +2.0 · GW+1&2 +4.2 · full 6-GW +13.6
     → TRANSFER ✓ (free)    (budget after £4.3m ITB, 2
       banked)
 
@@ -197,22 +198,22 @@ WATCHLIST (monitor, not acting)
 
 CAPTAIN — highest-EV starter (doubles)
 ━━━━━━━
-  Captain: Haaland — EV 6.0 (×2 = 12.1), MCI vs CHE
+  Captain: Haaland — EV 7.6 (×2 = 15.2), MCI vs CHE
   Vice:    Gibbs-White — EV 5.1
 
 STARTING XI — 4-4-2
 ━━━━━━━━━━━━━━━━━━━━━━━━
   GK: Verbruggen
-  DEF: Vuskovic, Jacquet, Silva, Konsa
+  DEF: Vuskovic, Jacquet, Ajer, Silva
   MID: Gibbs-White, Groß, Wirtz, Rogers
   FWD: Haaland, Calvert-Lewin
-  Bench: Kinsky, Ajer, Schade, N.Jackson
+  Bench: Kinsky, Konsa, Schade, N.Jackson
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
   GW15  GW16  GW17  GW18  GW19  GW20
-    54    60    54    53    57    54   (min 53)
-  GW15 = XI 47 + captain bonus 6 + auto-sub 0.8
+    58    60    54    53    57    54   (min 53)
+  GW15 = XI 50 + captain bonus 8 + auto-sub 0.5
     (auto-sub small by design)
 
 PLANNED TRANSFERS
@@ -225,3 +226,36 @@ PLANNED TRANSFERS
     WC.
   £2.9m in the bank, 2 free transfer(s).
 ══════════════════════════════════════════════════════
+
+══════════════════════════════════════════════════════
+CHIP AND TRANSFER PLAN — searched, not guessed
+══════════════════════════════════════════════════════
+
+players_2026-27.csv refreshed: 679 -> 679 players
+  no squad changes since the last refresh
+  forecast: forecast_gw15.json
+
+  ENTRY 1169767 - planning GW15-20
+  budget 100.8 - 2 free transfer(s) - chips available: wildcard
+
+  searching wildcard weeks:
+    none      307.4
+    GW15      314.1
+    GW16      311.5
+    GW17      309.9
+    GW18      309.5
+    GW19      307.7
+  -> best wildcard: GW15 (314.1)
+
+
+  ==================== PLAN ====================
+   WILDCARD   GW15
+   projected GW15-20: 314.1  (314.1 squad and transfers, +0.0 remaining chips)
+
+   WILDCARD SQUAD FOR GW15  (selling prices used; £0.2m left)
+   SELL: Kinsky £4.5, Vuskovic £5.4, Rogers £7.8, Wirtz £7.7, N.Jackson £6.9, Verbruggen £4.7, Konsa £4.5, Ajer £4.5, Schade £5.9
+   BUY:  Barry (EVE) £5.7, Bruno G. (ARS) £6.7, De Cuyper (BHA) £5.7, Gabriel (ARS) £8.2, Muharemović (LEE) £5.3, O.Dango (BRE) £6.2, Szoboszlai (LIV) £6.9, Trafford (LEE) £5.2, Tzolakis (HUL) £4.7
+   CAPTAIN: Haaland
+
+   GW15 XI: Tzolakis, Gabriel, De Cuyper, Jacquet, Gibbs-White, Groß, Haaland, Bruno G., Szoboszlai, O.Dango, Barry
+   bench:  Trafford, Calvert-Lewin, Muharemović, Silva
