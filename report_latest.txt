@@ -11,7 +11,7 @@
 players_2026-27.csv refreshed: 683 -> 683 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW15, by Sat 19 Dec, 11:00 UK (132.5h)
+DO THIS  --  GW15, by Sat 19 Dec, 11:00 UK (103.9h)
 ======================================================
 
   ⚠ DO NOT ACT — these are GW15 projections and GW15
@@ -57,7 +57,7 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW15 DECISIONS
 Models updated: GW14 data ingested ✓ (14 GWs played →
   Bayesian blended)
-⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 132.5h)
+⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 103.9h)
 ⚠ STALE: these are GW15 projections, but the open
   deadline is GW16. GW15 is played and not yet
   finalised by FPL, so the model cannot see it. Do NOT
@@ -132,7 +132,7 @@ CHIP EVALUATION
                remaining captain week this half: 7.6
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +7.8 pts vs current
+               free-hit team gain: +7.9 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -222,7 +222,7 @@ PLANNED TRANSFERS
   Squad, bank and chips read live from the FPL API
     after GW15 — not hand-entered.
   GW15: 63 pts, 12 left on the bench. 955 overall,
-    rank 112,043.
+    rank 114,450.
   Chips played: BB GW1, TC GW3, FH GW14. Still held:
     WC.
   £2.9m in the bank, 3 free transfer(s).
