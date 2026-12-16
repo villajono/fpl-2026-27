@@ -1,5 +1,6 @@
 ⟳ Refreshing models from live FPL API (detect → ingest → refresh)...
-   ingested GW15: 303 players played
+   all 15 completed GW(s) already ingested — no new
+     data
    Bayesian team ratings updated from 15 live GW(s) of
      xG (20 clubs)
    overrides: 0 active for GW16; players.json
@@ -10,7 +11,7 @@
 players_2026-27.csv refreshed: 683 -> 683 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW16, by Sat 19 Dec, 11:00 UK (80.2h)
+DO THIS  --  GW16, by Sat 19 Dec, 11:00 UK (65.3h)
 ======================================================
 
   JON'S TEAM
@@ -52,12 +53,13 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW16 DECISIONS
 Models updated: GW15 data ingested ✓ (15 GWs played →
   Bayesian blended)
-⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 80.2h)
+⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 65.3h)
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
 ━━━━━━━━━━━━━━━━━━━━━━━━
-  ⟳ ingested GW15: 303 players played
+  ⟳ all 15 completed GW(s) already ingested — no new
+    data
   ⟳ Bayesian team ratings updated from 15 live GW(s)
     of xG (20 clubs)
   ⟳ overrides: 0 active for GW16; players.json
@@ -74,14 +76,7 @@ MODEL UPDATES THIS WEEK
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  P(starts) moved >20% since last week — verify
-    against team news:
-    • N.Jackson: P(60+) 0.40 → 0.70 (nailed upgrade) —
-      confirm?
-    • Ajer: P(60+) 0.70 → 0.43 (rotation risk
-      emerging) — confirm?
-    • Konsa: P(60+) 0.82 → 0.54 (rotation risk
-      emerging) — confirm?
+  No >20% P(starts) moves since last week.
   No overrides set — add one from the form when you
     know something the model can't.
 
@@ -216,7 +211,7 @@ PLANNED TRANSFERS
   Squad, bank and chips read live from the FPL API
     after GW15 — not hand-entered.
   GW15: 65 pts, 10 left on the bench. 957 overall,
-    rank 125,503.
+    rank 125,502.
   Chips played: BB GW1, TC GW3, FH GW14. Still held:
     WC.
   £2.9m in the bank, 3 free transfer(s).
