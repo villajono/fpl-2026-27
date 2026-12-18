@@ -11,7 +11,7 @@
 players_2026-27.csv refreshed: 683 -> 683 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW16, by Sat 19 Dec, 11:00 UK (45.1h)
+DO THIS  --  GW16, by Sat 19 Dec, 11:00 UK (21.4h)
 ======================================================
 
   JON'S TEAM
@@ -53,7 +53,8 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW16 DECISIONS
 Models updated: GW15 data ingested ✓ (15 GWs played →
   Bayesian blended)
-⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 45.1h)
+⏰ GW16 DEADLINE: Sat 19 Dec, 11:00 UK  (in 21.4h)   ⚠
+  ACT BEFORE DEADLINE
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
@@ -76,7 +77,10 @@ MODEL UPDATES THIS WEEK
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  No >20% P(starts) moves since last week.
+  P(starts) moved >20% since last week — verify
+    against team news:
+    • Calvert-Lewin: P(60+) 0.95 → 0.71 (rotation risk
+      emerging) — confirm?
   No overrides set — add one from the form when you
     know something the model can't.
 
@@ -89,8 +93,8 @@ MODEL UPDATES THIS WEEK
   Ajer            BRE      0.43  model
   Konsa           ARS      0.54  model
   N.Jackson       AVL      0.70  model
+  Calvert-Lewin   LEE      0.71  model
   Vuskovic        BHA      0.89  model
-  Jacquet         LIV      0.94  model
   → Tavernier     BOU      0.90  model  (transfer
     target)
 
@@ -109,7 +113,7 @@ FIXTURE INPUTS — DATA SOURCES
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
   Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +29 pts / 6 weeks vs
+               rebuild value: +36 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
@@ -123,7 +127,7 @@ CHIP EVALUATION
                remaining captain week this half: 7.0
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +5.4 pts vs current
+               free-hit team gain: +6.4 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -202,8 +206,8 @@ STARTING XI — 3-4-3
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
   GW16  GW17  GW18  GW19  GW20  GW21
-    61    55    54    58    55    57   (min 54)
-  GW16 = XI 54 + captain bonus 7 + auto-sub 0.7
+    61    55    53    57    55    57   (min 53)
+  GW16 = XI 53 + captain bonus 7 + auto-sub 1.2
     (auto-sub small by design)
 
 PLANNED TRANSFERS
@@ -216,3 +220,36 @@ PLANNED TRANSFERS
     WC.
   £2.9m in the bank, 3 free transfer(s).
 ══════════════════════════════════════════════════════
+
+══════════════════════════════════════════════════════
+CHIP AND TRANSFER PLAN — searched, not guessed
+══════════════════════════════════════════════════════
+
+players_2026-27.csv refreshed: 683 -> 683 players
+  no squad changes since the last refresh
+  forecast: forecast_gw16.json
+
+  ENTRY 1169767 - planning GW16-21
+  budget 101.0 - 3 free transfer(s) - chips available: wildcard
+
+  searching wildcard weeks:
+    none      311.5
+    GW16      318.2
+    GW17      316.0
+    GW18      315.0
+    GW19      313.6
+    GW20      312.8
+  -> best wildcard: GW16 (318.2)
+
+
+  ==================== PLAN ====================
+   WILDCARD   GW16
+   projected GW16-21: 318.2  (318.2 squad and transfers, +0.0 remaining chips)
+
+   WILDCARD SQUAD FOR GW16  (selling prices used; £0.1m left)
+   SELL: Verbruggen £4.7, Vuskovic £5.4, Schade £5.8, N.Jackson £6.9, Calvert-Lewin £6.2, Kinsky £4.5, Rogers £7.8, Ajer £4.6, Konsa £4.5
+   BUY:  Barry (EVE) £5.7, Bruno G. (ARS) £6.7, De Cuyper (BHA) £5.7, Gabriel (ARS) £8.3, Mateta (CRY) £6.4, Muharemović (LEE) £5.4, Rudoni (COV) £5.1, Trafford (LEE) £5.2, Tzolakis (HUL) £4.7
+   CAPTAIN: Haaland
+
+   GW16 XI: Trafford, De Cuyper, Silva, Gabriel, Groß, Gibbs-White, Haaland, Mateta, Bruno G., Muharemović, Wirtz
+   bench:  Tzolakis, Barry, Jacquet, Rudoni
