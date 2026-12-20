@@ -11,7 +11,7 @@
 players_2026-27.csv refreshed: 683 -> 683 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW16, by Sat 26 Dec, 11:00 UK (166.1h)
+DO THIS  --  GW16, by Sat 26 Dec, 11:00 UK (142.0h)
 ======================================================
 
   ⚠ DO NOT ACT — these are GW16 projections and GW16
@@ -55,7 +55,7 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW16 DECISIONS
 Models updated: GW15 data ingested ✓ (15 GWs played →
   Bayesian blended)
-⏰ GW17 DEADLINE: Sat 26 Dec, 11:00 UK  (in 166.1h)
+⏰ GW17 DEADLINE: Sat 26 Dec, 11:00 UK  (in 142.0h)
 ⚠ STALE: these are GW16 projections, but the open
   deadline is GW17. GW16 is played and not yet
   finalised by FPL, so the model cannot see it. Do NOT
@@ -83,7 +83,10 @@ MODEL UPDATES THIS WEEK
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  No >20% P(starts) moves since last week.
+  P(starts) moved >20% since last week — verify
+    against team news:
+    • Calvert-Lewin: P(60+) 0.71 → 0.95 (nailed
+      upgrade) — confirm?
   No overrides set — add one from the form when you
     know something the model can't.
 
@@ -96,8 +99,8 @@ MODEL UPDATES THIS WEEK
   Konsa           ARS      0.54  model
   Ajer            BRE      0.57  model
   N.Jackson       AVL      0.70  model
-  Calvert-Lewin   LEE      0.71  model
   Vuskovic        BHA      0.89  model
+  Jacquet         LIV      0.94  model
   → Bruno G.      ARS      0.97  model  (transfer
     target)
 
@@ -116,7 +119,7 @@ FIXTURE INPUTS — DATA SOURCES
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
   Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +37 pts / 6 weeks vs
+               rebuild value: +31 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
@@ -130,7 +133,7 @@ CHIP EVALUATION
                remaining captain week this half: 8.7
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +9.2 pts vs current
+               free-hit team gain: +8.0 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -203,22 +206,22 @@ STARTING XI — 3-4-3
   GK: Verbruggen
   DEF: Silva, Vuskovic, Jacquet
   MID: Groß, Wirtz, Gibbs-White, Rogers
-  FWD: Haaland, N.Jackson, Calvert-Lewin
+  FWD: Haaland, Calvert-Lewin, N.Jackson
   Bench: Kinsky, Konsa, Ajer, Schade
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
   GW16  GW17  GW18  GW19  GW20  GW21
-    66    55    53    57    55    57   (min 53)
-  GW16 = XI 56 + captain bonus 9 + auto-sub 1.3
+    67    55    54    58    55    57   (min 54)
+  GW16 = XI 57 + captain bonus 9 + auto-sub 0.8
     (auto-sub small by design)
 
 PLANNED TRANSFERS
 ━━━━━━━━━━━━━━━━━
   Squad, bank and chips read live from the FPL API
     after GW16 — not hand-entered.
-  GW16: 0 pts, 0 left on the bench. 958 overall, rank
-    125,038.
+  GW16: 58 pts, 3 left on the bench. 1015 overall,
+    rank 114,900.
   Chips played: BB GW1, TC GW3, FH GW14. Still held:
     WC.
   £2.9m in the bank, 4 free transfer(s).
