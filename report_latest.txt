@@ -1,7 +1,6 @@
 ⟳ Refreshing models from live FPL API (detect → ingest → refresh)...
-   all 15 completed GW(s) already ingested — no new
-     data
-   Bayesian team ratings updated from 15 live GW(s) of
+   ingested GW16: 310 players played
+   Bayesian team ratings updated from 16 live GW(s) of
      xG (20 clubs)
    overrides: 0 active for GW17; players.json
      refreshed for the form
@@ -11,19 +10,12 @@
 players_2026-27.csv refreshed: 686 -> 686 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW16, by Sat 26 Dec, 11:00 UK (114.5h)
+DO THIS  --  GW17, by Sat 26 Dec, 11:00 UK (92.2h)
 ======================================================
 
-  ⚠ DO NOT ACT — these are GW16 projections and GW16
-    has been played.
-    FPL has not finalised it, so the model cannot see
-      it yet. The next run after their data check will
-      project GW17 properly.
-
-
   JON'S TEAM
-    1. TRANSFER  Schade -> Bruno G. (ARS £6.7)
-                 +16.2 over 6 GWs, £2.0m left
+    1. TRANSFER  Schade -> Mbeumo (MUN £7.5)
+                 +16.8 over 6 GWs, £1.2m left
     2. CHIP      play WC
        the full wildcard squad (sell, buy, captain,
        XI) is in the CHIP AND
@@ -52,38 +44,37 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 
 
 ══════════════════════════════════════════════════════
-JON'S TEAM — GW16 DECISIONS
-Models updated: GW15 data ingested ✓ (15 GWs played →
+JON'S TEAM — GW17 DECISIONS
+Models updated: GW16 data ingested ✓ (16 GWs played →
   Bayesian blended)
-⏰ GW17 DEADLINE: Sat 26 Dec, 11:00 UK  (in 114.5h)
-⚠ STALE: these are GW16 projections, but the open
-  deadline is GW17. GW16 is played and not yet
-  finalised by FPL, so the model cannot see it. Do NOT
-  act on the transfer call below — the next run after
-  FPL's data check will project GW17 properly.
+⏰ GW17 DEADLINE: Sat 26 Dec, 11:00 UK  (in 92.2h)
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
 ━━━━━━━━━━━━━━━━━━━━━━━━
-  ⟳ all 15 completed GW(s) already ingested — no new
-    data
-  ⟳ Bayesian team ratings updated from 15 live GW(s)
+  ⟳ ingested GW16: 310 players played
+  ⟳ Bayesian team ratings updated from 16 live GW(s)
     of xG (20 clubs)
   ⟳ overrides: 0 active for GW17; players.json
     refreshed for the form
-  MCI att 1.30→1.30 def 0.86→0.86  [K=22, prior
-    59%/data 41%]
-  LIV att 1.29→1.25 def 0.79→0.82  [K=12, prior
-    44%/data 56%]
-  CHE att 1.50→1.21 def 0.82→0.96  [K=12, prior
-    44%/data 56%]
+  MCI att 1.30→1.30 def 0.86→0.85  [K=22, prior
+    58%/data 42%]
+  LIV att 1.29→1.24 def 0.79→0.82  [K=12, prior
+    43%/data 57%]
+  MUN att 1.19→1.21 def 0.93→1.07  [K=22, prior
+    58%/data 42%]
   (team ratings move once GW1 xG lands; divergence>30%
     after 3 GWs → flag)
 
 ⚠ HUMAN CONFIRMATION (2-min review — override from the
   phone form)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  No >20% P(starts) moves since last week.
+  P(starts) moved >20% since last week — verify
+    against team news:
+    • Ajer: P(60+) 0.57 → 0.79 (nailed upgrade) —
+      confirm?
+    • Konsa: P(60+) 0.54 → 0.80 (nailed upgrade) —
+      confirm?
   No overrides set — add one from the form when you
     know something the model can't.
 
@@ -92,13 +83,13 @@ MODEL UPDATES THIS WEEK
   from the form, then re-run the workflow for a
     revised call.
   player          team   P(60+)  source
-  Schade          BRE      0.39  model
-  Konsa           ARS      0.54  model
-  Ajer            BRE      0.57  model
-  N.Jackson       AVL      0.70  model
-  Vuskovic        BHA      0.89  model
+  Schade          BRE      0.35  model
+  Ajer            BRE      0.79  model
+  Konsa           ARS      0.80  model
+  N.Jackson       AVL      0.80  model
+  Vuskovic        BHA      0.88  model
   Jacquet         LIV      0.94  model
-  → Bruno G.      ARS      0.97  model  (transfer
+  → Mbeumo        MUN      0.93  model  (transfer
     target)
 
 FIXTURE INPUTS — DATA SOURCES
@@ -106,31 +97,31 @@ FIXTURE INPUTS — DATA SOURCES
   Bookmaker odds ON — market average
     (football-data.co.uk), 1X2 + O/U, overround
     removed ✓  (GW+4+ always xG model)
-  GW+1 (GW16): odds — 10/10 fixtures priced
-  GW+2 (GW17): xG model (no odds published)
-  GW+3 (GW18): xG model (no odds published)
-  GW+4 (GW19): xG model (no odds published)
-  GW+5 (GW20): xG model (no odds published)
-  GW+6 (GW21): xG model (no odds published)
+  GW+1 (GW17): xG model (no odds published)
+  GW+2 (GW18): xG model (no odds published)
+  GW+3 (GW19): xG model (no odds published)
+  GW+4 (GW20): xG model (no odds published)
+  GW+5 (GW21): xG model (no odds published)
+  GW+6 (GW22): xG model (no odds published)
 
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
   Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +29 pts / 6 weeks vs
+               rebuild value: +28 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
                free transfers banked (roll through
                WC): 4
   Bench Boost: Used GW1
-               bench EV this GW: 9.2   |   peak
-               remaining this half: 10.0
+               bench EV this GW: 11.5   |   peak
+               remaining this half: 11.9
   Triple Cap:  Used GW3
-               captain EV this GW: 8.7   |   best
-               remaining captain week this half: 8.7
+               captain EV this GW: 5.8   |   best
+               remaining captain week this half: 6.1
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +8.0 pts vs current
+               free-hit team gain: +3.8 pts vs current
                XI
   → RECOMMENDATION: play WC this week (confirm via the
     phone form). One chip per week max.
@@ -139,15 +130,15 @@ CHIP EVALUATION
 
 TRANSFER DECISION
 ━━━━━━━━━━━━━━━━━
-  Best target: OUT Schade (MID BRE) → IN Bruno G. (ARS
-    £6.7)
-    P(60+) assumed: Schade 0.39 → Bruno G. 0.97 — if
-      you know better, override in the form and re-run
-      for a revised call
-    fixture swing · effective-out adjusted for bench
+  Best target: OUT Schade (MID BRE) → IN Mbeumo (MUN
+    £7.5)
+    P(60+) assumed: Schade 0.35 → Mbeumo 0.93 — if you
+      know better, override in the form and re-run for
+      a revised call
+    quality upgrade · effective-out adjusted for bench
       cover · 6-GW hold
-    gain: GW+1 +3.5 · GW+1&2 +6.0 · full 6-GW +16.2
-    → TRANSFER ✓ (free)    (budget after £2.0m ITB, 4
+    gain: GW+1 +3.2 · GW+1&2 +6.7 · full 6-GW +16.8
+    → TRANSFER ✓ (free)    (budget after £1.2m ITB, 4
       banked)
 
 STAGE 1 — RE-CALIBRATION (what moved in the inputs)
@@ -162,9 +153,9 @@ STAGE 1 — RE-CALIBRATION (what moved in the inputs)
 STAGE 2 — MODEL IMPROVEMENT (standing audit)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   elite compression Haaland vs Mbeumo: model ratio
-    1.57, history 1.88
-    the model keeps 83% of the real gap  OK
-  positional bias spread 0.43 pts across 4 positions —
+    1.60, history 1.88
+    the model keeps 85% of the real gap  OK
+  positional bias spread 0.41 pts across 4 positions —
     see FORECAST ACCURACY below
   Neither stage changes a number. Auto-tuning on two
     gameweeks would chase noise,
@@ -174,51 +165,51 @@ STAGE 2 — MODEL IMPROVEMENT (standing audit)
 FORECAST ACCURACY (locked predictions vs what
   happened)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  2537 expected starters across 12 gameweek(s)
+  2749 expected starters across 13 gameweek(s)
   overall bias +0.04 pts/player  (negative = model
-    over-predicts) · MAE 2.34
+    over-predicts) · MAE 2.33
   pos       n  predicted   actual    bias
-  GK      231       3.35     3.55   +0.20
-  DEF     987       2.99     3.04   +0.05
-  MID    1100       3.23     3.16   -0.07
-  FWD     219       3.49     3.84   +0.36
-  spread between positions: 0.43 pts
+  GK      251       3.36     3.47   +0.11
+  DEF    1072       2.99     3.03   +0.04
+  MID    1192       3.23     3.18   -0.05
+  FWD     234       3.49     3.86   +0.36
+  spread between positions: 0.41 pts
   Positions are biased consistently, so the ranking —
     and the squad — stands.
 
 WATCHLIST (monitor, not acting)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  • Vuskovic: DC90 9.5, P(DC bonus) 45% — DC-point
+  • Vuskovic: DC90 9.2, P(DC bonus) 42% — DC-point
     engine, hold
-  • Ajer: DC90 9.1, P(DC bonus) 40% — DC-point engine,
+  • Ajer: DC90 9.3, P(DC bonus) 41% — DC-point engine,
     hold
 
 CAPTAIN — highest-EV starter (doubles)
 ━━━━━━━
-  Captain: Haaland — EV 8.7 (×2 = 17.5), MCI vs HUL
-  Vice:    Groß — EV 6.1
+  Captain: Haaland — EV 5.8 (×2 = 11.6), MCI vs NEW
+  Vice:    Wirtz — EV 5.0
 
 STARTING XI — 3-4-3
 ━━━━━━━━━━━━━━━━━━━━━━━━
   GK: Verbruggen
-  DEF: Silva, Vuskovic, Jacquet
-  MID: Groß, Wirtz, Gibbs-White, Rogers
+  DEF: Jacquet, Silva, Vuskovic
+  MID: Wirtz, Gibbs-White, Groß, Rogers
   FWD: Haaland, Calvert-Lewin, N.Jackson
-  Bench: Kinsky, Konsa, Ajer, Schade
+  Bench: Kinsky, Ajer, Konsa, Schade
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  GW16  GW17  GW18  GW19  GW20  GW21
-    67    55    54    58    55    57   (min 54)
-  GW16 = XI 57 + captain bonus 9 + auto-sub 0.8
+  GW17  GW18  GW19  GW20  GW21  GW22
+    56    55    59    56    58    54   (min 54)
+  GW17 = XI 50 + captain bonus 6 + auto-sub 0.8
     (auto-sub small by design)
 
 PLANNED TRANSFERS
 ━━━━━━━━━━━━━━━━━
   Squad, bank and chips read live from the FPL API
     after GW16 — not hand-entered.
-  GW16: 83 pts, 4 left on the bench. 1039 overall,
-    rank 145,449.
+  GW16: 84 pts, 6 left on the bench. 1041 overall,
+    rank 155,892.
   Chips played: BB GW1, TC GW3, FH GW14. Still held:
     WC.
   £2.9m in the bank, 4 free transfer(s).
