@@ -1,6 +1,6 @@
 {
  "gw": 17,
- "written": "2026-12-24T14:48:22+00:00",
+ "written": "2026-12-25T14:37:10+00:00",
  "teams": {
   "1169767": {
    "team": "JON'S TEAM",
@@ -13,8 +13,8 @@
    "vice": "Wirtz",
    "bench": [
     "Kinsky",
-    "Ajer",
     "Konsa",
+    "Ajer",
     "Schade"
    ]
   }
