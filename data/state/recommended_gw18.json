@@ -1,0 +1,22 @@
+{
+ "gw": 18,
+ "written": "2026-12-28T17:34:01+00:00",
+ "teams": {
+  "1169767": {
+   "team": "JON'S TEAM",
+   "transfer": {
+    "out": "Schade",
+    "in": "Tavernier"
+   },
+   "chip": "WC",
+   "captain": "Haaland",
+   "vice": "Calvert-Lewin",
+   "bench": [
+    "Verbruggen",
+    "Wirtz",
+    "Konsa",
+    "Schade"
+   ]
+  }
+ }
+}
