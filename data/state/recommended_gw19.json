@@ -1,6 +1,6 @@
 {
  "gw": 19,
- "written": "2026-12-31T15:09:49+00:00",
+ "written": "2027-01-01T15:39:54+00:00",
  "teams": {
   "1169767": {
    "team": "JON'S TEAM",
@@ -9,11 +9,11 @@
     "in": "Van Hecke"
    },
    "chip": "WC",
-   "captain": "Gibbs-White",
-   "vice": "Haaland",
+   "captain": "Haaland",
+   "vice": "Wirtz",
    "bench": [
     "Kinsky",
-    "Rogers",
+    "N.Jackson",
     "Ajer",
     "Konsa"
    ]
