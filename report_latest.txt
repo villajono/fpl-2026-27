@@ -3,24 +3,35 @@
      data
    Bayesian team ratings updated from 18 live GW(s) of
      xG (20 clubs)
-   overrides: 0 active for GW19; players.json
+   overrides: 0 active for GW20; players.json
      refreshed for the form
 
-   squads read live from the FPL API (after GW18)
+   squads read live from the FPL API (after GW19)
 
 players_2026-27.csv refreshed: 695 -> 695 players
   no squad changes since the last refresh
 ======================================================
-DO THIS  --  GW19, by Fri 01 Jan, 18:30 UK (3.0h)
+DO THIS  --  GW19, by Tue 05 Jan, 18:00 UK (75.8h)
 ======================================================
 
+  ⚠ DO NOT ACT — these are GW19 projections and GW19
+    has been played.
+    FPL has not finalised it, so the model cannot see
+      it yet. The next run after their data check will
+      project GW20 properly.
+
+
   JON'S TEAM
-    1. TRANSFER  Konsa -> Van Hecke (TOT £5.1)
-                 +13.2 over 6 GWs, £0.4m left
-    2. CHIP      play WC
-       the full wildcard squad (sell, buy, captain,
-       XI) is in the CHIP AND
-       TRANSFER PLAN at the end of this report
+    1. TRANSFER  Alysson -> McGinn (AVL £5.3)
+                 +15.6 over 6 GWs, £0.2m left
+    2. CAPTAIN   Haaland (MCI v TOT), vice Wirtz
+    3. XI        GK  Verbruggen
+                 DEF  De Cuyper, Bogle, Egan
+                 MID  Wirtz, B.Fernandes, Hinshelwood,
+                 Manzambi
+                 FWD  Haaland, Havertz, João Pedro
+                 bench: Palmer, Van Hecke, Cash,
+                 Alysson
 
   --------------------------------------------------
   Everything below is the reasoning behind these
@@ -28,21 +39,31 @@ DO THIS  --  GW19, by Fri 01 Jan, 18:30 UK (3.0h)
   If you are in a hurry, you are done.
 
 LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
-  RECORDS (GW18)
+  RECORDS (GW19)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   VILLAGE IDIOTS (entry 1169767)
-    chip       DIVERGED    recommended: WC
-                           actual:      none
-    transfer   DIVERGED    recommended: Schade ->
-      Tavernier
-                           actual:      Schade ->
-                           Mbeumo
+    chip       followed    WC
+    transfer   DIVERGED    recommended: Konsa -> Van
+      Hecke
+                           actual:      Calvert-Lewin
+                           -> Havertz, Jacquet ->
+                           Cash, Muharemović -> Bogle,
+                           N.Jackson -> João Pedro,
+                           Gibbs-White -> Alysson,
+                           Gomez -> Hinshelwood,
+                           Rogers -> B.Fernandes,
+                           Silva -> Egan, Ajer ->
+                           Muharemović, Kinsky ->
+                           Palmer, Mbeumo -> Manzambi,
+                           Groß -> Gomez, Vuskovic ->
+                           Van Hecke, Konsa -> De
+                           Cuyper
     captain    followed    Haaland
-    bench      DIVERGED    started instead: Schade,
-      Wirtz
-                           benched instead:
-                           Gibbs-White, Jacquet
-    → 3 divergence(s). This team takes the engine as
+    bench      DIVERGED    started instead: Ajer,
+      Kinsky, Konsa, N.Jackson
+                           benched instead: Alysson,
+                           Egan, Palmer, Van Hecke
+    → 2 divergence(s). This team takes the engine as
       an input, so these are Jon's calls — the model
       plans from the ACTUAL squad above.
 
@@ -51,7 +72,12 @@ LAST GAMEWEEK — RECOMMENDED vs WHAT THE FPL SITE
 JON'S TEAM — GW19 DECISIONS
 Models updated: GW18 data ingested ✓ (18 GWs played →
   Bayesian blended)
-⏰ GW19 DEADLINE: Fri 01 Jan, 18:30 UK  (in 3.0h)
+⏰ GW20 DEADLINE: Tue 05 Jan, 18:00 UK  (in 75.8h)
+⚠ STALE: these are GW19 projections, but the open
+  deadline is GW20. GW19 is played and not yet
+  finalised by FPL, so the model cannot see it. Do NOT
+  act on the transfer call below — the next run after
+  FPL's data check will project GW20 properly.
 ══════════════════════════════════════════════════════
 
 MODEL UPDATES THIS WEEK
@@ -60,7 +86,7 @@ MODEL UPDATES THIS WEEK
     data
   ⟳ Bayesian team ratings updated from 18 live GW(s)
     of xG (20 clubs)
-  ⟳ overrides: 0 active for GW19; players.json
+  ⟳ overrides: 0 active for GW20; players.json
     refreshed for the form
   LIV att 1.29→1.29 def 0.79→0.85  [K=12, prior
     40%/data 60%]
@@ -83,13 +109,13 @@ MODEL UPDATES THIS WEEK
   from the form, then re-run the workflow for a
     revised call.
   player          team   P(60+)  source
-  Konsa           ARS      0.42  model
+  Palmer          IPS      0.00  model
+  Alysson         AVL      0.21  model
+  João Pedro      CHE      0.48  model
   Wirtz           LIV      0.79  model
-  N.Jackson       AVL      0.84  model
-  Ajer            BRE      0.92  model
-  Vuskovic        BHA      0.93  model
-  Jacquet         LIV      0.94  model
-  → Van Hecke     TOT      0.95  model  (transfer
+  Havertz         ARS      0.80  model
+  Manzambi        AVL      0.82  model
+  → McGinn        AVL      0.94  model  (transfer
     target)
 
 FIXTURE INPUTS — DATA SOURCES
@@ -106,40 +132,39 @@ FIXTURE INPUTS — DATA SOURCES
 
 CHIP EVALUATION
 ━━━━━━━━━━━━━━━
-  Wildcard 1:   RECOMMENDED ✓
-               rebuild value: +21 pts / 6 weeks vs
+  Wildcard 1:   Used GW19
+               rebuild value: +38 pts / 6 weeks vs
                current squad
                fixture swing next 4: Yes   |   lineup
                data (3+ GW): Yes
                free transfers banked (roll through
                WC): 5
   Bench Boost: Used GW1
-               bench EV this GW: 13.5   |   peak
-               remaining this half: 13.5
+               bench EV this GW: 6.2   |   peak
+               remaining this half: 6.2
   Triple Cap:  Used GW3
                captain EV this GW: 7.4   |   best
                remaining captain week this half: 7.4
   Free Hit:    Used GW14
                players blanking this GW: 0   |
-               free-hit team gain: +7.9 pts vs current
-               XI
-  → RECOMMENDATION: play WC this week (confirm via the
-    phone form). One chip per week max.
+               free-hit team gain: +10.0 pts vs
+               current XI
+  → No chip this week — hold all available chips.
   Transfer threshold this week: 0.0 pts (use it or
     lose it — at the 5-transfer cap, the next one is
     forfeit)
 
 TRANSFER DECISION
 ━━━━━━━━━━━━━━━━━
-  Best target: OUT Konsa (DEF ARS) → IN Van Hecke (TOT
-    £5.1)
-    P(60+) assumed: Konsa 0.42 → Van Hecke 0.95 — if
+  Best target: OUT Alysson (MID AVL) → IN McGinn (AVL
+    £5.3)
+    P(60+) assumed: Alysson 0.21 → McGinn 0.94 — if
       you know better, override in the form and re-run
       for a revised call
     quality upgrade · effective-out adjusted for bench
       cover · 6-GW hold
-    gain: GW+1 +0.9 · GW+1&2 +3.4 · full 6-GW +13.2
-    → TRANSFER ✓ (free)    (budget after £0.4m ITB, 5
+    gain: GW+1 +2.9 · GW+1&2 +5.5 · full 6-GW +15.6
+    → TRANSFER ✓ (free)    (budget after £0.2m ITB, 5
       banked)
 
 STAGE 1 — RE-CALIBRATION (what moved in the inputs)
@@ -180,36 +205,38 @@ FORECAST ACCURACY (locked predictions vs what
 
 WATCHLIST (monitor, not acting)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  • Vuskovic: DC90 9.7, P(DC bonus) 47% — DC-point
-    engine, hold
+  • De Cuyper: DEF with MID-level xA (0.26) —
+    attacking-defender value
+  • Palmer (IPS): PRIOR-ONLY (promoted/new) — rating
+    updating, check GW3
 
 CAPTAIN — highest-EV starter (doubles)
 ━━━━━━━
   Captain: Haaland — EV 7.4 (×2 = 14.8), MCI vs TOT
   Vice:    Wirtz — EV 5.9
 
-STARTING XI — 3-5-2
+STARTING XI — 3-4-3
 ━━━━━━━━━━━━━━━━━━━━━━━━
   GK: Verbruggen
-  DEF: Jacquet, Silva, Vuskovic
-  MID: Wirtz, Groß, Gibbs-White, Rogers, Mbeumo
-  FWD: Haaland, Calvert-Lewin
-  Bench: Kinsky, N.Jackson, Ajer, Konsa
+  DEF: De Cuyper, Bogle, Egan
+  MID: Wirtz, B.Fernandes, Hinshelwood, Manzambi
+  FWD: Haaland, Havertz, João Pedro
+  Bench: Palmer, Van Hecke, Cash, Alysson
 
 PROJECTED WEEKLY POINTS (XI + captain + auto-sub)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
   GW19  GW20  GW21  GW22  GW23  GW24
-    64    57    58    55    58    59   (min 55)
-  GW19 = XI 55 + captain bonus 7 + auto-sub 0.9
+    62    55    55    53    56    57   (min 53)
+  GW19 = XI 52 + captain bonus 7 + auto-sub 2.6
     (auto-sub small by design)
 
 PLANNED TRANSFERS
 ━━━━━━━━━━━━━━━━━
   Squad, bank and chips read live from the FPL API
-    after GW18 — not hand-entered.
-  GW18: 71 pts, 14 left on the bench. 1175 overall,
-    rank 193,672.
-  Chips played: BB GW1, TC GW3, FH GW14. Still held:
-    WC.
-  £1.1m in the bank, 5 free transfer(s).
+    after GW19 — not hand-entered.
+  GW19: 4 pts, 0 left on the bench. 1200 overall, rank
+    195,918.
+  Chips played: BB GW1, TC GW3, FH GW14, WC GW19.
+    Still held: none.
+  £0.4m in the bank, 5 free transfer(s).
 ══════════════════════════════════════════════════════
